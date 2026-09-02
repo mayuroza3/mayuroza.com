@@ -4,30 +4,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>About Mayur Oza | Technical Lead & Laravel Architect</title>
+    <title>About Mayur Oza | Technical Lead &amp; Full-Stack Architect</title>
     <meta name="description"
-        content="Learn more about Mayur Oza, a Technical Lead, Senior Full-Stack Developer, and Laravel Architect with 10+ years of experience engineering enterprise SaaS, CMS platforms, and cloud systems.">
-    <meta name="keywords"
-        content="About Mayur Oza, Technical Lead India, Laravel Architect, Senior PHP Developer, Full Stack Engineer, WordPress Architect, Cloud DevOps">
+        content="Learn about Mayur Oza, Technical Lead &amp; Full-Stack Architect with 10+ years of experience engineering scalable SaaS products, API backends, and cloud platforms.">
     <meta name="author" content="Mayur Oza">
     <link rel="canonical" href="https://mayuroza.com/about.html">
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile">
     <meta property="og:url" content="https://mayuroza.com/about.html">
-    <meta property="og:title" content="About Mayur Oza | Technical Lead & Laravel Architect">
+    <meta property="og:title" content="About Mayur Oza | Technical Lead &amp; Full-Stack Architect">
     <meta property="og:description"
-        content="Technical Lead and Senior Full-Stack Developer with 10+ years of experience engineering scalable SaaS products, API backends, and cloud infrastructures.">
-    <meta property="og:image" content="https://mayuroza.com/assets/images/profile.jpg">
+        content="Technical Lead and Full-Stack Architect with 10+ years of experience engineering scalable SaaS products, API backends, and cloud infrastructures.">
+    <meta property="og:image" content="https://mayuroza.com/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta property="og:site_name" content="Mayur Oza">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mayuroza.com/about.html">
-    <meta name="twitter:title" content="About Mayur Oza | Technical Lead & Laravel Architect">
+    <meta name="twitter:title" content="About Mayur Oza | Technical Lead &amp; Full-Stack Architect">
     <meta name="twitter:description"
-        content="Technical Lead and Senior Full-Stack Developer with 10+ years of experience engineering scalable SaaS products, API backends, and cloud infrastructures.">
-    <meta name="twitter:image" content="https://mayuroza.com/assets/images/profile.jpg">
+        content="Technical Lead and Full-Stack Architect with 10+ years of experience engineering scalable SaaS products, API backends, and cloud infrastructures.">
+    <meta name="twitter:image" content="https://mayuroza.com/assets/images/og-image.png">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -89,7 +89,10 @@
         })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
     <!-- End Google Tag Manager -->
 
-    <link rel="icon" type="image/x-icon" href="assets/images/profile.jpg">
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -227,38 +230,58 @@
             <!-- Architectural Principles / Philosophy -->
             <section class="section-padding border-bottom">
                 <div class="container-custom">
-                    <div class="section-header-eyebrow">ENGINEERING PHILOSOPHY</div>
-                    <h2 class="h3 fw-bold mb-2">How I Architect & Lead Software Systems</h2>
-                    <p class="text-muted max-w-700 mb-5">
-                        Code is not merely an isolated implementation; it is a long-term business asset that must be readable, observable, and built to survive production traffic.
+                    <span class="section-header-eyebrow">ENGINEERING PHILOSOPHY</span>
+                    <h2 class="section-header-title">How I Architect &amp; Lead Software Systems</h2>
+                    <p class="section-header-subtitle">
+                        Code is not an isolated implementation; it is a strategic business asset that must be readable, observable, and built to withstand production concurrency.
                     </p>
 
                     <div class="row g-4">
-                        <div class="col-md-4">
-                            <div class="p-4 rounded border h-100 bg-surface">
-                                <div class="mono-text fw-bold text-primary mb-2">01 / ARCHITECTURE</div>
-                                <h3 class="h5 fw-bold mb-2">Maintainability Over Cleverness</h3>
-                                <p class="text-secondary small mb-0">
-                                    Complex systems thrive on simple, predictable structures. I advocate for clear separation of concerns, normalized database schemas, and self-documenting code that any engineer can maintain effortlessly.
+                        <!-- Pillar 1 -->
+                        <div class="col-lg-4">
+                            <div class="philosophy-pillar-card reveal-on-scroll">
+                                <span class="philosophy-num-badge">01 / ARCHITECTURE</span>
+                                <h3 class="philosophy-card-title">Maintainability Over Cleverness</h3>
+                                <p class="philosophy-card-lead">
+                                    Complex systems thrive on simple, predictable structures. I advocate for clear separation of concerns, normalized database schemas, and explicit contracts that any engineer can onboard and maintain effortlessly.
                                 </p>
+                                <ul class="philosophy-principles-list">
+                                    <li><i class="fas fa-check-circle"></i> Strict separation of presentation, domain, and data layers</li>
+                                    <li><i class="fas fa-check-circle"></i> Normalized database schemas with optimized query indexing</li>
+                                    <li><i class="fas fa-check-circle"></i> Self-documenting code over obscure framework magic</li>
+                                </ul>
                             </div>
                         </div>
-                        <div class="col-md-4">
-                            <div class="p-4 rounded border h-100 bg-surface">
-                                <div class="mono-text fw-bold text-primary mb-2">02 / BUSINESS IMPACT</div>
-                                <h3 class="h5 fw-bold mb-2">Outcome-Driven Delivery</h3>
-                                <p class="text-secondary small mb-0">
-                                    Technical decisions are grounded in business realities. Every API route, caching strategy, and database index is optimized to reduce infrastructure cost, raise conversion rates, and accelerate time-to-market.
+
+                        <!-- Pillar 2 -->
+                        <div class="col-lg-4">
+                            <div class="philosophy-pillar-card reveal-on-scroll">
+                                <span class="philosophy-num-badge">02 / BUSINESS IMPACT</span>
+                                <h3 class="philosophy-card-title">Outcome-Driven Delivery</h3>
+                                <p class="philosophy-card-lead">
+                                    Technical decisions must be grounded in commercial realities. Every database query, caching layer, and API route is engineered to lower cloud hosting expenses, increase customer conversion rates, and accelerate release cycles.
                                 </p>
+                                <ul class="philosophy-principles-list">
+                                    <li><i class="fas fa-check-circle"></i> Quantified latency reduction and uptime targets (99.9%)</li>
+                                    <li><i class="fas fa-check-circle"></i> Caching architectures with Varnish and Redis to curb server bills</li>
+                                    <li><i class="fas fa-check-circle"></i> Conversion-rate oriented checkout workflows</li>
+                                </ul>
                             </div>
                         </div>
-                        <div class="col-md-4">
-                            <div class="p-4 rounded border h-100 bg-surface">
-                                <div class="mono-text fw-bold text-primary mb-2">03 / GOVERNANCE</div>
-                                <h3 class="h5 fw-bold mb-2">Team Mentorship & Standards</h3>
-                                <p class="text-secondary small mb-0">
-                                    A tech lead’s greatest leverage is elevating the team. I establish disciplined PR review standards, automated CI/CD checks, agile sprint accountability, and empathetic developer mentorship.
+
+                        <!-- Pillar 3 -->
+                        <div class="col-lg-4">
+                            <div class="philosophy-pillar-card reveal-on-scroll">
+                                <span class="philosophy-num-badge">03 / GOVERNANCE</span>
+                                <h3 class="philosophy-card-title">Team Mentorship &amp; Standards</h3>
+                                <p class="philosophy-card-lead">
+                                    A technical lead’s highest leverage is multiplying the capability of the engineering team. I establish disciplined Git workflows, conduct rigorous pull request reviews, and cultivate an empathetic, high-accountability engineering culture.
                                 </p>
+                                <ul class="philosophy-principles-list">
+                                    <li><i class="fas fa-check-circle"></i> Enforced PSR code styles and static analysis tooling</li>
+                                    <li><i class="fas fa-check-circle"></i> Constructive, thorough PR code reviews that teach best practices</li>
+                                    <li><i class="fas fa-check-circle"></i> Agile velocity tracking and sprint unblocking in JIRA</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -268,78 +291,86 @@
             <!-- Technical Competencies Matrix -->
             <section class="section-padding bg-subtle-glow border-bottom">
                 <div class="container-custom">
-                    <div class="section-header-eyebrow">TECHNICAL REGISTRY</div>
-                    <h2 class="h3 fw-bold mb-2">Core Architectural Competencies</h2>
-                    <p class="text-muted max-w-700 mb-5">
-                        Deep hands-on capability across modern backend frameworks, enterprise CMS platforms, cloud infrastructure, and technical SEO.
+                    <span class="section-header-eyebrow">TECHNICAL REGISTRY</span>
+                    <h2 class="section-header-title">Core Architectural Competencies</h2>
+                    <p class="section-header-subtitle">
+                        Proven hands-on engineering capability across modern backend frameworks, enterprise CMS systems, cloud DevOps, and data optimization.
                     </p>
 
                     <div class="row g-4">
                         <!-- Pillar 1: Enterprise Backend -->
                         <div class="col-md-6 col-lg-3">
-                            <div class="p-4 rounded border bg-surface h-100">
-                                <div class="expertise-icon-box mb-3"><i class="fab fa-laravel text-danger"></i></div>
-                                <h3 class="h5 fw-bold mb-2">Backend & APIs</h3>
-                                <p class="text-muted x-small mb-3">Core system engineering, resilient API design, and asynchronous job processing.</p>
-                                <ul class="list-unstyled d-flex flex-column gap-1 small text-secondary mb-0">
-                                    <li>• Laravel 8 / 9 / 10 / 11</li>
-                                    <li>• Modern PHP 8+</li>
-                                    <li>• RESTful API Contracts</li>
-                                    <li>• Queues & Background Workers</li>
-                                    <li>• Cron Task Schedulers</li>
-                                    <li>• JWT & OAuth2 Security</li>
-                                </ul>
+                            <div class="tech-capability-card reveal-on-scroll">
+                                <div class="tech-capability-icon-wrap text-danger">
+                                    <i class="fab fa-laravel"></i>
+                                </div>
+                                <h3 class="tech-capability-title">Backend &amp; APIs</h3>
+                                <p class="tech-capability-desc">Enterprise Laravel systems, microservices, asynchronous worker pipelines, and REST endpoints.</p>
+                                <div class="tech-capability-tag-list">
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Laravel 11</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Modern PHP 8+</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>RESTful APIs</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Queue Workers</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Cron Task Schedulers</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>JWT / OAuth2</span>
+                                </div>
                             </div>
                         </div>
 
                         <!-- Pillar 2: CMS & Commerce -->
                         <div class="col-md-6 col-lg-3">
-                            <div class="p-4 rounded border bg-surface h-100">
-                                <div class="expertise-icon-box mb-3"><i class="fab fa-wordpress text-primary"></i></div>
-                                <h3 class="h5 fw-bold mb-2">CMS & Commerce</h3>
-                                <p class="text-muted x-small mb-3">Custom theme architectures, complex product models, and payment flows.</p>
-                                <ul class="list-unstyled d-flex flex-column gap-1 small text-secondary mb-0">
-                                    <li>• WordPress Core Customization</li>
-                                    <li>• WooCommerce Engineering</li>
-                                    <li>• ACF Pro & Custom Post Types</li>
-                                    <li>• Shopify Liquid Storefronts</li>
-                                    <li>• ReCharge Subscription APIs</li>
-                                    <li>• Inventory Sync Scripts</li>
-                                </ul>
+                            <div class="tech-capability-card reveal-on-scroll">
+                                <div class="tech-capability-icon-wrap text-primary">
+                                    <i class="fab fa-wordpress"></i>
+                                </div>
+                                <h3 class="tech-capability-title">CMS &amp; Commerce</h3>
+                                <p class="tech-capability-desc">Custom enterprise theme engineering, complex database models, WooCommerce, and Shopify storefronts.</p>
+                                <div class="tech-capability-tag-list">
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>WordPress Core</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>WooCommerce</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>ACF Pro &amp; CPT</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Shopify Liquid</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>ReCharge APIs</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Inventory Sync</span>
+                                </div>
                             </div>
                         </div>
 
                         <!-- Pillar 3: Cloud & DevOps -->
                         <div class="col-md-6 col-lg-3">
-                            <div class="p-4 rounded border bg-surface h-100">
-                                <div class="expertise-icon-box mb-3"><i class="fab fa-aws text-warning"></i></div>
-                                <h3 class="h5 fw-bold mb-2">Cloud & DevOps</h3>
-                                <p class="text-muted x-small mb-3">Automated deployments, reverse proxy caching, and Linux system hardening.</p>
-                                <ul class="list-unstyled d-flex flex-column gap-1 small text-secondary mb-0">
-                                    <li>• AWS (EC2, S3, RDS)</li>
-                                    <li>• DigitalOcean & Linode</li>
-                                    <li>• Ubuntu Linux Ops</li>
-                                    <li>• Varnish & Redis Caching</li>
-                                    <li>• Apache & Nginx Hardening</li>
-                                    <li>• GitHub Actions CI/CD</li>
-                                </ul>
+                            <div class="tech-capability-card reveal-on-scroll">
+                                <div class="tech-capability-icon-wrap text-warning">
+                                    <i class="fab fa-aws"></i>
+                                </div>
+                                <h3 class="tech-capability-title">Cloud &amp; DevOps</h3>
+                                <p class="tech-capability-desc">Automated deployments, Linux server ops, reverse proxy caching, and infrastructure monitoring.</p>
+                                <div class="tech-capability-tag-list">
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>AWS EC2 / S3 / RDS</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>DigitalOcean</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Ubuntu Linux</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Redis &amp; Varnish</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Nginx &amp; Apache</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>GitHub Actions CI/CD</span>
+                                </div>
                             </div>
                         </div>
 
                         <!-- Pillar 4: Frontend & Data -->
                         <div class="col-md-6 col-lg-3">
-                            <div class="p-4 rounded border bg-surface h-100">
-                                <div class="expertise-icon-box mb-3"><i class="fas fa-database text-info"></i></div>
-                                <h3 class="h5 fw-bold mb-2">Data & Speed</h3>
-                                <p class="text-muted x-small mb-3">Database indexing, speed audits, cross-platform mobile APIs, and SEO.</p>
-                                <ul class="list-unstyled d-flex flex-column gap-1 small text-secondary mb-0">
-                                    <li>• MySQL 8.0 & PostgreSQL</li>
-                                    <li>• Modern ES6+ JavaScript</li>
-                                    <li>• Flutter Mobile APIs</li>
-                                    <li>• Core Web Vitals (90+)</li>
-                                    <li>• Technical SEO & Schema</li>
-                                    <li>• WCAG 2.2 AA Accessibility</li>
-                                </ul>
+                            <div class="tech-capability-card reveal-on-scroll">
+                                <div class="tech-capability-icon-wrap text-info">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h3 class="tech-capability-title">Data &amp; Speed</h3>
+                                <p class="tech-capability-desc">Database query profiling, cross-platform mobile APIs, Core Web Vitals (90+), and Technical SEO.</p>
+                                <div class="tech-capability-tag-list">
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>MySQL 8.0 &amp; Postgres</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Modern ES6+</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Flutter Mobile APIs</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Core Web Vitals</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>Technical SEO &amp; Schema</span>
+                                    <span class="tech-pill-badge"><span class="tech-pill-dot"></span>WCAG 2.2 AA</span>
+                                </div>
                             </div>
                         </div>
                     </div>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  
+  <!-- Subtle Architectural Grid Pattern -->
+  <g stroke="#1e293b" stroke-width="0.75" opacity="0.4">
+    <line x1="100" y1="0" x2="100" y2="630" />
+    <line x1="300" y1="0" x2="300" y2="630" />
+    <line x1="600" y1="0" x2="600" y2="630" />
+    <line x1="900" y1="0" x2="900" y2="630" />
+    <line x1="1100" y1="0" x2="1100" y2="630" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="315" x2="1200" y2="315" />
+    <line x1="0" y1="510" x2="1200" y2="510" />
+  </g>
+
+  <!-- Border Frame -->
+  <rect x="40" y="40" width="1120" height="550" rx="16" fill="none" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Monogram Logo Badge -->
+  <g transform="translate(100, 100)">
+    <rect width="56" height="56" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+    <path d="M14 40 V18 L25 30 L32 21 L42 40" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="38" cy="21" r="4" fill="none" stroke="#38bdf8" stroke-width="2.5" />
+  </g>
+
+  <text x="175" y="136" font-family="'Inter', system-ui, sans-serif" font-size="20" font-weight="700" fill="#94a3b8" letter-spacing="3">MAYUR OZA • PORTFOLIO</text>
+
+  <!-- Main Headline -->
+  <text x="100" y="240" font-family="'Inter', system-ui, sans-serif" font-size="54" font-weight="800" fill="url(#textGrad)" letter-spacing="-1">
+    Technical Lead &amp; Full-Stack Architect
+  </text>
+
+  <text x="100" y="300" font-family="'Inter', system-ui, sans-serif" font-size="26" font-weight="400" fill="#cbd5e1">
+    Designing and building scalable SaaS platforms, APIs, commerce systems and high-performance web products.
+  </text>
+
+  <!-- Specialization Pills -->
+  <g transform="translate(100, 360)">
+    <rect x="0" y="0" width="150" height="42" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="75" y="26" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" fill="#38bdf8" text-anchor="middle">SaaS / APIs</text>
+
+    <rect x="165" y="0" width="160" height="42" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="245" y="26" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" fill="#60a5fa" text-anchor="middle">Laravel &amp; PHP</text>
+
+    <rect x="340" y="0" width="180" height="42" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="430" y="26" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" fill="#34d399" text-anchor="middle">Cloud &amp; DevOps</text>
+
+    <rect x="535" y="0" width="220" height="42" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <text x="645" y="26" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" fill="#fbbf24" text-anchor="middle">Performance &amp; SEO</text>
+  </g>
+
+  <!-- Bottom Proof Bar -->
+  <line x1="100" y1="460" x2="1100" y2="460" stroke="#1e293b" stroke-width="1.5" />
+
+  <g transform="translate(100, 505)">
+    <text x="0" y="0" font-family="'JetBrains Mono', monospace" font-size="28" font-weight="800" fill="#ffffff">10+ Years</text>
+    <text x="0" y="22" font-family="'Inter', sans-serif" font-size="13" font-weight="500" fill="#64748b">Production Engineering</text>
+
+    <text x="280" y="0" font-family="'JetBrains Mono', monospace" font-size="28" font-weight="800" fill="#ffffff">22 Projects</text>
+    <text x="280" y="22" font-family="'Inter', sans-serif" font-size="13" font-weight="500" fill="#64748b">Verified Deliveries</text>
+
+    <text x="560" y="0" font-family="'JetBrains Mono', monospace" font-size="28" font-weight="800" fill="#ffffff">10+ Countries</text>
+    <text x="560" y="22" font-family="'Inter', sans-serif" font-size="13" font-weight="500" fill="#64748b">Global Enterprise Clients</text>
+
+    <text x="1000" y="10" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" fill="#38bdf8" text-anchor="end">https://mayuroza.com</text>
+  </g>
+</svg>

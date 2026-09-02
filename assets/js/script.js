@@ -166,7 +166,7 @@ function initProjectFilter() {
 }
 
 /**
- * Accessible Screenshot Lightbox Modal
+ * Accessible Screenshot Lightbox Modal (WCAG 2.2 AA compliant)
  */
 function initScreenshotLightbox() {
     const lightbox = document.getElementById('screenshotLightbox');
@@ -180,19 +180,22 @@ function initScreenshotLightbox() {
 
     let currentImages = [];
     let currentIndex = 0;
+    let lastFocusedElement = null;
 
-    // Attach click handler to all screenshot thumbnails
-    document.querySelectorAll('.screenshot-thumb').forEach(thumb => {
+    // Attach click handler to all screenshot thumbnails and semantic thumbnail buttons
+    document.querySelectorAll('.screenshot-thumb, .screenshot-thumb-btn').forEach(thumb => {
         thumb.addEventListener('click', (e) => {
             e.preventDefault();
-            const parentCard = thumb.closest('.case-study-card, .delivery-card, .card-editorial');
+            lastFocusedElement = thumb;
+
+            const parentCard = thumb.closest('.case-study-card, .featured-case-study, .delivery-card, .card-editorial');
             const thumbsInCard = parentCard 
-                ? Array.from(parentCard.querySelectorAll('.screenshot-thumb img'))
+                ? Array.from(parentCard.querySelectorAll('.screenshot-thumb img, .screenshot-thumb-btn img'))
                 : [thumb.querySelector('img')];
 
             currentImages = thumbsInCard.map(img => ({
                 src: img.getAttribute('src') || img.src,
-                alt: img.getAttribute('alt') || 'Project Screenshot'
+                alt: img.getAttribute('alt') || 'Project Screenshot Preview'
             }));
 
             const clickedImg = thumb.querySelector('img');
@@ -208,13 +211,16 @@ function initScreenshotLightbox() {
         lightbox.classList.add('is-visible');
         lightbox.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
-        lightbox.focus();
+        if (closeBtn) closeBtn.focus();
     }
 
     function closeLightbox() {
         lightbox.classList.remove('is-visible');
         lightbox.setAttribute('aria-hidden', 'true');
         document.body.style.overflow = '';
+        if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+            lastFocusedElement.focus();
+        }
     }
 
     function updateLightboxContent() {
@@ -258,11 +264,51 @@ function initScreenshotLightbox() {
         }
     });
 
+    // Touch swipe support for mobile lightbox
+    let touchStartX = 0;
+    let touchEndX = 0;
+
+    lightbox.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    lightbox.addEventListener('touchend', (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        const diffX = touchEndX - touchStartX;
+        if (Math.abs(diffX) > 45) {
+            if (diffX < 0) {
+                showNext();
+            } else {
+                showPrev();
+            }
+        }
+    }, { passive: true });
+
+    // Keyboard navigation & Focus Trapping
     document.addEventListener('keydown', (e) => {
         if (!lightbox.classList.contains('is-visible')) return;
-        if (e.key === 'Escape') closeLightbox();
-        if (e.key === 'ArrowRight') showNext();
-        if (e.key === 'ArrowLeft') showPrev();
+
+        if (e.key === 'Escape') {
+            closeLightbox();
+        } else if (e.key === 'ArrowRight') {
+            showNext();
+        } else if (e.key === 'ArrowLeft') {
+            showPrev();
+        } else if (e.key === 'Tab') {
+            const focusables = Array.from(lightbox.querySelectorAll('button:not([style*="display: none"]), [tabindex]:not([tabindex="-1"])'));
+            if (!focusables.length) return;
+
+            const firstEl = focusables[0];
+            const lastEl = focusables[focusables.length - 1];
+
+            if (e.shiftKey && document.activeElement === firstEl) {
+                e.preventDefault();
+                lastEl.focus();
+            } else if (!e.shiftKey && document.activeElement === lastEl) {
+                e.preventDefault();
+                firstEl.focus();
+            }
+        }
     });
 }
 

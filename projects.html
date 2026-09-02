@@ -4,37 +4,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Enterprise Projects & Case Studies | Mayur Oza — Technical Lead & Architect</title>
+    <title>Production Projects &amp; Architecture Case Studies | Mayur Oza</title>
     <meta name="description"
         content="Explore 22 production case studies and web engineering deliveries engineered by Mayur Oza, including Laravel SaaS platforms, high-availability WordPress portals, Shopify storefronts, and Technical SEO.">
-    <meta name="keywords"
-        content="Mayur Oza Projects, Laravel Case Studies, Enterprise WordPress, WooCommerce Solutions, Shopify Liquid, Technical SEO, High Availability">
     <meta name="author" content="Mayur Oza">
     <link rel="canonical" href="https://mayuroza.com/projects.html">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mayuroza.com/projects.html">
-    <meta property="og:title" content="Enterprise Projects & Case Studies | Mayur Oza — Technical Lead">
+    <meta property="og:title" content="Production Projects &amp; Architecture Case Studies | Mayur Oza">
     <meta property="og:description"
         content="A comprehensive showcase of enterprise applications, SaaS backends, and digital platforms engineered by Mayur Oza.">
-    <meta property="og:image" content="https://mayuroza.com/assets/images/profile.jpg">
+    <meta property="og:image" content="https://mayuroza.com/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta property="og:site_name" content="Mayur Oza">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://mayuroza.com/projects.html">
-    <meta name="twitter:title" content="Enterprise Projects & Case Studies | Mayur Oza">
+    <meta name="twitter:title" content="Production Projects &amp; Architecture Case Studies | Mayur Oza">
     <meta name="twitter:description"
         content="A showcase of enterprise application delivery, SaaS products, and API solutions engineered by Mayur Oza.">
-    <meta name="twitter:image" content="https://mayuroza.com/assets/images/profile.jpg">
+    <meta name="twitter:image" content="https://mayuroza.com/assets/images/og-image.png">
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "Mayur Oza — Enterprise Projects & Case Studies",
+      "@id": "https://mayuroza.com/projects.html#collection",
+      "name": "Mayur Oza — Production Projects & Architecture Case Studies",
       "url": "https://mayuroza.com/projects.html",
       "description": "Enterprise software engineering case studies in Laravel, PHP, WordPress, Shopify, and Cloud DevOps by Mayur Oza.",
       "mainEntity": {
@@ -91,7 +92,12 @@
         })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
     <!-- End Google Tag Manager -->
 
-    <link rel="icon" type="image/x-icon" href="assets/images/profile.jpg">
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+    <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -168,69 +174,75 @@
         </div>
 
         <main class="site-main" id="main-content">
-            <!-- Page Header -->
-            <section class="section-padding-sm bg-subtle-glow border-bottom">
+            <!-- Page Header (Phase 7: Tightened Whitespace) -->
+            <section class="projects-header-section bg-subtle-glow border-bottom">
                 <div class="container-custom">
-                    <span class="section-header-eyebrow">PORTFOLIO ARCHIVE</span>
-                    <h1 class="mb-3">Selected Work & Production Case Studies</h1>
-                    <p class="lead-text max-w-800 mb-4">
+                    <span class="section-header-eyebrow">PORTFOLIO REPOSITORY</span>
+                    <h1 class="mb-2">Production Projects &amp; Architecture Case Studies</h1>
+                    <p class="lead-text max-w-800 mb-3">
                         A catalog of 22 production platforms, SaaS engines, government systems, and global web engineering deliveries. Engineered for high availability, security, speed, and real-world business outcomes.
                     </p>
 
-                    <!-- Interactive Filter Tabs -->
-                    <div class="filter-tabs-wrapper">
-                        <button class="filter-btn active" data-filter="all">
+                    <!-- Interactive Filter Tabs (Phase 8: Horizontal Scrolling on Mobile) -->
+                    <div class="filter-tabs-wrapper" role="tablist" aria-label="Project Categories">
+                        <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
                             <span>All Work</span>
                             <span class="filter-badge-count">22</span>
                         </button>
-                        <button class="filter-btn" data-filter="saas">
-                            <span>SaaS & Architecture</span>
+                        <button type="button" class="filter-btn" data-filter="saas" role="tab" aria-selected="false">
+                            <span>Architecture &amp; SaaS</span>
                             <span class="filter-badge-count">1</span>
                         </button>
-                        <button class="filter-btn" data-filter="govt">
-                            <span>Enterprise & Govt</span>
+                        <button type="button" class="filter-btn" data-filter="govt" role="tab" aria-selected="false">
+                            <span>Enterprise &amp; Govt</span>
                             <span class="filter-badge-count">2</span>
                         </button>
-                        <button class="filter-btn" data-filter="ecommerce">
-                            <span>eCommerce & Storefronts</span>
+                        <button type="button" class="filter-btn" data-filter="ecommerce" role="tab" aria-selected="false">
+                            <span>eCommerce</span>
                             <span class="filter-badge-count">4</span>
                         </button>
-                        <button class="filter-btn" data-filter="seo">
-                            <span>Web Engineering & SEO</span>
+                        <button type="button" class="filter-btn" data-filter="wordpress" role="tab" aria-selected="false">
+                            <span>CMS / WordPress</span>
+                            <span class="filter-badge-count">6</span>
+                        </button>
+                        <button type="button" class="filter-btn" data-filter="seo" role="tab" aria-selected="false">
+                            <span>Performance &amp; SEO</span>
                             <span class="filter-badge-count">15</span>
                         </button>
                     </div>
                 </div>
             </section>
 
-            <!-- Case Studies Section -->
-            <section class="section-padding">
+            <!-- Case Studies Section (Phase 7: Whitespace ~80px on desktop) -->
+            <section class="projects-content-section">
                 <div class="container-custom">
-                    <!-- SECTION A: FLAGSHIP ENTERPRISE CASE STUDIES (5 TOTAL) -->
+                    <!-- SECTION 1: FEATURED CASE STUDY (PHASE 6: ENABLRSALES DOMINANCE) -->
                     <div class="mb-4">
-                        <h2 class="h4 fw-bold mb-1">Flagship Architecture Case Studies</h2>
-                        <p class="text-muted small mb-4">In-depth problem-solution-impact breakdowns with technical metadata and screenshot verification.</p>
+                        <h2 class="h4 fw-bold mb-1">Featured Architecture Case Study</h2>
+                        <p class="text-muted small mb-3">Mission-critical enterprise SaaS platform engineered with Laravel backend and offline-first data sync.</p>
                     </div>
 
-                    <!-- 1. EnablrSales -->
-                    <article class="case-study-card reveal-on-scroll" data-category="saas">
+                    <!-- 1. EnablrSales (Visually Dominant) -->
+                    <article class="featured-case-study reveal-on-scroll" data-category="saas ecommerce">
+                        <span class="featured-badge-pill">FEATURED ARCHITECTURE CASE STUDY</span>
                         <div class="case-study-header">
                             <div>
                                 <div class="case-study-meta mb-2">
-                                    <span class="badge-category">SaaS Platform • Offline Sync</span>
+                                    <span class="badge-category">SaaS Platform • Offline-First Sync</span>
                                     <span class="badge-tag"><i class="fas fa-building me-1"></i>Vistaar Digital</span>
                                     <span class="badge-tag"><i class="fas fa-calendar me-1"></i>2022 - 2023</span>
                                 </div>
-                                <h3 class="mb-1">EnablrSales — Pharmaceutical Detailing & Sales Enablement SaaS</h3>
+                                <h3 class="mb-1">EnablrSales — Pharmaceutical Detailing &amp; Sales Enablement SaaS</h3>
                             </div>
                             <div class="d-flex flex-wrap gap-1">
                                 <span class="badge-tag">Laravel</span>
                                 <span class="badge-tag">Flutter Integration</span>
                                 <span class="badge-tag">REST APIs</span>
+                                <span class="badge-tag">SQLite Sync</span>
                                 <span class="badge-tag">MySQL</span>
-                                <span class="badge-tag">SQLite</span>
                             </div>
                         </div>
+
                         <div class="case-study-story-grid">
                             <div>
                                 <div class="story-block">
@@ -243,46 +255,60 @@
                                 </div>
                             </div>
                             <div>
-                                <div class="impact-callout">
-                                    <div class="impact-callout-title"><i class="fas fa-chart-line me-1"></i> Quantified Outcome</div>
-                                    <div class="impact-callout-text mb-2">40% improvement in field reporting efficiency and rep visibility, cutting field reporting data latency by 80%.</div>
-                                    <p class="text-muted small mb-0"><strong>Role:</strong> Lead Developer & Agile Project Manager</p>
+                                <!-- Dominant Metric Display (Phase 10) -->
+                                <div class="metric-stat-group">
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">80%</div>
+                                        <div class="metric-stat-lbl">Reporting Latency Reduction</div>
+                                    </div>
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">40%</div>
+                                        <div class="metric-stat-lbl">Field Reporting Efficiency</div>
+                                    </div>
                                 </div>
+                                <p class="text-muted small mb-0"><strong>Role:</strong> Lead Developer &amp; Agile Project Manager</p>
                             </div>
                         </div>
+
                         <div>
-                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Screenshots (Click to expand in full lightbox)</span>
+                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Production Interface Gallery (Swipeable on mobile)</span>
                             <div class="screenshot-grid">
-                                <div class="screenshot-thumb" title="EnablrSales Dashboard View">
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open EnablrSales Dashboard View preview">
                                     <img loading="lazy" src="assets/images/screenshots/enablr1.jpg" alt="EnablrSales Dashboard View" width="400" height="250">
                                     <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="EnablrSales Analytics & Reporting">
-                                    <img loading="lazy" src="assets/images/screenshots/enablr2.jpg" alt="EnablrSales Analytics" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open EnablrSales Analytics preview">
+                                    <img loading="lazy" src="assets/images/screenshots/enablr2.jpg" alt="EnablrSales Analytics &amp; Reporting" width="400" height="250">
                                     <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="EnablrSales Mobile Flow">
-                                    <img loading="lazy" src="assets/images/screenshots/enablr3.jpg" alt="EnablrSales Mobile Flow" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open EnablrSales Mobile Flow preview">
+                                    <img loading="lazy" src="assets/images/screenshots/enablr3.jpg" alt="EnablrSales Mobile Detailing Flow" width="400" height="250">
                                     <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="EnablrSales Administration Panel">
-                                    <img loading="lazy" src="assets/images/screenshots/enablr4.jpg" alt="EnablrSales Admin Area" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open EnablrSales Admin preview">
+                                    <img loading="lazy" src="assets/images/screenshots/enablr4.jpg" alt="EnablrSales Administration Panel" width="400" height="250">
                                     <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
+                                </button>
                             </div>
                         </div>
                     </article>
 
+                    <!-- SECTION 2: SELECTED ENGINEERING WORK (4 PROJECTS) -->
+                    <div class="mb-4 pt-3 border-top">
+                        <h2 class="h4 fw-bold mb-1">Selected Engineering Work</h2>
+                        <p class="text-muted small mb-4">Enterprise government portals, custom CMS data models, and high-conversion eCommerce storefronts.</p>
+                    </div>
+
                     <!-- 2. Kerala Climate Change Portal -->
-                    <article class="case-study-card reveal-on-scroll" data-category="govt">
+                    <article class="case-study-card reveal-on-scroll" data-category="govt wordpress">
                         <div class="case-study-header">
                             <div>
                                 <div class="case-study-meta mb-2">
-                                    <span class="badge-category">Government Portal • High Uptime</span>
+                                    <span class="badge-category">Government Portal • High Availability</span>
                                     <span class="badge-tag"><i class="fas fa-building me-1"></i>Vistaar Digital</span>
                                     <span class="badge-tag"><i class="fas fa-calendar me-1"></i>2023</span>
                                 </div>
-                                <h3 class="mb-1">Kerala Climate Change Portal — Big Data Environmental Platform</h3>
+                                <h3 class="mb-1">Kerala Climate Change Portal — Environmental Big Data Platform</h3>
                             </div>
                             <div class="d-flex flex-wrap gap-1">
                                 <span class="badge-tag">WordPress Core</span>
@@ -304,38 +330,40 @@
                                 </div>
                             </div>
                             <div>
-                                <div class="impact-callout">
-                                    <div class="impact-callout-title"><i class="fas fa-chart-line me-1"></i> Quantified Outcome</div>
-                                    <div class="impact-callout-text mb-2">Maintained 99.9% uptime with 35% server load reduction, centralizing multi-department environmental reporting.</div>
-                                    <p class="text-muted small mb-0"><strong>Role:</strong> Lead Developer & DevOps Engineer</p>
+                                <div class="metric-stat-group">
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">99.9%</div>
+                                        <div class="metric-stat-lbl">Platform Uptime</div>
+                                    </div>
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">35%</div>
+                                        <div class="metric-stat-lbl">Server Load Reduction</div>
+                                    </div>
                                 </div>
+                                <p class="text-muted small mb-0"><strong>Role:</strong> Lead Developer &amp; DevOps Engineer</p>
                             </div>
                         </div>
                         <div>
-                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Screenshots (Click to expand in full lightbox)</span>
+                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Screenshots (Swipeable on mobile)</span>
                             <div class="screenshot-grid">
-                                <div class="screenshot-thumb" title="Climate Portal Homepage">
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Climate Portal Homepage preview">
                                     <img loading="lazy" src="assets/images/screenshots/climate1.jpg" alt="Climate Portal Homepage" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Data Charts & Reporting Interface">
-                                    <img loading="lazy" src="assets/images/screenshots/climate2.jpg" alt="Data Charts Interface" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Greenhouse Gas Map Interface">
-                                    <img loading="lazy" src="assets/images/screenshots/climate3.jpg" alt="Greenhouse Gas Map" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Environmental Reports Repository">
-                                    <img loading="lazy" src="assets/images/screenshots/climate4.jpg" alt="Reports Repository" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Data Charts Interface preview">
+                                    <img loading="lazy" src="assets/images/screenshots/climate2.jpg" alt="Data Charts &amp; Reporting Interface" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Greenhouse Gas Map preview">
+                                    <img loading="lazy" src="assets/images/screenshots/climate3.jpg" alt="Greenhouse Gas Map Interface" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Environmental Reports preview">
+                                    <img loading="lazy" src="assets/images/screenshots/climate4.jpg" alt="Environmental Reports Repository" width="400" height="250">
+                                </button>
                             </div>
                         </div>
                     </article>
 
                     <!-- 3. Winconn Catalog -->
-                    <article class="case-study-card reveal-on-scroll" data-category="govt">
+                    <article class="case-study-card reveal-on-scroll" data-category="govt wordpress">
                         <div class="case-study-header">
                             <div>
                                 <div class="case-study-meta mb-2">
@@ -343,7 +371,7 @@
                                     <span class="badge-tag"><i class="fas fa-building me-1"></i>Vistaar Digital</span>
                                     <span class="badge-tag"><i class="fas fa-calendar me-1"></i>2022</span>
                                 </div>
-                                <h3 class="mb-1">Winconn Catalog — Industrial Manufacturing CMS & Technical Catalog</h3>
+                                <h3 class="mb-1">Winconn Catalog — Industrial Manufacturing CMS &amp; Technical Catalog</h3>
                             </div>
                             <div class="d-flex flex-wrap gap-1">
                                 <span class="badge-tag">WordPress</span>
@@ -356,46 +384,48 @@
                             <div>
                                 <div class="story-block">
                                     <div class="story-block-label text-danger"><i class="fas fa-exclamation-triangle"></i> Challenge</div>
-                                    <p class="story-block-content">Structuring and serving thousands of industrial manufacturing components, specifications, technical blueprints, and downloadable documentation without introducing database bottlenecks or developer maintenance friction.</p>
+                                    <p class="story-block-content">Structuring and serving thousands of industrial manufacturing components, specifications, technical blueprints, and downloadable documentation without introducing database bottlenecks.</p>
                                 </div>
                                 <div class="story-block">
                                     <div class="story-block-label text-primary"><i class="fas fa-cogs"></i> Technical Solution</div>
-                                    <p class="story-block-content">Created a normalized data architecture utilizing Advanced Custom Fields (ACF Pro) and Custom Post Types (CPT) with dedicated query indexes. Structured modular Gutenberg blocks for the corporate content team.</p>
+                                    <p class="story-block-content">Created a normalized data architecture utilizing Advanced Custom Fields (ACF Pro) and Custom Post Types (CPT) with dedicated query indexes. Structured modular Gutenberg blocks for the content team.</p>
                                 </div>
                             </div>
                             <div>
-                                <div class="impact-callout">
-                                    <div class="impact-callout-title"><i class="fas fa-chart-line me-1"></i> Quantified Outcome</div>
-                                    <div class="impact-callout-text mb-2">60% reduction in developer dependency and update timelines, allowing the marketing team to manage thousands of parts directly.</div>
-                                    <p class="text-muted small mb-0"><strong>Role:</strong> Project Manager & Senior Developer</p>
+                                <div class="metric-stat-group">
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">60%</div>
+                                        <div class="metric-stat-lbl">Update Time Reduction</div>
+                                    </div>
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">1000s</div>
+                                        <div class="metric-stat-lbl">Indexed Part Numbers</div>
+                                    </div>
                                 </div>
+                                <p class="text-muted small mb-0"><strong>Role:</strong> Project Manager &amp; Senior Developer</p>
                             </div>
                         </div>
                         <div>
-                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Screenshots (Click to expand in full lightbox)</span>
+                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Screenshots (Swipeable on mobile)</span>
                             <div class="screenshot-grid">
-                                <div class="screenshot-thumb" title="Winconn Parts Catalog Interface">
-                                    <img loading="lazy" src="assets/images/screenshots/winconn1.jpg" alt="Parts Catalog UI" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Custom ACF Pro Administration Panel">
-                                    <img loading="lazy" src="assets/images/screenshots/winconn2.jpg" alt="Dynamic ACF Admin Panel" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Filter Queries & Search Flow">
-                                    <img loading="lazy" src="assets/images/screenshots/winconn3.jpg" alt="Filter Queries View" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Technical Specification PDFs Schema">
-                                    <img loading="lazy" src="assets/images/screenshots/winconn4.jpg" alt="Technical Schema PDFs" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Winconn Parts Catalog preview">
+                                    <img loading="lazy" src="assets/images/screenshots/winconn1.jpg" alt="Winconn Parts Catalog Interface" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Dynamic ACF Panel preview">
+                                    <img loading="lazy" src="assets/images/screenshots/winconn2.jpg" alt="Custom ACF Pro Administration Panel" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Filter Queries preview">
+                                    <img loading="lazy" src="assets/images/screenshots/winconn3.jpg" alt="Filter Queries &amp; Search Flow" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Specification PDFs preview">
+                                    <img loading="lazy" src="assets/images/screenshots/winconn4.jpg" alt="Technical Specification Schema" width="400" height="250">
+                                </button>
                             </div>
                         </div>
                     </article>
 
-                    <!-- 4. Orchids Care -->
-                    <article class="case-study-card reveal-on-scroll" data-category="ecommerce">
+                    <!-- 4. Orchids Care (Phase 15: Credibility Audit) -->
+                    <article class="case-study-card reveal-on-scroll" data-category="ecommerce wordpress">
                         <div class="case-study-header">
                             <div>
                                 <div class="case-study-meta mb-2">
@@ -403,7 +433,7 @@
                                     <span class="badge-tag"><i class="fas fa-building me-1"></i>Savit Interactive</span>
                                     <span class="badge-tag"><i class="fas fa-calendar me-1"></i>2021</span>
                                 </div>
-                                <h3 class="mb-1">Orchids Care — Healthcare & Pharmaceutical E-Commerce Pipeline</h3>
+                                <h3 class="mb-1">Orchids Care — Healthcare &amp; Pharmaceutical E-Commerce Pipeline</h3>
                             </div>
                             <div class="d-flex flex-wrap gap-1">
                                 <span class="badge-tag">WooCommerce</span>
@@ -420,36 +450,38 @@
                                 </div>
                                 <div class="story-block">
                                     <div class="story-block-label text-primary"><i class="fas fa-cogs"></i> Technical Solution</div>
-                                    <p class="story-block-content">Engineered a bespoke WooCommerce checkout API pipeline featuring encrypted prescription upload states, synchronized inventory scripts with physical pharmacies, and integrated payment gateways.</p>
+                                    <p class="story-block-content">Engineered a bespoke WooCommerce checkout API pipeline featuring controlled and encrypted prescription-document handling, synchronized inventory scripts with physical pharmacies, and integrated payment gateways.</p>
                                 </div>
                             </div>
                             <div>
-                                <div class="impact-callout">
-                                    <div class="impact-callout-title"><i class="fas fa-chart-line me-1"></i> Quantified Outcome</div>
-                                    <div class="impact-callout-text mb-2">25% increase in e-commerce checkout conversions, with frictionless encrypted medical document uploads.</div>
-                                    <p class="text-muted small mb-0"><strong>Role:</strong> Senior Web Developer</p>
+                                <div class="metric-stat-group">
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">25%</div>
+                                        <div class="metric-stat-lbl">Checkout Conversion Increase</div>
+                                    </div>
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">100%</div>
+                                        <div class="metric-stat-lbl">Encrypted Upload Handling</div>
+                                    </div>
                                 </div>
+                                <p class="text-muted small mb-0"><strong>Role:</strong> Senior Web Developer</p>
                             </div>
                         </div>
                         <div>
-                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Screenshots (Click to expand in full lightbox)</span>
+                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Screenshots (Swipeable on mobile)</span>
                             <div class="screenshot-grid">
-                                <div class="screenshot-thumb" title="Prescription Upload Portal Flow">
-                                    <img loading="lazy" src="assets/images/screenshots/orchids1.jpg" alt="Prescription Upload Portal" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Custom Checkout Gate">
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Prescription Upload Flow preview">
+                                    <img loading="lazy" src="assets/images/screenshots/orchids1.jpg" alt="Prescription Upload Portal Flow" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Custom Checkout Gate preview">
                                     <img loading="lazy" src="assets/images/screenshots/orchids2.jpg" alt="Custom Checkout Gate" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Inventory Sync Logic Flow">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Inventory Sync Flow preview">
                                     <img loading="lazy" src="assets/images/screenshots/orchids3.jpg" alt="Inventory Sync Flow" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Customer Healthcare Portal">
-                                    <img loading="lazy" src="assets/images/screenshots/orchids4.jpg" alt="Customer Portal Page" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Customer Portal preview">
+                                    <img loading="lazy" src="assets/images/screenshots/orchids4.jpg" alt="Customer Healthcare Portal" width="400" height="250">
+                                </button>
                             </div>
                         </div>
                     </article>
@@ -463,7 +495,7 @@
                                     <span class="badge-tag"><i class="fas fa-building me-1"></i>Vistaar Digital</span>
                                     <span class="badge-tag"><i class="fas fa-calendar me-1"></i>2022</span>
                                 </div>
-                                <h3 class="mb-1">ElemntLife — D2C Wellness Storefront & Subscription Engine</h3>
+                                <h3 class="mb-1">ElemntLife — D2C Wellness Storefront &amp; Subscription Engine</h3>
                             </div>
                             <div class="d-flex flex-wrap gap-1">
                                 <span class="badge-tag">Shopify Liquid</span>
@@ -484,48 +516,48 @@
                                 </div>
                             </div>
                             <div>
-                                <div class="impact-callout">
-                                    <div class="impact-callout-title"><i class="fas fa-chart-line me-1"></i> Quantified Outcome</div>
-                                    <div class="impact-callout-text mb-2">Lifted mobile Lighthouse speed score from 45 to 88 (50% speedup) and increased checkout conversions by 18%.</div>
-                                    <p class="text-muted small mb-0"><strong>Role:</strong> Lead Web Developer</p>
+                                <div class="metric-stat-group">
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">88</div>
+                                        <div class="metric-stat-lbl">Lighthouse Mobile Score (from 45)</div>
+                                    </div>
+                                    <div class="metric-stat-unit">
+                                        <div class="metric-stat-val">18%</div>
+                                        <div class="metric-stat-lbl">Checkout Conversion Increase</div>
+                                    </div>
                                 </div>
+                                <p class="text-muted small mb-0"><strong>Role:</strong> Lead Web Developer</p>
                             </div>
                         </div>
                         <div>
-                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Screenshots (Click to expand in full lightbox)</span>
+                            <span class="mono-text text-muted small fw-semibold d-block mb-2"><i class="fas fa-images me-1"></i> Screenshots (Swipeable on mobile)</span>
                             <div class="screenshot-grid">
-                                <div class="screenshot-thumb" title="D2C Storefront View">
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open D2C Storefront preview">
                                     <img loading="lazy" src="assets/images/screenshots/elemnt1.jpg" alt="D2C Storefront View" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="ReCharge Subscription Workflow">
-                                    <img loading="lazy" src="assets/images/screenshots/elemnt2.jpg" alt="ReCharge Subscriptions" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Lighthouse Mobile Score 88">
-                                    <img loading="lazy" src="assets/images/screenshots/elemnt3.jpg" alt="Page Speed Lighthouse" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
-                                <div class="screenshot-thumb" title="Optimized Cart & Checkout Flow">
-                                    <img loading="lazy" src="assets/images/screenshots/elemnt4.jpg" alt="Cart Optimization Flow" width="400" height="250">
-                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
-                                </div>
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ReCharge Subscriptions preview">
+                                    <img loading="lazy" src="assets/images/screenshots/elemnt2.jpg" alt="ReCharge Subscription Workflow" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Lighthouse Mobile Score preview">
+                                    <img loading="lazy" src="assets/images/screenshots/elemnt3.jpg" alt="Lighthouse Mobile Score 88" width="400" height="250">
+                                </button>
+                                <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open Cart Optimization preview">
+                                    <img loading="lazy" src="assets/images/screenshots/elemnt4.jpg" alt="Optimized Cart &amp; Checkout Flow" width="400" height="250">
+                                </button>
                             </div>
                         </div>
                     </article>
 
-                    <!-- SECTION B: WEB ENGINEERING & TECHNICAL SEO DELIVERIES (17 TOTAL) -->
+                    <!-- SECTION 3: ADDITIONAL PRODUCTION WORK (17 CLIENT DELIVERIES) -->
                     <div class="pt-5 mt-4 border-top">
-                        <div class="d-flex align-items-center justify-content-between mb-4">
-                            <div>
-                                <h2 class="h4 fw-bold mb-1">Web Engineering & Technical SEO Client Deliveries</h2>
-                                <p class="text-muted small mb-0">Direct client storefronts, corporate directories, and international search engine optimization campaigns.</p>
-                            </div>
+                        <div class="mb-4">
+                            <h2 class="h4 fw-bold mb-1">Additional Production Deliveries &amp; Technical SEO</h2>
+                            <p class="text-muted small mb-0">Verified storefronts, corporate directories, and international search engine optimization campaigns.</p>
                         </div>
 
                         <div class="deliveries-grid">
-                            <!-- Delivery 1: applesolutions.in -->
-                            <div class="delivery-card reveal-on-scroll" data-category="ecommerce seo">
+                            <!-- Delivery 1 -->
+                            <div class="delivery-card reveal-on-scroll" data-category="ecommerce wordpress seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">applesolutions.in</h3>
@@ -535,33 +567,33 @@
                                 </div>
                                 <p class="delivery-desc">Engineered full-stack WooCommerce store solutions including database schema optimization, custom checkout gates, and inventory sync scripts.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/applesolutions1.jpg" alt="applesolutions.in Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/applesolutions2.jpg" alt="applesolutions.in Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/applesolutions3.jpg" alt="applesolutions.in Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/applesolutions4.jpg" alt="applesolutions.in Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions Screen 1"><img loading="lazy" src="assets/images/screenshots/applesolutions1.jpg" alt="applesolutions.in Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions Screen 2"><img loading="lazy" src="assets/images/screenshots/applesolutions2.jpg" alt="applesolutions.in Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions Screen 3"><img loading="lazy" src="assets/images/screenshots/applesolutions3.jpg" alt="applesolutions.in Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions Screen 4"><img loading="lazy" src="assets/images/screenshots/applesolutions4.jpg" alt="applesolutions.in Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 2: centurybattery.com.my -->
+                            <!-- Delivery 2 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo ecommerce">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">centurybattery.com.my</h3>
                                         <span class="delivery-scope-badge">Scope: Technical SEO Execution • Malaysia</span>
                                     </div>
-                                    <span class="badge-tag">SEO & Commerce</span>
+                                    <span class="badge-tag">SEO &amp; Commerce</span>
                                 </div>
                                 <p class="delivery-desc">Executed comprehensive technical and content SEO strategies, improving keyword index visibility and organic search rankings by over 120%.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/centurybattery1.jpg" alt="centurybattery.com.my Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/centurybattery2.jpg" alt="centurybattery.com.my Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/centurybattery3.jpg" alt="centurybattery.com.my Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/centurybattery4.jpg" alt="centurybattery.com.my Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery Screen 1"><img loading="lazy" src="assets/images/screenshots/centurybattery1.jpg" alt="centurybattery.com.my Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery Screen 2"><img loading="lazy" src="assets/images/screenshots/centurybattery2.jpg" alt="centurybattery.com.my Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery Screen 3"><img loading="lazy" src="assets/images/screenshots/centurybattery3.jpg" alt="centurybattery.com.my Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery Screen 4"><img loading="lazy" src="assets/images/screenshots/centurybattery4.jpg" alt="centurybattery.com.my Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 3: cspbankmitra.com -->
-                            <div class="delivery-card reveal-on-scroll" data-category="seo">
+                            <!-- Delivery 3 -->
+                            <div class="delivery-card reveal-on-scroll" data-category="wordpress seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">cspbankmitra.com</h3>
@@ -571,32 +603,32 @@
                                 </div>
                                 <p class="delivery-desc">Built a public informative directory portal with custom fields registration databases and verification workflows for banking correspondents.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/cspbankmitra1.jpg" alt="cspbankmitra.com Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/cspbankmitra2.jpg" alt="cspbankmitra.com Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/cspbankmitra3.jpg" alt="cspbankmitra.com Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/cspbankmitra4.jpg" alt="cspbankmitra.com Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra Screen 1"><img loading="lazy" src="assets/images/screenshots/cspbankmitra1.jpg" alt="cspbankmitra.com Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra Screen 2"><img loading="lazy" src="assets/images/screenshots/cspbankmitra2.jpg" alt="cspbankmitra.com Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra Screen 3"><img loading="lazy" src="assets/images/screenshots/cspbankmitra3.jpg" alt="cspbankmitra.com Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra Screen 4"><img loading="lazy" src="assets/images/screenshots/cspbankmitra4.jpg" alt="cspbankmitra.com Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 4: drpradeeptripathi.com -->
-                            <div class="delivery-card reveal-on-scroll" data-category="seo">
+                            <!-- Delivery 4 -->
+                            <div class="delivery-card reveal-on-scroll" data-category="wordpress seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">drpradeeptripathi.com</h3>
-                                        <span class="delivery-scope-badge">Scope: Medical Brand & Speed Optimization</span>
+                                        <span class="delivery-scope-badge">Scope: Medical Brand &amp; Speed Optimization</span>
                                     </div>
                                     <span class="badge-tag">Medical Brand</span>
                                 </div>
-                                <p class="delivery-desc">Programmed a premium personal brand layout for a medical consultant, integrating appointment managers and speed optimization.</p>
+                                <p class="delivery-desc">Programmed a personal brand layout for a medical consultant, integrating appointment managers and Core Web Vitals speed optimization.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi1.jpg" alt="drpradeeptripathi.com Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi2.jpg" alt="drpradeeptripathi.com Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi3.jpg" alt="drpradeeptripathi.com Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi4.jpg" alt="drpradeeptripathi.com Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi Screen 1"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi1.jpg" alt="drpradeeptripathi.com Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi Screen 2"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi2.jpg" alt="drpradeeptripathi.com Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi Screen 3"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi3.jpg" alt="drpradeeptripathi.com Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi Screen 4"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi4.jpg" alt="drpradeeptripathi.com Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 5: ecicogroup.com -->
+                            <!-- Delivery 5 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo">
                                 <div class="delivery-header">
                                     <div>
@@ -605,71 +637,71 @@
                                     </div>
                                     <span class="badge-tag">Corporate</span>
                                 </div>
-                                <p class="delivery-desc">Structured a high-level corporate identity portal showcasing manufacturing capabilities, industrial verticals, and global partner networks.</p>
+                                <p class="delivery-desc">Structured a corporate identity portal showcasing manufacturing capabilities, industrial verticals, and global partner networks.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/ecicogroup1.jpg" alt="ecicogroup.com Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/ecicogroup2.jpg" alt="ecicogroup.com Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/ecicogroup3.jpg" alt="ecicogroup.com Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/ecicogroup4.jpg" alt="ecicogroup.com Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup Screen 1"><img loading="lazy" src="assets/images/screenshots/ecicogroup1.jpg" alt="ecicogroup.com Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup Screen 2"><img loading="lazy" src="assets/images/screenshots/ecicogroup2.jpg" alt="ecicogroup.com Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup Screen 3"><img loading="lazy" src="assets/images/screenshots/ecicogroup3.jpg" alt="ecicogroup.com Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup Screen 4"><img loading="lazy" src="assets/images/screenshots/ecicogroup4.jpg" alt="ecicogroup.com Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 6: feeonlyinvestmentadvisers.com -->
+                            <!-- Delivery 6 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">feeonlyinvestmentadvisers.com</h3>
-                                        <span class="delivery-scope-badge">Scope: Financial Compliance & Lead Generation</span>
+                                        <span class="delivery-scope-badge">Scope: Financial Compliance &amp; Lead Generation</span>
                                     </div>
                                     <span class="badge-tag">Financial Advisory</span>
                                 </div>
-                                <p class="delivery-desc">Engineered an investment advisory portal with strict compliance disclaimers, secure client inquiry pipelines, and financial calculators.</p>
+                                <p class="delivery-desc">Engineered an investment advisory portal with compliance disclaimers, secure client inquiry pipelines, and financial calculators.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/feeonly1.jpg" alt="feeonly Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/feeonly2.jpg" alt="feeonly Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/feeonly3.jpg" alt="feeonly Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/feeonly4.jpg" alt="feeonly Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonly Screen 1"><img loading="lazy" src="assets/images/screenshots/feeonly1.jpg" alt="feeonly Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonly Screen 2"><img loading="lazy" src="assets/images/screenshots/feeonly2.jpg" alt="feeonly Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonly Screen 3"><img loading="lazy" src="assets/images/screenshots/feeonly3.jpg" alt="feeonly Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonly Screen 4"><img loading="lazy" src="assets/images/screenshots/feeonly4.jpg" alt="feeonly Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 7: jaegerbath.com -->
+                            <!-- Delivery 7 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo ecommerce">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">jaegerbath.com</h3>
-                                        <span class="delivery-scope-badge">Scope: Luxury Bathware Catalog & Spec Sheets</span>
+                                        <span class="delivery-scope-badge">Scope: Luxury Bathware Catalog &amp; Spec Sheets</span>
                                     </div>
                                     <span class="badge-tag">Luxury Catalog</span>
                                 </div>
                                 <p class="delivery-desc">Developed a high-resolution visual catalog showcasing luxury sanitaryware products with dynamic dimension filters and CAD blueprint downloads.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/jaegerbath1.jpg" alt="jaegerbath Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/jaegerbath2.jpg" alt="jaegerbath Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/jaegerbath3.jpg" alt="jaegerbath Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/jaegerbath4.jpg" alt="jaegerbath Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath Screen 1"><img loading="lazy" src="assets/images/screenshots/jaegerbath1.jpg" alt="jaegerbath Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath Screen 2"><img loading="lazy" src="assets/images/screenshots/jaegerbath2.jpg" alt="jaegerbath Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath Screen 3"><img loading="lazy" src="assets/images/screenshots/jaegerbath3.jpg" alt="jaegerbath Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath Screen 4"><img loading="lazy" src="assets/images/screenshots/jaegerbath4.jpg" alt="jaegerbath Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 8: megaplast.in -->
+                            <!-- Delivery 8 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">megaplast.in</h3>
-                                        <span class="delivery-scope-badge">Scope: Geomembrane & Packaging Manufacturer</span>
+                                        <span class="delivery-scope-badge">Scope: Geomembrane &amp; Packaging Manufacturer</span>
                                     </div>
                                     <span class="badge-tag">Manufacturing</span>
                                 </div>
                                 <p class="delivery-desc">Designed an industrial corporate platform outlining environmental geotextile solutions, global quality certifications, and custom extrusion inquiries.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/megaplast1.jpg" alt="megaplast Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/megaplast2.jpg" alt="megaplast Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/megaplast3.jpg" alt="megaplast Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/megaplast4.jpg" alt="megaplast Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast Screen 1"><img loading="lazy" src="assets/images/screenshots/megaplast1.jpg" alt="megaplast Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast Screen 2"><img loading="lazy" src="assets/images/screenshots/megaplast2.jpg" alt="megaplast Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast Screen 3"><img loading="lazy" src="assets/images/screenshots/megaplast3.jpg" alt="megaplast Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast Screen 4"><img loading="lazy" src="assets/images/screenshots/megaplast4.jpg" alt="megaplast Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 9: plantscience.shop -->
-                            <div class="delivery-card reveal-on-scroll" data-category="ecommerce seo">
+                            <!-- Delivery 9 -->
+                            <div class="delivery-card reveal-on-scroll" data-category="ecommerce wordpress seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">plantscience.shop</h3>
@@ -679,14 +711,14 @@
                                 </div>
                                 <p class="delivery-desc">Engineered an herbal and organic wellness store with custom bundle configurations, real-time reviews integration, and optimized cart flows.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/plantscience1.jpg" alt="plantscience Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/plantscience2.jpg" alt="plantscience Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/plantscience3.jpg" alt="plantscience Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/plantscience4.jpg" alt="plantscience Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience Screen 1"><img loading="lazy" src="assets/images/screenshots/plantscience1.jpg" alt="plantscience Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience Screen 2"><img loading="lazy" src="assets/images/screenshots/plantscience2.jpg" alt="plantscience Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience Screen 3"><img loading="lazy" src="assets/images/screenshots/plantscience3.jpg" alt="plantscience Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience Screen 4"><img loading="lazy" src="assets/images/screenshots/plantscience4.jpg" alt="plantscience Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 10: rusticblends.in -->
+                            <!-- Delivery 10 -->
                             <div class="delivery-card reveal-on-scroll" data-category="ecommerce seo">
                                 <div class="delivery-header">
                                     <div>
@@ -697,86 +729,86 @@
                                 </div>
                                 <p class="delivery-desc">Developed an artisanal apparel storefront with size recommendation matrices, visual variant switchers, and payment gateway automation.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/rusticblends1.jpg" alt="rusticblends Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/rusticblends2.jpg" alt="rusticblends Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/rusticblends3.jpg" alt="rusticblends Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/rusticblends4.jpg" alt="rusticblends Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends Screen 1"><img loading="lazy" src="assets/images/screenshots/rusticblends1.jpg" alt="rusticblends Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends Screen 2"><img loading="lazy" src="assets/images/screenshots/rusticblends2.jpg" alt="rusticblends Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends Screen 3"><img loading="lazy" src="assets/images/screenshots/rusticblends3.jpg" alt="rusticblends Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends Screen 4"><img loading="lazy" src="assets/images/screenshots/rusticblends4.jpg" alt="rusticblends Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 11: kemphasol.in -->
+                            <!-- Delivery 11 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">kemphasol.in</h3>
-                                        <span class="delivery-scope-badge">Scope: Chemical Solutions & Coating Catalog</span>
+                                        <span class="delivery-scope-badge">Scope: Chemical Solutions &amp; Coating Catalog</span>
                                     </div>
                                     <span class="badge-tag">Industrial Chemical</span>
                                 </div>
                                 <p class="delivery-desc">Structured chemical formulation catalogs with safety data sheet (MSDS) downloads, industrial application matrices, and distributor lead forms.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/kemphasol1.jpg" alt="kemphasol Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/kemphasol2.jpg" alt="kemphasol Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/kemphasol3.jpg" alt="kemphasol Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/kemphasol4.jpg" alt="kemphasol Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol Screen 1"><img loading="lazy" src="assets/images/screenshots/kemphasol1.jpg" alt="kemphasol Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol Screen 2"><img loading="lazy" src="assets/images/screenshots/kemphasol2.jpg" alt="kemphasol Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol Screen 3"><img loading="lazy" src="assets/images/screenshots/kemphasol3.jpg" alt="kemphasol Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol Screen 4"><img loading="lazy" src="assets/images/screenshots/kemphasol4.jpg" alt="kemphasol Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 12: tastestudio.ae -->
+                            <!-- Delivery 12 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">tastestudio.ae</h3>
-                                        <span class="delivery-scope-badge">Scope: Dubai Hospitality & Gourmet Catering</span>
+                                        <span class="delivery-scope-badge">Scope: Dubai Hospitality &amp; Gourmet Catering</span>
                                     </div>
                                     <span class="badge-tag">Hospitality UAE</span>
                                 </div>
                                 <p class="delivery-desc">Engineered an interactive catering menu configurator and booking inquiry pipeline tailored for corporate events and luxury VIP banquets in Dubai.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/tastestudio1.jpg" alt="tastestudio Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/tastestudio2.jpg" alt="tastestudio Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/tastestudio3.jpg" alt="tastestudio Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/tastestudio4.jpg" alt="tastestudio Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio Screen 1"><img loading="lazy" src="assets/images/screenshots/tastestudio1.jpg" alt="tastestudio Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio Screen 2"><img loading="lazy" src="assets/images/screenshots/tastestudio2.jpg" alt="tastestudio Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio Screen 3"><img loading="lazy" src="assets/images/screenshots/tastestudio3.jpg" alt="tastestudio Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio Screen 4"><img loading="lazy" src="assets/images/screenshots/tastestudio4.jpg" alt="tastestudio Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 13: penguinlimo.com.au -->
+                            <!-- Delivery 13 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">penguinlimo.com.au</h3>
-                                        <span class="delivery-scope-badge">Scope: Australian Chauffeur Fleet & Booking</span>
+                                        <span class="delivery-scope-badge">Scope: Australian Chauffeur Fleet &amp; Booking</span>
                                     </div>
                                     <span class="badge-tag">Fleet Australia</span>
                                 </div>
                                 <p class="delivery-desc">Built a luxury airport transfer and chauffeur booking portal for Sydney/Melbourne corporate travelers with quote estimators and vehicle fleet showcases.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/penguinlimo1.jpg" alt="penguinlimo Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/penguinlimo2.jpg" alt="penguinlimo Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/penguinlimo3.jpg" alt="penguinlimo Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/penguinlimo4.jpg" alt="penguinlimo Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo Screen 1"><img loading="lazy" src="assets/images/screenshots/penguinlimo1.jpg" alt="penguinlimo Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo Screen 2"><img loading="lazy" src="assets/images/screenshots/penguinlimo2.jpg" alt="penguinlimo Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo Screen 3"><img loading="lazy" src="assets/images/screenshots/penguinlimo3.jpg" alt="penguinlimo Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo Screen 4"><img loading="lazy" src="assets/images/screenshots/penguinlimo4.jpg" alt="penguinlimo Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 14: shutters4u.com.au -->
+                            <!-- Delivery 14 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">shutters4u.com.au</h3>
-                                        <span class="delivery-scope-badge">Scope: Custom Shutter Quote & Installation</span>
+                                        <span class="delivery-scope-badge">Scope: Custom Shutter Quote &amp; Installation</span>
                                     </div>
                                     <span class="badge-tag">Home Improvement AU</span>
                                 </div>
                                 <p class="delivery-desc">Engineered an interactive window dimension calculator and quote generation funnel for plantation shutters and outdoor security blinds.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/shutters4u1.jpg" alt="shutters4u Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/shutters4u2.jpg" alt="shutters4u Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/shutters4u3.jpg" alt="shutters4u Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/shutters4u4.jpg" alt="shutters4u Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u Screen 1"><img loading="lazy" src="assets/images/screenshots/shutters4u1.jpg" alt="shutters4u Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u Screen 2"><img loading="lazy" src="assets/images/screenshots/shutters4u2.jpg" alt="shutters4u Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u Screen 3"><img loading="lazy" src="assets/images/screenshots/shutters4u3.jpg" alt="shutters4u Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u Screen 4"><img loading="lazy" src="assets/images/screenshots/shutters4u4.jpg" alt="shutters4u Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 15: crowncorporate.com.au -->
+                            <!-- Delivery 15 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo">
                                 <div class="delivery-header">
                                     <div>
@@ -787,46 +819,46 @@
                                 </div>
                                 <p class="delivery-desc">Developed a B2B uniform and apparel ordering catalog with bulk quote forms, embroidery specification uploads, and client account portals.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/crowncorporate1.jpg" alt="crowncorporate Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/crowncorporate2.jpg" alt="crowncorporate Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/crowncorporate3.jpg" alt="crowncorporate Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/crowncorporate4.jpg" alt="crowncorporate Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate Screen 1"><img loading="lazy" src="assets/images/screenshots/crowncorporate1.jpg" alt="crowncorporate Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate Screen 2"><img loading="lazy" src="assets/images/screenshots/crowncorporate2.jpg" alt="crowncorporate Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate Screen 3"><img loading="lazy" src="assets/images/screenshots/crowncorporate3.jpg" alt="crowncorporate Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate Screen 4"><img loading="lazy" src="assets/images/screenshots/crowncorporate4.jpg" alt="crowncorporate Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 16: iconicbrownlash.com.au -->
-                            <div class="delivery-card reveal-on-scroll" data-category="ecommerce seo">
+                            <!-- Delivery 16 -->
+                            <div class="delivery-card reveal-on-scroll" data-category="ecommerce wordpress seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">iconicbrownlash.com.au</h3>
-                                        <span class="delivery-scope-badge">Scope: Beauty Academy & Cosmetic Booking</span>
+                                        <span class="delivery-scope-badge">Scope: Beauty Academy &amp; Cosmetic Booking</span>
                                     </div>
-                                    <span class="badge-tag">eCommerce & Booking</span>
+                                    <span class="badge-tag">eCommerce &amp; Booking</span>
                                 </div>
                                 <p class="delivery-desc">Integrated training course reservation calendars, student deposit checkouts, and professional lash supply distribution via WooCommerce.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash1.jpg" alt="iconicbrownlash Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash2.jpg" alt="iconicbrownlash Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash3.jpg" alt="iconicbrownlash Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash4.jpg" alt="iconicbrownlash Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash Screen 1"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash1.jpg" alt="iconicbrownlash Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash Screen 2"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash2.jpg" alt="iconicbrownlash Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash Screen 3"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash3.jpg" alt="iconicbrownlash Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash Screen 4"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash4.jpg" alt="iconicbrownlash Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
 
-                            <!-- Delivery 17: spartansteel.com.au -->
+                            <!-- Delivery 17 -->
                             <div class="delivery-card reveal-on-scroll" data-category="seo">
                                 <div class="delivery-header">
                                     <div>
                                         <h3 class="delivery-title">spartansteel.com.au</h3>
-                                        <span class="delivery-scope-badge">Scope: Structural Steel Supply & Australian SEO</span>
+                                        <span class="delivery-scope-badge">Scope: Structural Steel Supply &amp; Australian SEO</span>
                                     </div>
                                     <span class="badge-tag">Industrial SEO</span>
                                 </div>
                                 <p class="delivery-desc">Implemented semantic metadata structures, localized Australian suburb targeting, and link index crawl fixes for structural steel fabrication.</p>
                                 <div class="screenshot-grid">
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/spartansteel1.jpg" alt="spartansteel Screen 1" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/spartansteel2.jpg" alt="spartansteel Screen 2" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/spartansteel3.jpg" alt="spartansteel Screen 3" width="200" height="125"></div>
-                                    <div class="screenshot-thumb"><img loading="lazy" src="assets/images/screenshots/spartansteel4.jpg" alt="spartansteel Screen 4" width="200" height="125"></div>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel Screen 1"><img loading="lazy" src="assets/images/screenshots/spartansteel1.jpg" alt="spartansteel Screen 1" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel Screen 2"><img loading="lazy" src="assets/images/screenshots/spartansteel2.jpg" alt="spartansteel Screen 2" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel Screen 3"><img loading="lazy" src="assets/images/screenshots/spartansteel3.jpg" alt="spartansteel Screen 3" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel Screen 4"><img loading="lazy" src="assets/images/screenshots/spartansteel4.jpg" alt="spartansteel Screen 4" width="200" height="125"></button>
                                 </div>
                             </div>
                         </div>
@@ -844,7 +876,7 @@
                             <img src="assets/images/profile.jpg" alt="Mayur Oza" width="38" height="38" class="brand-avatar">
                             <div class="brand-info">
                                 <span class="brand-name">MAYUR OZA</span>
-                                <span class="brand-role">Technical Lead & Architect</span>
+                                <span class="brand-role">Technical Lead &amp; Full-Stack Architect</span>
                             </div>
                         </div>
                         <p class="text-muted small max-w-400 mb-3">
@@ -861,9 +893,9 @@
                         <h4 class="h6 fw-bold text-uppercase mono-text mb-3">Site Directory</h4>
                         <ul class="list-unstyled d-flex flex-column gap-2 small">
                             <li><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
-                            <li><a href="projects.html" class="text-muted text-decoration-none">Selected Work & Case Studies</a></li>
-                            <li><a href="experience.html" class="text-muted text-decoration-none">Career Timeline & Leadership</a></li>
-                            <li><a href="about.html" class="text-muted text-decoration-none">About & Engineering Philosophy</a></li>
+                            <li><a href="projects.html" class="text-muted text-decoration-none">Selected Work &amp; Case Studies</a></li>
+                            <li><a href="experience.html" class="text-muted text-decoration-none">Career Timeline &amp; Leadership</a></li>
+                            <li><a href="about.html" class="text-muted text-decoration-none">About &amp; Engineering Philosophy</a></li>
                             <li><a href="contact.html" class="text-muted text-decoration-none">Request Consultation</a></li>
                         </ul>
                     </div>
@@ -885,17 +917,17 @@
         </footer>
     </div>
 
-    <!-- Accessible Screenshot Lightbox Modal -->
-    <div id="screenshotLightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1" aria-label="Screenshot Preview Modal">
-        <button class="lightbox-btn-close" aria-label="Close Lightbox">&times;</button>
-        <button class="lightbox-nav-btn lightbox-nav-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+    <!-- Accessible Screenshot Lightbox Modal (Phase 9: Real Buttons) -->
+    <div id="screenshotLightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1" aria-label="Project Screenshot Gallery">
+        <button type="button" class="lightbox-btn-close" aria-label="Close Lightbox (Esc)">&times;</button>
+        <button type="button" class="lightbox-nav-btn lightbox-nav-prev" aria-label="Previous screenshot (Left Arrow)"><i class="fas fa-chevron-left"></i></button>
         <div class="lightbox-container">
             <div class="lightbox-image-wrapper">
                 <img id="lightboxImage" src="" alt="Screenshot Full View">
             </div>
             <div id="lightboxCaption" class="lightbox-caption-bar"></div>
         </div>
-        <button class="lightbox-nav-btn lightbox-nav-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+        <button type="button" class="lightbox-nav-btn lightbox-nav-next" aria-label="Next screenshot (Right Arrow)"><i class="fas fa-chevron-right"></i></button>
     </div>
 
     <!-- Bottom Mobile Contact Bar -->

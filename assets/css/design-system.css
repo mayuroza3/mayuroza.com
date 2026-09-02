@@ -1067,19 +1067,35 @@ img {
 /* ==========================================================================
    TIMELINE (EXPERIENCE & EDUCATION)
    ========================================================================== */
+.timeline-container,
 .timeline-track {
     position: relative;
-    padding-left: 2rem;
+    padding-left: 2.75rem;
 }
 
+@media (max-width: 768px) {
+    .timeline-container,
+    .timeline-track {
+        padding-left: 2.25rem;
+    }
+}
+
+.timeline-container::before,
 .timeline-track::before {
     content: '';
     position: absolute;
-    top: 8px;
-    bottom: 8px;
-    left: 7px;
+    top: 16px;
+    bottom: 16px;
+    left: 1.15rem;
     width: 2px;
-    background-color: var(--color-bg-muted);
+    background: linear-gradient(180deg, var(--color-accent-primary) 0%, #cbd5e1 100%);
+}
+
+@media (max-width: 768px) {
+    .timeline-container::before,
+    .timeline-track::before {
+        left: 0.85rem;
+    }
 }
 
 .timeline-entry {
@@ -1093,14 +1109,24 @@ img {
 
 .timeline-node {
     position: absolute;
-    left: -2rem;
-    top: 4px;
-    width: 16px;
-    height: 16px;
+    left: -2.15rem;
+    top: 18px;
+    width: 18px;
+    height: 18px;
     border-radius: 50%;
-    background-color: var(--color-bg-surface);
-    border: 3px solid var(--color-accent-primary);
+    background-color: #ffffff;
+    border: 3.5px solid var(--color-accent-primary);
     box-shadow: 0 0 0 4px var(--color-accent-light);
+    z-index: 2;
+}
+
+@media (max-width: 768px) {
+    .timeline-node {
+        left: -1.85rem;
+        width: 16px;
+        height: 16px;
+        top: 16px;
+    }
 }
 
 .timeline-card {
@@ -1714,4 +1740,646 @@ textarea.form-control-custom {
     flex-grow: 1;
     justify-content: center;
 }
+
+/* ==========================================================================
+   PRODUCTION HARDENING & UX ELEVATION (PHASES 3-13)
+   ========================================================================== */
+
+/* WHAT I CAN OWN (Phase 13) */
+.ownership-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+    .ownership-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .ownership-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.ownership-card {
+    background-color: var(--color-bg-surface);
+    border: var(--border-hairline);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: all var(--transition-fast);
+}
+
+.ownership-card:hover {
+    border-color: var(--color-accent-border);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+}
+
+.ownership-phase {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--color-accent-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.35rem;
+}
+
+.ownership-title {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin-bottom: 0.65rem;
+    line-height: 1.3;
+}
+
+.ownership-flow {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--color-accent-primary);
+    background-color: var(--color-accent-light);
+    padding: 0.35rem 0.55rem;
+    border-radius: var(--radius-sm);
+    margin-bottom: 0.75rem;
+    display: inline-block;
+    line-height: 1.3;
+}
+
+.ownership-desc {
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* DOMINANT OUTCOME METRICS (Phase 10) */
+.metric-stat-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1.75rem;
+    margin: 1.25rem 0;
+    padding: 1rem 1.25rem;
+    background-color: var(--color-bg-subtle);
+    border-radius: var(--radius-md);
+    border-left: 3px solid var(--color-accent-primary);
+}
+
+.metric-stat-unit {
+    display: flex;
+    flex-direction: column;
+}
+
+.metric-stat-val {
+    font-size: 2.25rem;
+    font-weight: 800;
+    font-family: var(--font-mono);
+    color: var(--color-accent-primary);
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.metric-stat-lbl {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    line-height: 1.3;
+    margin-top: 0.25rem;
+}
+
+/* FEATURED CASE STUDY (Phase 6) */
+.featured-case-study {
+    border: 2px solid var(--color-accent-border);
+    background: linear-gradient(180deg, #ffffff 0%, var(--color-bg-subtle) 100%);
+    box-shadow: 0 10px 30px -8px rgba(15, 23, 42, 0.08);
+    position: relative;
+    border-radius: var(--radius-lg);
+    padding: clamp(1.75rem, 3.5vw, 2.5rem);
+    margin-bottom: 2.5rem;
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.featured-case-study:hover {
+    box-shadow: 0 16px 36px -10px rgba(15, 23, 42, 0.14);
+}
+
+.featured-badge-pill {
+    position: absolute;
+    top: -12px;
+    left: 24px;
+    background-color: var(--color-accent-primary);
+    color: #ffffff;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-full);
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
+}
+
+/* PROJECT TIGHTENED WHITESPACE (Phase 7) */
+.projects-header-section {
+    padding-top: 2.5rem;
+    padding-bottom: 1.75rem;
+}
+
+.projects-content-section {
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+@media (max-width: 768px) {
+    .projects-header-section {
+        padding-top: 1.75rem;
+        padding-bottom: 1.25rem;
+    }
+    .projects-content-section {
+        padding-top: 1.25rem;
+        padding-bottom: 2.5rem;
+    }
+}
+
+/* HORIZONTAL SCROLLING MOBILE FILTERS (Phase 8) */
+.filter-tabs-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.5rem;
+    scrollbar-width: thin;
+    white-space: nowrap;
+    max-width: 100%;
+}
+
+.filter-tabs-wrapper::-webkit-scrollbar {
+    height: 4px;
+}
+
+.filter-tabs-wrapper::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.filter-btn {
+    flex-shrink: 0;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* ACCESSIBLE SCREENSHOT BUTTONS & MOBILE SWIPING (Phase 9) */
+button.screenshot-thumb-btn {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background-color: var(--color-bg-subtle);
+    border: var(--border-hairline);
+    cursor: pointer;
+    box-shadow: var(--shadow-subtle);
+    padding: 0;
+    margin: 0;
+    display: block;
+    width: 100%;
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+button.screenshot-thumb-btn:hover,
+button.screenshot-thumb-btn:focus-visible {
+    transform: scale(1.03);
+    box-shadow: var(--shadow-card-hover);
+    border-color: var(--color-accent-primary);
+    outline: 2px solid var(--color-accent-primary);
+    outline-offset: 2px;
+}
+
+button.screenshot-thumb-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 640px) {
+    .screenshot-grid {
+        display: flex;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x mandatory;
+        gap: 0.75rem;
+        padding-bottom: 0.5rem;
+    }
+    .screenshot-thumb,
+    button.screenshot-thumb-btn {
+        flex: 0 0 78%;
+        scroll-snap-align: start;
+    }
+}
+
+/* ==========================================================================
+   ELEVATED EXECUTIVE COMPONENTS (USER REFINEMENT PASS)
+   ========================================================================== */
+
+/* 1. HERO REFINEMENT */
+.hero-headline-group {
+    margin-bottom: 1.25rem;
+}
+
+.hero-name-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--color-accent-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 0.5rem;
+}
+
+.hero-title-main {
+    font-size: clamp(2.35rem, 4.5vw, 3.75rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+    color: var(--color-text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.hero-title-gradient {
+    background: linear-gradient(135deg, var(--color-accent-primary) 0%, #0284c7 50%, #38bdf8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+/* 2. ELEVATED TECHNICAL CAPABILITIES (HOMEPAGE & ABOUT) */
+.tech-capability-card {
+    background: var(--color-bg-surface);
+    border: var(--border-hairline);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem 1.5rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    transition: all var(--transition-base);
+}
+
+.tech-capability-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--color-bg-muted);
+    transition: background var(--transition-fast);
+}
+
+.tech-capability-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-accent-border);
+    box-shadow: 0 12px 28px -6px rgba(15, 23, 42, 0.08);
+}
+
+.tech-capability-card:hover::before {
+    background: linear-gradient(90deg, var(--color-accent-primary), #38bdf8);
+}
+
+.tech-capability-icon-wrap {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-md);
+    background-color: var(--color-bg-subtle);
+    border: var(--border-hairline);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    margin-bottom: 1.25rem;
+}
+
+.tech-capability-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.tech-capability-desc {
+    font-size: 0.88rem;
+    color: var(--color-text-secondary);
+    line-height: 1.55;
+    margin-bottom: 1.25rem;
+}
+
+.tech-capability-tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: auto;
+}
+
+.tech-pill-badge {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 0.25rem 0.6rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--color-bg-subtle);
+    border: var(--border-hairline);
+    color: var(--color-text-primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    transition: all var(--transition-fast);
+}
+
+.tech-pill-badge:hover {
+    background-color: var(--color-accent-light);
+    color: var(--color-accent-primary);
+    border-color: var(--color-accent-border);
+}
+
+.tech-pill-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--color-accent-primary);
+}
+
+/* 3. ELEVATED CAREER MILESTONES (HOMEPAGE) */
+.career-journey-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    position: relative;
+}
+
+@media (min-width: 640px) {
+    .career-journey-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .career-journey-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.career-milestone-card {
+    background-color: var(--color-bg-surface);
+    border: var(--border-hairline);
+    border-radius: var(--radius-lg);
+    padding: 1.65rem 1.35rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    transition: all var(--transition-fast);
+}
+
+.career-milestone-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-accent-border);
+    box-shadow: 0 10px 24px -6px rgba(15, 23, 42, 0.08);
+}
+
+.career-milestone-card.is-current {
+    border-color: var(--color-accent-primary);
+    background: linear-gradient(180deg, #ffffff 0%, var(--color-accent-light) 100%);
+}
+
+.milestone-step-badge {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--color-accent-primary);
+    background-color: var(--color-accent-light);
+    padding: 0.2rem 0.55rem;
+    border-radius: var(--radius-sm);
+    display: inline-block;
+    align-self: flex-start;
+    margin-bottom: 0.75rem;
+    letter-spacing: 0.06em;
+}
+
+.career-milestone-card.is-current .milestone-step-badge {
+    background-color: var(--color-accent-primary);
+    color: #ffffff;
+}
+
+.milestone-period-text {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    margin-bottom: 0.35rem;
+}
+
+.milestone-role-title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.3;
+    margin-bottom: 0.25rem;
+}
+
+.milestone-company-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-accent-primary);
+    margin-bottom: 0.75rem;
+}
+
+.milestone-summary-desc {
+    font-size: 0.84rem;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* 4. ARCHITECTURAL PHILOSOPHY PILLARS (ABOUT.HTML) */
+.philosophy-pillar-card {
+    background-color: var(--color-bg-surface);
+    border: var(--border-hairline);
+    border-radius: var(--radius-lg);
+    padding: 2.25rem 1.75rem;
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    transition: all var(--transition-base);
+}
+
+.philosophy-pillar-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-accent-border);
+    box-shadow: 0 16px 36px -8px rgba(15, 23, 42, 0.1);
+}
+
+.philosophy-num-badge {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--color-accent-primary);
+    background-color: var(--color-accent-light);
+    border: 1px solid var(--color-accent-border);
+    padding: 0.35rem 0.8rem;
+    border-radius: var(--radius-sm);
+    display: inline-block;
+    align-self: flex-start;
+    margin-bottom: 1.25rem;
+}
+
+.philosophy-card-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin-bottom: 0.85rem;
+    line-height: 1.3;
+}
+
+.philosophy-card-lead {
+    font-size: 0.92rem;
+    color: var(--color-text-secondary);
+    line-height: 1.65;
+    margin-bottom: 1.25rem;
+}
+
+.philosophy-principles-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border-top: var(--border-hairline-subtle);
+    padding-top: 1rem;
+    font-size: 0.84rem;
+    color: var(--color-text-primary);
+}
+
+.philosophy-principles-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.philosophy-principles-list li i {
+    color: var(--color-accent-primary);
+    font-size: 0.75rem;
+}
+
+/* 5. DIRECT COMMUNICATION HUB (CONTACT.HTML & HOMEPAGE) */
+.contact-hub-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media (min-width: 576px) {
+    .contact-hub-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.contact-hub-card {
+    background-color: var(--color-bg-surface);
+    border: var(--border-hairline);
+    border-radius: var(--radius-md);
+    padding: 1.35rem;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 125px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    transition: all var(--transition-fast);
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-hub-card:hover {
+    border-color: var(--color-accent-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px -4px rgba(37, 99, 235, 0.12);
+}
+
+.contact-hub-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.85rem;
+}
+
+.contact-hub-icon-circle {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--radius-md);
+    background-color: var(--color-bg-subtle);
+    border: var(--border-hairline);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    color: var(--color-text-primary);
+    transition: all var(--transition-fast);
+}
+
+.contact-hub-card:hover .contact-hub-icon-circle {
+    background-color: var(--color-accent-primary);
+    color: #ffffff;
+    border-color: var(--color-accent-primary);
+}
+
+.contact-hub-action-arrow {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.contact-hub-card:hover .contact-hub-action-arrow {
+    transform: translateX(3px);
+    color: var(--color-accent-primary);
+}
+
+.contact-hub-badge {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-text-muted);
+    margin-bottom: 0.25rem;
+    display: block;
+}
+
+.contact-hub-main-text {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    word-break: break-all;
+    line-height: 1.3;
+}
+
+
 
