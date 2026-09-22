@@ -80,6 +80,12 @@ RewriteRule ^resume\.html$ /experience.html [L,R=301]
   <FilesMatch "\.(html|htm)$">
     Header set Cache-Control "max-age=0, no-cache, no-store, must-revalidate"
   </FilesMatch>
+
+  # AI Agents & Crawler Discovery (Fixes PageSpeed Agentic Browsing llms.txt fetch)
+  <FilesMatch "^(llms|llms-full|robots)\.txt$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Content-Type "text/plain; charset=utf-8"
+  </FilesMatch>
 </IfModule>
 
 # 5. Browser Caching & Expires Headers

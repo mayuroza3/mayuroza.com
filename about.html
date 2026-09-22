@@ -113,17 +113,28 @@
         })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
     <!-- End Google Tag Manager -->
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="assets/images/profile.jpg">
-    <link rel="shortcut icon" href="assets/images/profile.jpg">
+    <!-- Favicon & Device Icons -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/webp" href="assets/images/profile.webp">
     <link rel="apple-touch-icon" href="assets/images/profile.jpg">
 
+    <!-- Critical Resource Preloads & Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preload" href="assets/css/design-system.css" as="style">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Primary Design System (Preloaded & Instant Render) -->
     <link rel="stylesheet" href="assets/css/design-system.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Asynchronous Non-Blocking Web Fonts & Iconography -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    </noscript>
 </head>
 
 <body>
@@ -136,7 +147,7 @@
         <header class="site-header" id="header">
             <div class="container-custom header-inner">
                 <a href="index.html" class="brand-mark" aria-label="Mayur Oza Home">
-                    <img src="assets/images/profile.jpg" alt="Mayur Oza" width="42" height="42" class="brand-avatar">
+                    <img src="assets/images/profile.webp" alt="Mayur Oza" width="42" height="42" class="brand-avatar" decoding="async">
                     <div class="brand-info">
                         <span class="brand-name">MAYUR OZA</span>
                         <span class="brand-role">Technical Lead & Architect</span>
@@ -184,10 +195,10 @@
                     <a href="Mayur_Oza_Resume.pdf" download="Mayur_Oza_Resume.pdf" class="btn-secondary-custom w-100 justify-content-center">
                         <i class="fas fa-download me-2 text-danger"></i> Download Resume (PDF)
                     </a>
-                    <a href="tel:+917984666164" class="btn-secondary-custom w-100 justify-content-center">
+                    <a href="tel:+917984666164" class="btn-secondary-custom w-100 justify-content-center" aria-label="Direct Phone Call: +91 79846 66164">
                         <i class="fas fa-phone-alt me-2 text-primary"></i> Call +91 79846 66164
                     </a>
-                    <a href="https://wa.me/917984666164?text=Hi%20Mayur,%20I'm%20inquiring%20about%20your%20background" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom w-100 justify-content-center text-success">
+                    <a href="https://wa.me/917984666164?text=Hi%20Mayur,%20I'm%20inquiring%20about%20your%20services" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom w-100 justify-content-center text-success" aria-label="Start WhatsApp Inquiry with Mayur Oza">
                         <i class="fab fa-whatsapp me-2 fs-5"></i> Chat on WhatsApp
                     </a>
                 </div>
@@ -224,7 +235,7 @@
                         </div>
                         <div class="col-lg-5">
                             <div class="p-3 bg-surface rounded border shadow-sm text-center">
-                                <img src="assets/images/profile.jpg" alt="Mayur Oza — Technical Lead & Architect" width="220" height="220" class="rounded-circle border border-3 border-primary mx-auto mb-3" style="object-fit: cover;">
+                                <img src="assets/images/profile.webp" alt="Mayur Oza - Technical Lead & Architect" width="220" height="220" class="rounded-circle border border-3 border-primary mx-auto mb-3" style="object-fit: cover;" loading="lazy" decoding="async">
                                 <h2 class="h5 fw-bold mb-1">Mayur Oza</h2>
                                 <span class="mono-text text-muted small d-block mb-3">Technical Lead & Senior Full-Stack Developer</span>
                                 <div class="d-flex justify-content-center gap-2 mb-3">
@@ -490,7 +501,7 @@
                 <div class="footer-grid">
                     <div>
                         <div class="brand-mark mb-3">
-                            <img src="assets/images/profile.jpg" alt="Mayur Oza" width="38" height="38" class="brand-avatar">
+                            <img src="assets/images/profile.webp" alt="Mayur Oza" width="38" height="38" class="brand-avatar" loading="lazy" decoding="async">
                             <div class="brand-info">
                                 <span class="brand-name">MAYUR OZA</span>
                                 <span class="brand-role">Technical Lead & Architect</span>
@@ -526,7 +537,7 @@
                             </li>
                             <li class="footer-contact-item">
                                 <span class="footer-contact-icon-badge icon-wa"><i class="fab fa-whatsapp"></i></span>
-                                <a href="https://wa.me/917984666164">+91 79846 66164</a>
+                                <a href="https://wa.me/917984666164" aria-label="Send WhatsApp message to +91 79846 66164">+91 79846 66164</a>
                             </li>
                             <li class="footer-contact-item">
                                 <span class="footer-contact-icon-badge icon-geo"><i class="fas fa-map-marker-alt"></i></span>
@@ -549,10 +560,10 @@
 
     <!-- Bottom Mobile Contact Bar -->
     <div class="mobile-bottom-contact-bar">
-        <a href="tel:+917984666164" class="mobile-contact-call-btn">
+        <a href="tel:+917984666164" class="mobile-contact-call-btn" aria-label="Direct Phone: +91 79846 66164">
             <i class="fas fa-phone-alt text-primary"></i> +91 79846 66164
         </a>
-        <a href="https://wa.me/917984666164?text=Hi%20Mayur,%20I'm%20inquiring%20about%20your%20profile" target="_blank" rel="noopener noreferrer" class="mobile-contact-wa-btn">
+        <a href="https://wa.me/917984666164?text=Hi%20Mayur,%20I'm%20inquiring%20about%20your%20profile" target="_blank" rel="noopener noreferrer" class="mobile-contact-wa-btn" aria-label="Direct WhatsApp Message">
             <i class="fab fa-whatsapp"></i> WhatsApp
         </a>
     </div>

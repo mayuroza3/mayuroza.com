@@ -115,16 +115,24 @@ function initStickyHeader() {
     const header = document.querySelector('.site-header');
     if (!header) return;
 
-    const handleScroll = () => {
-        if (window.scrollY > 20) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
+    let ticking = false;
+    const updateHeader = () => {
+        const isScrolled = window.scrollY > 20;
+        if (isScrolled !== header.classList.contains('scrolled')) {
+            header.classList.toggle('scrolled', isScrolled);
         }
+        ticking = false;
     };
 
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll();
+    window.addEventListener('scroll', () => {
+        if (!ticking) {
+            window.requestAnimationFrame(updateHeader);
+            ticking = true;
+        }
+    }, { passive: true });
+
+    // Schedule initial check with requestAnimationFrame to avoid synchronous forced reflow
+    window.requestAnimationFrame(updateHeader);
 }
 
 /**
@@ -416,6 +424,11 @@ function initScrollReveal() {
             const el = document.querySelector('a[href*="96242"], a[href*="65729"]');
             if (el) el.remove();
         });
-        observer.observe(document.documentElement, { childList: true, subtree: true });
+        const target = document.body || document.documentElement;
+        if (target) {
+            observer.observe(target, { childList: true, subtree: true });
+            // Disconnect after 4 seconds to free main-thread resources
+            setTimeout(() => observer.disconnect(), 4000);
+        }
     }
 })();

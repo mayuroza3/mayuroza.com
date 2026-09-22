@@ -105,22 +105,29 @@
         })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
     <!-- End Google Tag Manager -->
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="assets/images/profile.jpg">
-    <link rel="shortcut icon" href="assets/images/profile.jpg">
+    <!-- Favicon & Device Icons -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/webp" href="assets/images/profile.webp">
     <link rel="apple-touch-icon" href="assets/images/profile.jpg">
 
-    <!-- Preconnect to Fonts -->
+    <!-- Critical Resource Preloads & Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
+    <link rel="preload" href="assets/css/design-system.css" as="style">
+    <link rel="preload" href="assets/images/profile.webp" as="image" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-    <!-- Font Awesome Icons with Subresource Integrity (SRI) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-    <!-- Custom Design System Stylesheets -->
+    <!-- Primary Design System (Preloaded & Instant Render) -->
     <link rel="stylesheet" href="assets/css/design-system.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Asynchronous Non-Blocking Web Fonts & Iconography -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    </noscript>
 </head>
 
 <body>
@@ -135,7 +142,7 @@
             <div class="container-custom header-inner">
                 <!-- Brand Mark -->
                 <a href="index.html" class="brand-mark" aria-label="Mayur Oza — Technical Lead Home">
-                    <img src="assets/images/profile.jpg" alt="Mayur Oza" width="42" height="42" class="brand-avatar">
+                    <img src="assets/images/profile.webp" alt="Mayur Oza" width="42" height="42" class="brand-avatar" decoding="async">
                     <div class="brand-info">
                         <span class="brand-name">MAYUR OZA</span>
                         <span class="brand-role">Technical Lead & Architect</span>
@@ -209,13 +216,15 @@
                         class="btn-secondary-custom w-100 justify-content-center">
                         <i class="fas fa-download me-2 text-danger"></i> Download Resume (PDF)
                     </a>
-                    <a href="tel:+917984666164" class="btn-secondary-custom w-100 justify-content-center">
+                    <a href="tel:+917984666164" class="btn-secondary-custom w-100 justify-content-center"
+                        aria-label="Direct Phone Call: +91 79846 66164">
                         <i class="fas fa-phone-alt me-2 text-primary"></i> Call +91 79846 66164
                     </a>
                     <a href="https://wa.me/917984666164?text=Hi%20Mayur,%20I'm%20inquiring%20about%20your%20services"
                         target="_blank" rel="noopener noreferrer"
-                        class="btn-secondary-custom w-100 justify-content-center text-success">
-                        <i class="fab fa-whatsapp me-2 fs-5"></i> Chat on WhatsApp
+                        class="btn-secondary-custom w-100 justify-content-center text-success"
+                        aria-label="Start WhatsApp Inquiry with Mayur Oza">
+                        <i class="fab fa-whatsapp me-2"></i> WhatsApp Direct
                     </a>
                 </div>
             </div>
@@ -259,7 +268,7 @@
                                     class="btn-secondary-custom" title="Download Resume">
                                     <i class="fas fa-file-pdf text-danger me-1"></i> Download CV (PDF)
                                 </a>
-                                <a href="tel:+917984666164" class="btn-secondary-custom" title="Call Mayur Oza">
+                                <a href="tel:+917984666164" class="btn-secondary-custom" aria-label="Direct Phone Line: +91 79846 66164" title="Call Mayur Oza">
                                     <i class="fas fa-phone-alt text-primary me-1"></i> +91 79846 66164
                                 </a>
                                 <a href="contact.html" class="btn-secondary-custom">
@@ -280,9 +289,12 @@
                         <div class="hero-portrait-wrapper">
                             <div class="hero-portrait-card">
                                 <div class="portrait-frame">
-                                    <img src="assets/images/profile.jpg"
-                                        alt="Mayur Oza — Technical Lead & Full-Stack Architect" width="380" height="475"
-                                        fetchpriority="high">
+                                    <picture>
+                                        <source srcset="assets/images/profile.webp" type="image/webp">
+                                        <img src="assets/images/profile.jpg"
+                                            alt="Mayur Oza — Technical Lead & Full-Stack Architect" width="380" height="475"
+                                            fetchpriority="high" decoding="async">
+                                    </picture>
                                 </div>
                                 <div class="portrait-spec-badge">
                                     <div class="spec-icon">
@@ -417,25 +429,25 @@
                             <div class="screenshot-grid">
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
                                     aria-label="Open EnablrSales Dashboard View preview">
-                                    <img loading="lazy" src="assets/images/screenshots/enablr1.jpg"
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/enablr1.webp"
                                         alt="EnablrSales Dashboard View" width="400" height="250">
                                     <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
                                     aria-label="Open EnablrSales Analytics preview">
-                                    <img loading="lazy" src="assets/images/screenshots/enablr2.jpg"
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/enablr2.webp"
                                         alt="EnablrSales Analytics & Reporting" width="400" height="250">
                                     <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
                                     aria-label="Open EnablrSales Mobile Flow preview">
-                                    <img loading="lazy" src="assets/images/screenshots/enablr3.jpg"
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/enablr3.webp"
                                         alt="EnablrSales Mobile Detailing Flow" width="400" height="250">
                                     <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
                                     aria-label="Open EnablrSales Admin preview">
-                                    <img loading="lazy" src="assets/images/screenshots/enablr4.jpg"
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/enablr4.webp"
                                         alt="EnablrSales Administration Panel" width="400" height="250">
                                     <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
@@ -496,27 +508,31 @@
                         </div>
                         <div>
                             <span class="mono-text text-muted small fw-semibold d-block mb-2"><i
-                                    class="fas fa-images me-1"></i> Interface Preview (Click to view)</span>
+                                    class="fas fa-images me-1"></i> Interface Preview</span>
                             <div class="screenshot-grid">
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
-                                    aria-label="Open Climate Portal Homepage preview">
-                                    <img loading="lazy" src="assets/images/screenshots/climate1.jpg"
-                                        alt="Climate Portal Homepage" width="400" height="250">
+                                    aria-label="Open Climate Analytics Global Portal preview">
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/climate1.webp"
+                                        alt="Climate Analytics Global Portal" width="400" height="250">
+                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
-                                    aria-label="Open Data Charts Interface preview">
-                                    <img loading="lazy" src="assets/images/screenshots/climate2.jpg"
-                                        alt="Data Charts & Reporting Interface" width="400" height="250">
+                                    aria-label="Open Climate Emissions Modeling Engine preview">
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/climate2.webp"
+                                        alt="Climate Emissions Modeling Engine" width="400" height="250">
+                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
-                                    aria-label="Open Greenhouse Gas Map preview">
-                                    <img loading="lazy" src="assets/images/screenshots/climate3.jpg"
-                                        alt="Greenhouse Gas Map Interface" width="400" height="250">
+                                    aria-label="Open Policy Impact Simulation Module preview">
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/climate3.webp"
+                                        alt="Policy Impact Simulation Module" width="400" height="250">
+                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
-                                    aria-label="Open Environmental Reports preview">
-                                    <img loading="lazy" src="assets/images/screenshots/climate4.jpg"
-                                        alt="Environmental Reports Repository" width="400" height="250">
+                                    aria-label="Open Multi-Regional Climate Projections preview">
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/climate4.webp"
+                                        alt="Multi-Regional Climate Projections" width="400" height="250">
+                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                             </div>
                         </div>
@@ -574,27 +590,31 @@
                         </div>
                         <div>
                             <span class="mono-text text-muted small fw-semibold d-block mb-2"><i
-                                    class="fas fa-images me-1"></i> Interface Preview (Click to view)</span>
+                                    class="fas fa-images me-1"></i> Interface Preview</span>
                             <div class="screenshot-grid">
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
-                                    aria-label="Open Winconn Parts Catalog preview">
-                                    <img loading="lazy" src="assets/images/screenshots/winconn1.jpg"
-                                        alt="Winconn Parts Catalog Interface" width="400" height="250">
+                                    aria-label="Open WinConn Telematics Overview preview">
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/winconn1.webp"
+                                        alt="WinConn Telematics Overview" width="400" height="250">
+                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
-                                    aria-label="Open Dynamic ACF Panel preview">
-                                    <img loading="lazy" src="assets/images/screenshots/winconn2.jpg"
-                                        alt="Custom ACF Pro Administration Panel" width="400" height="250">
+                                    aria-label="Open Driver Risk Assessment Console preview">
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/winconn2.webp"
+                                        alt="Driver Risk Assessment Console" width="400" height="250">
+                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
-                                    aria-label="Open Filter Queries preview">
-                                    <img loading="lazy" src="assets/images/screenshots/winconn3.jpg"
-                                        alt="Filter Queries & Search Flow" width="400" height="250">
+                                    aria-label="Open Fleet Dispatch & Route Optimization preview">
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/winconn3.webp"
+                                        alt="Fleet Dispatch & Route Optimization" width="400" height="250">
+                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                                 <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog"
-                                    aria-label="Open Specification PDFs preview">
-                                    <img loading="lazy" src="assets/images/screenshots/winconn4.jpg"
-                                        alt="Technical Specification Schema" width="400" height="250">
+                                    aria-label="Open IoT Sensor & Device Health Dashboard preview">
+                                    <img loading="lazy" decoding="async" src="assets/images/screenshots/winconn4.webp"
+                                        alt="IoT Sensor & Device Health Dashboard" width="400" height="250">
+                                    <div class="screenshot-zoom-hint"><i class="fas fa-search-plus"></i></div>
                                 </button>
                             </div>
                         </div>
@@ -874,9 +894,9 @@
                         <div class="col-lg-6 reveal-on-scroll">
                             <div class="card-editorial card-padding">
                                 <div class="d-flex align-items-center gap-3 mb-4 pb-3 border-bottom">
-                                    <img src="assets/images/profile.jpg" alt="Mayur Oza" width="64" height="64"
+                                    <img src="assets/images/profile.webp" alt="Mayur Oza" width="64" height="64"
                                         class="rounded-circle border border-2 border-primary"
-                                        style="object-fit: cover;">
+                                        style="object-fit: cover;" loading="lazy" decoding="async">
                                     <div>
                                         <h3 class="h5 fw-bold mb-0">Mayur Oza</h3>
                                         <span class="mono-text text-muted small">Technical Lead & Full-Stack
@@ -948,11 +968,12 @@
                                 </a>
 
                                 <a href="https://wa.me/917984666164?text=Hi%20Mayur,%20I'm%20interested%20in%20discussing%20a%20technical%20project"
-                                    target="_blank" rel="noopener noreferrer" class="contact-hub-card">
+                                    target="_blank" rel="noopener noreferrer" class="contact-hub-card"
+                                    aria-label="Start WhatsApp Consultation: +91 79846 66164">
                                     <div class="contact-hub-top">
                                         <div class="contact-hub-icon-circle text-success"><i
                                                 class="fab fa-whatsapp"></i></div>
-                                        <i class="fas fa-arrow-right contact-hub-action-arrow"></i>
+                                        <span class="contact-hub-action-arrow"><i class="fas fa-arrow-right"></i></span>
                                     </div>
                                     <div>
                                         <span class="contact-hub-badge">WHATSAPP CHAT</span>
@@ -960,11 +981,12 @@
                                     </div>
                                 </a>
 
-                                <a href="tel:+917984666164" class="contact-hub-card">
+                                <a href="tel:+917984666164" class="contact-hub-card"
+                                    aria-label="Direct Phone Consultation: +91 79846 66164">
                                     <div class="contact-hub-top">
                                         <div class="contact-hub-icon-circle text-primary"><i
                                                 class="fas fa-phone-alt"></i></div>
-                                        <i class="fas fa-arrow-right contact-hub-action-arrow"></i>
+                                        <span class="contact-hub-action-arrow"><i class="fas fa-arrow-right"></i></span>
                                     </div>
                                     <div>
                                         <span class="contact-hub-badge">DIRECT CALL (MON - FRI)</span>
@@ -1069,8 +1091,8 @@
                 <div class="footer-grid">
                     <div>
                         <div class="brand-mark mb-3">
-                            <img src="assets/images/profile.jpg" alt="Mayur Oza" width="38" height="38"
-                                class="brand-avatar">
+                            <img src="assets/images/profile.webp" alt="Mayur Oza" width="38" height="38"
+                                class="brand-avatar" loading="lazy" decoding="async">
                             <div class="brand-info">
                                 <span class="brand-name">MAYUR OZA</span>
                                 <span class="brand-role">Technical Lead & Full-Stack Architect</span>
@@ -1110,7 +1132,7 @@
                             </li>
                             <li class="footer-contact-item">
                                 <span class="footer-contact-icon-badge icon-wa"><i class="fab fa-whatsapp"></i></span>
-                                <a href="https://wa.me/917984666164">+91 79846 66164</a>
+                                <a href="https://wa.me/917984666164" aria-label="Send WhatsApp message to +91 79846 66164">+91 79846 66164</a>
                             </li>
                             <li class="footer-contact-item">
                                 <span class="footer-contact-icon-badge icon-geo"><i class="fas fa-map-marker-alt"></i></span>
@@ -1149,11 +1171,11 @@
 
     <!-- Bottom Mobile Contact Bar -->
     <div class="mobile-bottom-contact-bar">
-        <a href="tel:+917984666164" class="mobile-contact-call-btn">
-            <i class="fas fa-phone-alt text-primary"></i> +91 79846 66164
+         <a href="tel:+917984666164" class="mobile-contact-call-btn" aria-label="Direct Phone: +91 79846 66164">
+            <i class="fas fa-phone-alt text-primary"></i> Call
         </a>
         <a href="https://wa.me/917984666164?text=Hi%20Mayur,%20I'm%20inquiring%20about%20your%20services"
-            target="_blank" rel="noopener noreferrer" class="mobile-contact-wa-btn">
+            target="_blank" rel="noopener noreferrer" class="mobile-contact-wa-btn" aria-label="Direct WhatsApp Message">
             <i class="fab fa-whatsapp"></i> WhatsApp
         </a>
     </div>
