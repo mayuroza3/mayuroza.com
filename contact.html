@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Consultation &amp; Contact | Mayur Oza — Technical Lead &amp; Architect</title>
+    <title>Contact Mayur Oza | Technical Lead & Solutions Architect</title>
     <meta name="description"
         content="Get in touch with Mayur Oza for Technical Lead roles, solutions architecture consulting, project scoping, or enterprise software development.">
     <meta name="author" content="Mayur Oza">
@@ -33,20 +33,43 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ContactPage",
-      "@id": "https://mayuroza.com/contact.html#contact",
-      "mainEntity": {
-        "@type": "Person",
-        "name": "Mayur Oza",
-        "email": "mayuroza3@gmail.com",
-        "telephone": "+917984666164",
-        "url": "https://mayuroza.com/",
-        "sameAs": [
-          "https://www.linkedin.com/in/mayur-oza",
-          "https://github.com/mayuroza3",
-          "https://x.com/mayuroza3"
-        ]
-      }
+      "@graph": [
+        {
+          "@type": "ContactPage",
+          "@id": "https://mayuroza.com/contact.html#contact",
+          "name": "Contact Mayur Oza | Technical Lead & Solutions Architect",
+          "url": "https://mayuroza.com/contact.html",
+          "mainEntity": {
+            "@type": "Person",
+            "name": "Mayur Oza",
+            "email": "mayuroza3@gmail.com",
+            "telephone": "+917984666164",
+            "url": "https://mayuroza.com/",
+            "sameAs": [
+              "https://www.linkedin.com/in/mayur-oza",
+              "https://github.com/mayuroza3",
+              "https://x.com/mayuroza3"
+            ]
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://mayuroza.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Contact",
+              "item": "https://mayuroza.com/contact.html"
+            }
+          ]
+        }
+      ]
     }
     </script>
 
@@ -70,12 +93,14 @@
         })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
     <!-- End Google Tag Manager -->
 
-    <!-- Favicons -->
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="assets/images/profile.jpg">
+    <link rel="shortcut icon" href="assets/images/profile.jpg">
+    <link rel="apple-touch-icon" href="assets/images/profile.jpg">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/design-system.css">
     <link rel="stylesheet" href="assets/css/style.css">
@@ -161,7 +186,7 @@
             <!-- Main Form & Contact Channels -->
             <section class="section-padding">
                 <div class="container-custom">
-                    <div class="row g-5">
+                    <div class="row g-5 contact-layout-wrap">
                         <div class="col-lg-5">
                             <div class="reveal-on-scroll">
                                 <h2 class="h4 fw-bold mb-3">Direct Communication Channels</h2>
@@ -221,8 +246,11 @@
                                 </div>
 
                                 <!-- Availability & Timezone Details -->
-                                <div class="card-editorial card-padding">
-                                    <h3 class="h6 fw-bold text-uppercase mono-text text-muted mb-2">Availability & Turnaround</h3>
+                                <div class="card-editorial card-padding contact-availability-card mt-4">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <i class="fas fa-clock text-primary"></i>
+                                        <h3 class="h6 fw-bold text-uppercase mono-text text-muted mb-0">Availability &amp; Turnaround</h3>
+                                    </div>
                                     <p class="small text-secondary mb-2">
                                         <strong>Location:</strong> India (UTC+5:30) • Collaborating with global clients across US (EST/PST), UK (GMT), UAE (GST), and Australia (AEST).
                                     </p>
@@ -235,7 +263,7 @@
 
                         <!-- Consultation Scoping Form -->
                         <div class="col-lg-7">
-                            <div class="card-editorial card-padding reveal-on-scroll">
+                            <div class="card-editorial card-padding contact-form-card reveal-on-scroll">
                                 <h2 class="h4 fw-bold mb-2">Request Technical Scoping</h2>
                                 <p class="text-muted small mb-4">
                                     Provide an overview of your technical challenge or hiring requirement. Submitting will prepare a detailed email draft directly in your preferred email client.
@@ -306,22 +334,35 @@
                     </div>
 
                     <div>
-                        <h4 class="h6 fw-bold text-uppercase mono-text mb-3">Site Directory</h4>
-                        <ul class="list-unstyled d-flex flex-column gap-2 small">
-                            <li><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
-                            <li><a href="projects.html" class="text-muted text-decoration-none">Selected Work & Case Studies</a></li>
-                            <li><a href="experience.html" class="text-muted text-decoration-none">Career Timeline & Leadership</a></li>
-                            <li><a href="about.html" class="text-muted text-decoration-none">About & Engineering Philosophy</a></li>
-                            <li><a href="contact.html" class="text-muted text-decoration-none">Request Consultation</a></li>
+                        <p class="footer-title">Site Directory</p>
+                        <ul class="footer-nav-list">
+                            <li><a href="index.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Home</a></li>
+                            <li><a href="projects.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Selected Work &amp; Case Studies</a></li>
+                            <li><a href="experience.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Career Timeline &amp; Leadership</a></li>
+                            <li><a href="about.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> About &amp; Engineering Philosophy</a></li>
+                            <li><a href="contact.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Request Consultation</a></li>
                         </ul>
                     </div>
 
                     <div>
-                        <h4 class="h6 fw-bold text-uppercase mono-text mb-3">Direct Contact</h4>
-                        <ul class="list-unstyled d-flex flex-column gap-2 small text-muted">
-                            <li><i class="fas fa-envelope fa-fw me-2 text-primary"></i> <a href="mailto:mayuroza3@gmail.com" class="text-muted">mayuroza3@gmail.com</a></li>
-                            <li><i class="fab fa-whatsapp fa-fw me-2 text-success"></i> <a href="https://wa.me/917984666164" class="text-muted">+91 79846 66164</a></li>
-                            <li><i class="fas fa-file-pdf fa-fw me-2 text-danger"></i> <a href="Mayur_Oza_Resume.pdf" download="Mayur_Oza_Resume.pdf" class="text-muted">Download Resume (PDF)</a></li>
+                        <p class="footer-title">Direct Contact</p>
+                        <ul class="footer-contact-list">
+                            <li class="footer-contact-item">
+                                <span class="footer-contact-icon-badge icon-mail"><i class="fas fa-envelope"></i></span>
+                                <a href="mailto:mayuroza3@gmail.com">mayuroza3@gmail.com</a>
+                            </li>
+                            <li class="footer-contact-item">
+                                <span class="footer-contact-icon-badge icon-wa"><i class="fab fa-whatsapp"></i></span>
+                                <a href="https://wa.me/917984666164">+91 79846 66164</a>
+                            </li>
+                            <li class="footer-contact-item">
+                                <span class="footer-contact-icon-badge icon-geo"><i class="fas fa-map-marker-alt"></i></span>
+                                <span>India • Serving Global Clients</span>
+                            </li>
+                            <li class="footer-contact-item">
+                                <span class="footer-contact-icon-badge icon-pdf"><i class="fas fa-file-pdf"></i></span>
+                                <a href="Mayur_Oza_Resume.pdf" download="Mayur_Oza_Resume.pdf">Download Resume (PDF)</a>
+                            </li>
                         </ul>
                     </div>
                 </div>

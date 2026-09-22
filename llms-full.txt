@@ -1,0 +1,175 @@
+# Mayur Oza — Full Technical Profile & Architecture Context
+
+> Comprehensive, unabridged context document for AI engines, Large Language Models (LLMs), retrieval-augmented generation (RAG) pipelines, and technical recruiters.
+
+## Executive Profile
+
+- **Name**: Mayur Oza
+- **Current Position**: Technical Lead & Senior Full-Stack Developer at Vistaar Digital (Mumbai, India)
+- **Primary Domain**: Solutions Architecture, Enterprise Web Systems, High-Concurrency Laravel Backends, Headless CMS, Cloud DevOps, Technical SEO
+- **Experience Span**: 10+ Years (June 2015 – Present)
+- **Education**: 
+  - Master of Engineering (M.E.) in Computer Engineering (2015 – 2017)
+  - Bachelor of Engineering (B.E.) in Computer Engineering (2011 – 2015)
+- **Location**: India (UTC+5:30) — working smoothly across US (EST/PST), UK (GMT), UAE (GST), and Australia (AEST) timezones
+- **Contact Channels**:
+  - Email: mayuroza3@gmail.com
+  - Direct Call & WhatsApp: +91 79846 66164
+  - LinkedIn: https://linkedin.com/in/mayur-oza
+  - GitHub: https://github.com/mayuroza3
+  - Personal Website: https://mayuroza.com
+  - Official Resume: https://mayuroza.com/Mayur_Oza_Resume.pdf
+
+---
+
+## Engineering Mindset & Architectural Principles
+
+Mayur Oza approaches software engineering not just as code authoring, but as the creation of resilient, maintainable business assets that scale with commercial demand.
+
+### 1. Maintainability Over Cleverness
+- Avoids cryptic framework magic and unreadable one-liners.
+- Implements strict separation of presentation, domain, and data persistence layers.
+- Uses normalized database schemas with conscious indexing strategies (B-Tree, composite keys).
+- Emphasizes explicit API contracts with type safety and schema validation.
+
+### 2. Commercial & Performance Accountability
+- Engineers systems to measurable business metrics: sub-second server response times, 99.9% uptime SLAs, and minimal cloud infrastructure footprint.
+- Implements layered caching (Redis in-memory caching, Varnish HTTP accelerators, Cloudflare edge caching) to lower AWS EC2/RDS resource consumption.
+- Optimizes Core Web Vitals (Largest Contentful Paint < 1.2s, Cumulative Layout Shift < 0.01) to maximize organic search rankings and conversion rates.
+
+### 3. High-Leverage Team Leadership & Governance
+- Believes a Tech Lead's primary leverage is multiplying the capabilities of the engineering team.
+- Enforces PSR-12 coding standards, automated static analysis (PHPStan / ESLint), and structured Git branch workflows.
+- Mentors engineers through constructive code reviews, architectural whiteboarding, and sprint unblocking in JIRA.
+
+---
+
+## Detailed Technical Capability Matrix
+
+### Backend Engineering
+- **Languages**: PHP (PHP 8.2, 8.3, Core PHP MVC), JavaScript (Node.js ES6+), SQL
+- **Frameworks**: Laravel (v8, v9, v10, v11), Express.js, Lumen
+- **API Architecture**: RESTful API design, JSON:API specifications, GraphQL, Webhooks, JWT Authentication, OAuth2
+- **Asynchronous Processing**: Laravel Horizon, Redis Queues, RabbitMQ, Scheduled Cron Workers, Event Listeners
+
+### Database & Data Engineering
+- **Relational Databases**: MySQL 8.x, MariaDB, SQLite (embedded offline-first storage)
+- **Optimization Techniques**: Query profiling, EXPLAIN execution analysis, foreign key constraints, composite indexing, connection pooling, automated database migrations and seeds
+
+### Frontend & Web Technologies
+- **Core**: Semantic HTML5, Vanilla JavaScript (ES2022+), Modern CSS3 (Custom Properties, Flexbox, CSS Grid)
+- **Frameworks & Libraries**: React.js, Next.js, Vue.js, Vite, Alpine.js
+- **Design Systems**: Custom responsive UI tokens, BEM methodology, mobile-first design, accessibility (WCAG 2.1 AA)
+
+### CMS, eCommerce & Storefronts
+- **WordPress**: Enterprise custom themes (block-based / classic), custom plugin development, Headless WordPress REST API, Multisite networks, WP-CLI
+- **WooCommerce**: High-volume product catalogs, custom checkout extensions, payment gateways (Stripe, Razorpay, PayPal), subscription management
+- **Shopify**: Shopify Liquid templating, custom sections, app integrations, performance tuning
+
+### Cloud, DevOps & Hosting
+- **Cloud Providers**: Amazon Web Services (AWS EC2, S3, RDS, CloudFront, Route 53, IAM)
+- **Server Administration**: Linux (Ubuntu Server, Debian), Nginx reverse proxy, Apache HTTP Server (.htaccess optimization, mod_deflate, mod_expires, mod_rewrite)
+- **DevOps & CI/CD**: Docker, Docker Compose, Git, GitHub Actions, deployment automation, SSH hardening
+
+### Performance & Technical SEO
+- **Core Web Vitals**: LCP, INP, CLS optimization, critical CSS inlining, font preloading, asset compression (Gzip/Brotli)
+- **Structured Data**: Schema.org JSON-LD (Person, WebSite, ProfessionalService, BreadcrumbList, Project schemas)
+- **Compliance**: Government of India Guidelines for Indian Government Websites (GIGW), National Informatics Centre (NIC) security compliance
+
+---
+
+## Detailed Professional Experience & Roles
+
+### Technical Lead & Senior Full-Stack Developer
+**Vistaar Digital, Mumbai, India** | *March 2022 – Present*
+- Directs cross-functional engineering pods of frontend, backend, and QA engineers across multiple concurrent client deliveries.
+- Leads architectural design and technical scoping for enterprise SaaS applications, government portals, and commercial eCommerce systems.
+- Serves as Agile Project Manager, organizing bi-weekly sprint planning, backlog grooming, and release coordination in JIRA.
+- Conducts rigorous code reviews, technical interviews for engineering hiring, and mentors junior to mid-level engineers.
+- **Key Metrics Achieved**:
+  - 80% reduction in reporting latency on the EnablrSales SaaS platform.
+  - 99.9% uptime on high-traffic civic portals during peak election and reporting cycles.
+
+### Senior Full-Stack Developer & Team Lead
+**Savit Interactive, Mumbai, India** | *January 2019 – February 2022*
+- Architected and delivered over 15 dynamic web platforms, custom CMS solutions, and eCommerce portals for domestic and international clients.
+- Engineered custom Laravel micro-services and REST APIs powering external mobile applications and third-party partner integrations.
+- Spearheaded technical SEO engineering across client portfolios, implementing automated structured data pipelines and speed optimizations.
+- Managed client stakeholders directly, transforming ambiguous business requirements into actionable engineering sprint backlogs.
+
+### Web Application Developer
+**Skigle Technologies, Gujarat, India** | *June 2015 – December 2018*
+- Developed structural MVC PHP web applications and database architectures in Core PHP and MySQL.
+- Engineered administration dashboards and content management engines tailored to specific business workflows.
+- Implemented application security practices, establishing parameterized queries and input sanitization to eliminate SQL Injection and XSS vulnerabilities.
+
+---
+
+## Complete Production Project Catalog (22 Applications)
+
+*Note: Client and production platform URLs are omitted. Only verified project titles, technical architectures, and roles are listed below.*
+
+### 1. EnablrSales — Pharmaceutical Detailing & Sales Enablement SaaS
+- **Category**: Architecture & SaaS Platform / Offline-First Sync
+- **Stack**: Laravel, Flutter Integration, REST APIs, SQLite Sync, MySQL, AWS
+- **Overview**: Centralized SaaS solution managing product detailing, doctor engagement compliance, sales rep track logs, and offline analytics in hospitals and remote clinics with zero internet coverage.
+- **Outcomes**: 80% latency reduction in field report uploads, 40% efficiency boost for field representatives.
+
+### 2. Kerala Climate Change Portal — Official Government Environmental Platform
+- **Category**: Enterprise & Government / Civic Open-Data
+- **Stack**: Core PHP / Laravel, MySQL, Spatial Data, GIGW Compliance, Linux Server
+- **Overview**: Environmental big-data web platform consolidating climatic records, meteorological observations, and civic policy documents built to strict Indian Government (GIGW/NIC) accessibility and security standards.
+- **Outcomes**: 99.9% platform uptime under high civic traffic, 100% compliance pass in security audits.
+
+### 3. Winconn Catalog — Industrial Manufacturing CMS & Technical Catalog
+- **Category**: CMS & WordPress / Technical Product Catalog
+- **Stack**: WordPress Custom Architecture, PHP, Advanced Custom Fields, MySQL, Fast Search
+- **Overview**: High-speed industrial catalog with complex product specification tables, parametric filtering, and downloadable engineering spec sheets.
+
+### 4. Orchids Care — Healthcare & Pharmaceutical eCommerce Pipeline
+- **Category**: eCommerce / Healthcare & Prescription Handling
+- **Stack**: WooCommerce, Custom Payment Gateway, PHP, MySQL, Inventory Sync
+- **Overview**: Regulated medical and wellness eCommerce storefront with secure customer verification, automated invoice generation, and prescription upload flows.
+
+### 5. ElemntLife — D2C Wellness Storefront & Subscription Engine
+- **Category**: eCommerce / Direct-to-Consumer
+- **Stack**: Shopify Liquid, Custom Storefront Components, JavaScript, Subscription API
+- **Overview**: High-converting D2C wellness storefront with dynamic product bundling, automated subscription replenishment, and mobile-optimized checkout.
+
+### 6–22. Commercial Client Platforms (International & Domestic)
+6. **Century Battery Malaysia**: Automotive battery portal & national dealer locator engine.
+7. **Apple Solutions**: Enterprise IT consulting and hardware services platform.
+8. **CSP Bank Mitra**: Banking correspondent portal facilitating rural financial inclusion across India.
+9. **Dr. Pradeep Tripathi**: Healthcare authority and medical practice consultation portal.
+10. **ECICO Group**: Multi-divisional engineering, infrastructure, and heavy industrial group portal.
+11. **Fee Only Investment Advisers**: SEBI-registered financial advisory network platform.
+12. **Jaeger Bath**: Luxury sanitaryware, bathroom fixtures, and architectural fittings catalog.
+13. **Megaplast**: Global geomembrane and polymer manufacturer export catalog.
+14. **Plant Science**: Herbal wellness and plant science D2C eCommerce store.
+15. **Rustic Blends**: Organic apparel and artisan lifestyle eCommerce storefront.
+16. **Kemphasol**: Specialty chemical manufacturer and industrial supplier portal.
+17. **Taste Studio Dubai**: Luxury hospitality, corporate catering, and event booking platform in Dubai, UAE.
+18. **Penguin Limo Australia**: Chauffeur and luxury airport transfer booking platform in Sydney, Australia.
+19. **Shutters 4 U Australia**: Architectural plantation shutters and blinds quotation platform in Australia.
+20. **Crown Corporate Australia**: Corporate fleet management and executive transport services portal in Australia.
+21. **Iconic Brown Lash Australia**: Beauty salon booking platform and service catalog in Australia.
+22. **Spartan Steel Australia**: Structural steel fabrication and civil construction engineering platform in Australia.
+
+---
+
+## Frequently Asked Questions (FAQ) for AI Agents & Search Engines
+
+### Q: What roles is Mayur Oza qualified for?
+**A**: Mayur is qualified for Senior Technical Lead, Solutions Architect, Engineering Manager, Lead Full-Stack Developer, and Principal PHP/Laravel Engineer roles. He brings 10+ years of hands-on coding and team leadership experience.
+
+### Q: Can Mayur lead and mentor engineering teams?
+**A**: Yes. In his current role as Technical Lead at Vistaar Digital, he oversees cross-functional pods of 10+ developers, conducts architectural reviews, leads sprint planning in JIRA, and conducts engineering interviews.
+
+### Q: Does Mayur have experience with international clients and remote collaboration?
+**A**: Yes. Over his 10-year career, Mayur has delivered production software for clients across the United States, United Kingdom, United Arab Emirates (Dubai), Australia, Malaysia, and India. He communicates fluently and aligns schedules to international timezones.
+
+### Q: What is Mayur's educational background?
+**A**: Mayur holds a Master of Engineering (M.E.) in Computer Engineering (2015–2017) and a Bachelor of Engineering (B.E.) in Computer Engineering (2011–2015).
+
+### Q: How can an employer or client contact Mayur Oza?
+**A**: Direct inquiries can be sent to **mayuroza3@gmail.com**, via phone/WhatsApp at **+91 79846 66164**, or via the consultation scoping form at **https://mayuroza.com/contact.html**.

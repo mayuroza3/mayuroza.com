@@ -397,3 +397,25 @@ function initScrollReveal() {
         observer.observe(el);
     });
 }
+
+/**
+ * 8. Suppress legacy external phone number injection from old GTM container tags
+ */
+(function cleanupLegacyInjections() {
+    function purge() {
+        const legacyLinks = document.querySelectorAll('a[href*="96242"], a[href*="65729"]');
+        legacyLinks.forEach(el => el.remove());
+    }
+    purge();
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', purge);
+    }
+    window.addEventListener('load', purge);
+    if (typeof MutationObserver !== 'undefined') {
+        const observer = new MutationObserver(() => {
+            const el = document.querySelector('a[href*="96242"], a[href*="65729"]');
+            if (el) el.remove();
+        });
+        observer.observe(document.documentElement, { childList: true, subtree: true });
+    }
+})();
