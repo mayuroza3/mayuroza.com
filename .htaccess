@@ -44,10 +44,34 @@ RewriteRule ^resume\.html$ /experience.html [L,R=301]
 
 # 4. Security & Performance Headers
 <IfModule mod_headers.c>
-  Header set X-XSS-Protection "1; mode=block"
-  Header always append X-Frame-Options SAMEORIGIN
-  Header set X-Content-Type-Options nosniff
-  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  # Strict-Transport-Security (HSTS): 1 Year + Subdomains + Preload (Fixes -20 Mozilla Observatory)
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+
+  # Content-Security-Policy (CSP): (Fixes -25 Mozilla Observatory)
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data: https: blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src 'self' https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://wa.me; upgrade-insecure-requests;"
+
+  # Clickjacking Protection: X-Frame-Options
+  Header always set X-Frame-Options "SAMEORIGIN"
+
+  # MIME Sniffing Protection: X-Content-Type-Options
+  Header always set X-Content-Type-Options "nosniff"
+
+  # Referrer Policy
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+  # Permissions Policy: Restrict unneeded browser hardware capabilities
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+
+  # Cross-Origin Isolation Policies: COOP, CORP, COEP
+  Header always set Cross-Origin-Opener-Policy "same-origin-allow-popups"
+  Header always set Cross-Origin-Resource-Policy "cross-origin"
+  Header always set Cross-Origin-Embedder-Policy "credentialless"
+
+  # Restrict Flash / Adobe Cross-Domain Policies
+  Header always set X-Permitted-Cross-Domain-Policies "none"
+
+  # Legacy X-XSS-Protection for older browsers
+  Header always set X-XSS-Protection "1; mode=block"
   
   # Explicit Cache-Control for 100/100 Browser Caching score (Pingdom & GTmetrix)
   <FilesMatch "\.(ico|jpe?g|png|gif|webp|svg|css|js|woff2?|ttf|otf|eot)$">
