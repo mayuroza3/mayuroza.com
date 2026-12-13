@@ -15,33 +15,27 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-        gtag('config', 'G-XNDBP6XQML');
+        gtag('config', 'G-XNDBP6XQML', {
+            send_page_view: true
+        });
     </script>
 
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
-
     <!-- Favicon & Device Icons -->
-    <link rel="icon" href="favicon.ico" sizes="any">
-    <link rel="icon" type="image/webp" href="assets/images/profile.webp">
-    <link rel="apple-touch-icon" href="assets/images/profile.jpg">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/webp" href="/assets/images/profile.webp">
+    <link rel="apple-touch-icon" href="/assets/images/profile.jpg">
 
     <!-- Critical Resource Preloads & Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="assets/css/design-system.css" as="style">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="preload" href="/assets/css/design-system.css?v=20261213" as="style">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <!-- Primary Design System (Preloaded & Instant Render) -->
-    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="/assets/css/design-system.css?v=20261213">
 
     <!-- Asynchronous Non-Blocking Web Fonts & Iconography -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" media="print" onload="this.media='all'">
@@ -53,22 +47,18 @@
 </head>
 
 <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TBNBDXC" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
-
     <div class="site-wrapper min-vh-100 d-flex flex-column justify-content-between">
         <!-- Site Header -->
         <header class="site-header">
             <div class="container-custom header-inner">
-                <a href="index.html" class="brand-mark" aria-label="Mayur Oza Home">
-                    <img src="assets/images/profile.webp" alt="Mayur Oza" width="42" height="42" class="brand-avatar" decoding="async">
+                <a href="/" class="brand-mark" aria-label="Mayur Oza Home">
+                    <img src="/assets/images/profile.webp" alt="Mayur Oza" width="42" height="42" class="brand-avatar" decoding="async">
                     <div class="brand-info">
                         <span class="brand-name">MAYUR OZA</span>
-                        <span class="brand-role">Technical Lead & Architect</span>
+                        <span class="brand-role">Technical Lead &amp; Architect</span>
                     </div>
                 </a>
-                <a href="index.html" class="btn-secondary-custom btn-sm-custom">
+                <a href="/" class="btn-secondary-custom btn-sm-custom">
                     <i class="fas fa-home me-1"></i> Return to Homepage
                 </a>
             </div>
@@ -82,10 +72,10 @@
                     The requested URL could not be located on this server. The page may have migrated or the address was entered incorrectly.
                 </p>
                 <div class="d-flex flex-wrap justify-content-center gap-3">
-                    <a href="index.html" class="btn-primary-custom">
+                    <a href="/" class="btn-primary-custom">
                         <i class="fas fa-home me-2"></i> Return to Homepage
                     </a>
-                    <a href="projects.html" class="btn-secondary-custom">
+                    <a href="/projects.html" class="btn-secondary-custom">
                         <i class="fas fa-layer-group me-2"></i> View Selected Work
                     </a>
                 </div>
@@ -98,6 +88,8 @@
             </div>
         </footer>
     </div>
+
+    <script src="/assets/js/script.js?v=20261213" defer></script>
 </body>
 
 </html>

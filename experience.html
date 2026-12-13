@@ -8,6 +8,7 @@
     <meta name="description"
         content="Track the 10+ year engineering career of Mayur Oza: Technical Lead &amp; Solutions Architect delivering enterprise Laravel, WordPress, and cloud DevOps platforms.">
     <meta name="author" content="Mayur Oza">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://mayuroza.com/experience.html">
 
     <!-- Open Graph -->
@@ -93,19 +94,10 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-        gtag('config', 'G-XNDBP6XQML');
+        gtag('config', 'G-XNDBP6XQML', {
+            send_page_view: true
+        });
     </script>
-
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
-    <!-- End Google Tag Manager -->
 
     <!-- Favicon & Device Icons -->
     <link rel="icon" href="favicon.ico" sizes="any">
@@ -115,12 +107,14 @@
     <!-- Critical Resource Preloads & Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="assets/css/design-system.css" as="style">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="preload" href="assets/css/design-system.css?v=20261213" as="style">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <!-- Primary Design System (Preloaded & Instant Render) -->
-    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/design-system.css?v=20261213">
 
     <!-- Asynchronous Non-Blocking Web Fonts & Iconography -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" media="print" onload="this.media='all'">
@@ -132,15 +126,11 @@
 </head>
 
 <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TBNBDXC" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
-
     <div class="site-wrapper">
         <!-- Site Header -->
         <header class="site-header" id="header">
             <div class="container-custom header-inner">
-                <a href="index.html" class="brand-mark" aria-label="Mayur Oza Home">
+                <a href="/" class="brand-mark" aria-label="Mayur Oza Home">
                     <img src="assets/images/profile.webp" alt="Mayur Oza" width="42" height="42" class="brand-avatar" decoding="async">
                     <div class="brand-info">
                         <span class="brand-name">MAYUR OZA</span>
@@ -149,9 +139,9 @@
                 </a>
 
                 <nav class="desktop-nav" aria-label="Main Navigation">
-                    <a href="index.html" class="nav-link-item">Home</a>
+                    <a href="/" class="nav-link-item">Home</a>
                     <a href="projects.html" class="nav-link-item">Projects</a>
-                    <a href="experience.html" class="nav-link-item active">Experience</a>
+                    <a href="experience.html" class="nav-link-item active" aria-current="page">Experience</a>
                     <a href="about.html" class="nav-link-item">About</a>
                     <a href="contact.html" class="nav-link-item">Contact</a>
                 </nav>
@@ -177,9 +167,9 @@
                     <span class="mono-text fw-bold text-muted small">NAVIGATION</span>
                     <span class="status-pill"><span class="pulse-indicator"></span> Available for Roles</span>
                 </div>
-                <a href="index.html" class="nav-link-item"><span><i class="fas fa-home fa-fw me-2 text-muted"></i> Home</span><i class="fas fa-chevron-right text-subtle small"></i></a>
+                <a href="/" class="nav-link-item"><span><i class="fas fa-home fa-fw me-2 text-muted"></i> Home</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <a href="projects.html" class="nav-link-item"><span><i class="fas fa-code-branch fa-fw me-2 text-muted"></i> Selected Work & Case Studies</span><i class="fas fa-chevron-right text-subtle small"></i></a>
-                <a href="experience.html" class="nav-link-item active"><span><i class="fas fa-briefcase fa-fw me-2 text-muted"></i> Career & Leadership</span><i class="fas fa-chevron-right text-subtle small"></i></a>
+                <a href="experience.html" class="nav-link-item active" aria-current="page"><span><i class="fas fa-briefcase fa-fw me-2 text-muted"></i> Career & Leadership</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <a href="about.html" class="nav-link-item"><span><i class="fas fa-user-tie fa-fw me-2 text-muted"></i> About & Architecture Mindset</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <a href="contact.html" class="nav-link-item"><span><i class="fas fa-envelope fa-fw me-2 text-muted"></i> Consultation & Contact</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <div class="pt-3 mt-2 border-top d-flex flex-column gap-2">
@@ -252,16 +242,16 @@
                                         <h3 class="h6 fw-bold text-uppercase mono-text text-muted mb-2">Key Architectural Deliveries &amp; Achievements:</h3>
                                         <ul class="timeline-duties">
                                             <li>
-                                                <strong>Architected EnablrSales SaaS:</strong> Designed and delivered the core API backend in Laravel, integrating offline-first data synchronization with a cross-platform Flutter mobile application. Streamlined sales operations for pharmaceutical clients, resulting in a <strong>40% improvement in field reporting efficiency</strong> and <strong>80% reporting latency reduction</strong>.
+                                                <strong><a href="projects.html#enablrsales" class="text-dark text-decoration-underline">Architected EnablrSales SaaS</a>:</strong> Designed and delivered the core API backend in Laravel, integrating offline-first data synchronization with a cross-platform Flutter mobile application. Streamlined sales operations for pharmaceutical clients, resulting in a <strong>40% improvement in field reporting efficiency</strong> and <strong>80% reporting latency reduction</strong>.
                                             </li>
                                             <li>
-                                                <strong>Engineered Kerala Climate Change Portal:</strong> Spearheaded backend engineering and DevOps strategy to ingest, parse, and display historical climate data points on a high-availability WordPress platform. Reduced server load by <strong>35%</strong> through custom Redis and Varnish reverse proxy caching rules.
+                                                <strong><a href="projects.html#kerala-climate" class="text-dark text-decoration-underline">Engineered Kerala Climate Change Portal</a>:</strong> Spearheaded backend engineering and DevOps strategy to ingest, parse, and display historical climate data points on a high-availability WordPress platform. Reduced server load by <strong>35%</strong> through custom Redis and Varnish reverse proxy caching rules.
                                             </li>
                                             <li>
-                                                <strong>Engineered Winconn Parts Catalog:</strong> Managed content architecture and database design using Custom Post Types (CPT) and Advanced Custom Fields (ACF Pro) to support thousands of technical product parts, cutting update times by <strong>60%</strong>.
+                                                <strong><a href="projects.html#winconn-catalog" class="text-dark text-decoration-underline">Engineered Winconn Parts Catalog</a>:</strong> Managed content architecture and database design using Custom Post Types (CPT) and Advanced Custom Fields (ACF Pro) to support thousands of technical product parts, cutting update times by <strong>60%</strong>.
                                             </li>
                                             <li>
-                                                <strong>Optimized ElemntLife Storefront:</strong> Overhauled custom Shopify Liquid templates and backend app integrations, raising Lighthouse mobile page speed scores from <strong>45 to 88</strong> and increasing eCommerce checkout conversions by <strong>18%</strong>.
+                                                <strong><a href="projects.html#elemntlife" class="text-dark text-decoration-underline">Optimized ElemntLife Storefront</a>:</strong> Overhauled custom Shopify Liquid templates and backend app integrations, raising Lighthouse mobile page speed scores from <strong>45 to 88</strong> and increasing eCommerce checkout conversions by <strong>18%</strong>.
                                             </li>
                                             <li>
                                                 <strong>Engineering Governance &amp; Mentorship:</strong> Acted as Agile Project Manager, leading sprint planning in JIRA, mentoring junior developers, conducting rigorous PR code reviews, and configuring automated CI/CD pipelines.
@@ -316,7 +306,7 @@
                                         <h3 class="h6 fw-bold text-uppercase mono-text text-muted mb-2">Key Architectural Deliveries &amp; Achievements:</h3>
                                         <ul class="timeline-duties">
                                             <li>
-                                                <strong>Delivered Orchids Care E-Commerce:</strong> Architected custom checkout and prescription upload workflows on WooCommerce with encrypted document handling. Integrated third-party payment gateways and automated inventory management sync scripts, boosting conversion rates by <strong>25%</strong>.
+                                                <strong><a href="projects.html#orchids-care" class="text-dark text-decoration-underline">Delivered Orchids Care E-Commerce</a>:</strong> Architected custom checkout and prescription upload workflows on WooCommerce with encrypted document handling. Integrated third-party payment gateways and automated inventory management sync scripts, boosting conversion rates by <strong>25%</strong>.
                                             </li>
                                             <li>
                                                 <strong>Technical &amp; Content SEO Across 150+ Websites:</strong> Directed SEO optimization strategies across 150+ client websites. Managed clean heading structures, optimized OpenGraph/metadata schemas, and restructured site speeds, improving keyword rankings on Google by over <strong>120%</strong> average.
@@ -417,7 +407,7 @@
                                 <!-- Card 1: Architectural Governance -->
                                 <div class="card-editorial card-padding">
                                     <span class="mono-text x-small text-muted d-block mb-1">ENGINEERING LEADERSHIP</span>
-                                    <h3 class="h5 fw-bold mb-3">Governance Pillars</h3>
+                                    <h2 class="h5 fw-bold mb-3">Governance Pillars</h2>
                                     
                                     <div class="d-flex flex-column gap-3">
                                         <div class="pb-3 border-bottom">
@@ -449,7 +439,7 @@
                                 <!-- Card 2: Academic Foundations -->
                                 <div class="card-editorial card-padding">
                                     <span class="mono-text x-small text-muted d-block mb-1">ACADEMIC FOUNDATIONS</span>
-                                    <h3 class="h5 fw-bold mb-3">Education</h3>
+                                    <h2 class="h5 fw-bold mb-3">Education</h2>
                                     
                                     <div class="academic-strip mb-3">
                                         <div class="academic-node mb-2">
@@ -500,17 +490,17 @@
                         <p class="text-muted small max-w-400 mb-3">
                             Senior engineering leader and full-stack solutions architect with 10+ years of enterprise delivery across Laravel, WordPress, Shopify, cloud infrastructure, and technical SEO.
                         </p>
-                        <div class="d-flex align-items-center gap-3">
-                            <a href="https://github.com/mayuroza3" target="_blank" rel="noopener noreferrer" class="text-muted" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
-                            <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="noopener noreferrer" class="text-muted" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
-                            <a href="https://x.com/mayuroza3" target="_blank" rel="noopener noreferrer" class="text-muted" aria-label="X (Twitter)"><i class="fab fa-twitter fa-lg"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <a href="https://github.com/mayuroza3" target="_blank" rel="me noopener noreferrer" class="footer-social-link" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
+                            <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="me noopener noreferrer" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
+                            <a href="https://x.com/mayuroza3" target="_blank" rel="me noopener noreferrer" class="footer-social-link" aria-label="X (Twitter)"><i class="fab fa-twitter fa-lg"></i></a>
                         </div>
                     </div>
 
                     <div>
                         <p class="footer-title">Site Directory</p>
                         <ul class="footer-nav-list">
-                            <li><a href="index.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Home</a></li>
+                            <li><a href="/" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Home</a></li>
                             <li><a href="projects.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Selected Work &amp; Case Studies</a></li>
                             <li><a href="experience.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Career Timeline &amp; Leadership</a></li>
                             <li><a href="about.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> About &amp; Engineering Philosophy</a></li>
@@ -558,7 +548,7 @@
         </a>
     </div>
 
-    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/script.js?v=20261213" defer></script>
 </body>
 
 </html>

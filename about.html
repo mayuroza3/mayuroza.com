@@ -8,6 +8,7 @@
     <meta name="description"
         content="Learn about Mayur Oza, Technical Lead &amp; Architect with 10+ years building scalable SaaS platforms, APIs, enterprise WordPress solutions, and high-impact teams.">
     <meta name="author" content="Mayur Oza">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://mayuroza.com/about.html">
 
     <!-- Open Graph -->
@@ -41,10 +42,15 @@
           "url": "https://mayuroza.com/about.html",
           "mainEntity": {
             "@type": "Person",
+            "@id": "https://mayuroza.com/#person",
             "name": "Mayur Oza",
-            "url": "https://mayuroza.com",
+            "url": "https://mayuroza.com/",
             "image": "https://mayuroza.com/assets/images/profile.jpg",
-            "jobTitle": "Technical Lead & Senior Full-Stack Developer",
+            "jobTitle": "Technical Lead & Full-Stack Architect",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Vistaar Digital"
+            },
             "alumniOf": [
               {
                 "@type": "CollegeOrUniversity",
@@ -99,19 +105,10 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-        gtag('config', 'G-XNDBP6XQML');
+        gtag('config', 'G-XNDBP6XQML', {
+            send_page_view: true
+        });
     </script>
-
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
-    <!-- End Google Tag Manager -->
 
     <!-- Favicon & Device Icons -->
     <link rel="icon" href="favicon.ico" sizes="any">
@@ -121,12 +118,14 @@
     <!-- Critical Resource Preloads & Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="assets/css/design-system.css" as="style">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="preload" href="assets/css/design-system.css?v=20261213" as="style">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <!-- Primary Design System (Preloaded & Instant Render) -->
-    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/design-system.css?v=20261213">
 
     <!-- Asynchronous Non-Blocking Web Fonts & Iconography -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" media="print" onload="this.media='all'">
@@ -138,15 +137,11 @@
 </head>
 
 <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TBNBDXC" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
-
     <div class="site-wrapper">
         <!-- Site Header -->
         <header class="site-header" id="header">
             <div class="container-custom header-inner">
-                <a href="index.html" class="brand-mark" aria-label="Mayur Oza Home">
+                <a href="/" class="brand-mark" aria-label="Mayur Oza Home">
                     <img src="assets/images/profile.webp" alt="Mayur Oza" width="42" height="42" class="brand-avatar" decoding="async">
                     <div class="brand-info">
                         <span class="brand-name">MAYUR OZA</span>
@@ -155,10 +150,10 @@
                 </a>
 
                 <nav class="desktop-nav" aria-label="Main Navigation">
-                    <a href="index.html" class="nav-link-item">Home</a>
+                    <a href="/" class="nav-link-item">Home</a>
                     <a href="projects.html" class="nav-link-item">Projects</a>
                     <a href="experience.html" class="nav-link-item">Experience</a>
-                    <a href="about.html" class="nav-link-item active">About</a>
+                    <a href="about.html" class="nav-link-item active" aria-current="page">About</a>
                     <a href="contact.html" class="nav-link-item">Contact</a>
                 </nav>
 
@@ -183,10 +178,10 @@
                     <span class="mono-text fw-bold text-muted small">NAVIGATION</span>
                     <span class="status-pill"><span class="pulse-indicator"></span> Available for Roles</span>
                 </div>
-                <a href="index.html" class="nav-link-item"><span><i class="fas fa-home fa-fw me-2 text-muted"></i> Home</span><i class="fas fa-chevron-right text-subtle small"></i></a>
+                <a href="/" class="nav-link-item"><span><i class="fas fa-home fa-fw me-2 text-muted"></i> Home</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <a href="projects.html" class="nav-link-item"><span><i class="fas fa-code-branch fa-fw me-2 text-muted"></i> Selected Work & Case Studies</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <a href="experience.html" class="nav-link-item"><span><i class="fas fa-briefcase fa-fw me-2 text-muted"></i> Career & Leadership</span><i class="fas fa-chevron-right text-subtle small"></i></a>
-                <a href="about.html" class="nav-link-item active"><span><i class="fas fa-user-tie fa-fw me-2 text-muted"></i> About & Architecture Mindset</span><i class="fas fa-chevron-right text-subtle small"></i></a>
+                <a href="about.html" class="nav-link-item active" aria-current="page"><span><i class="fas fa-user-tie fa-fw me-2 text-muted"></i> About & Architecture Mindset</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <a href="contact.html" class="nav-link-item"><span><i class="fas fa-envelope fa-fw me-2 text-muted"></i> Consultation & Contact</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <div class="pt-3 mt-2 border-top d-flex flex-column gap-2">
                     <a href="contact.html" class="btn-primary-custom w-100 justify-content-center">
@@ -228,7 +223,7 @@
                                 <a href="contact.html" class="btn-secondary-custom">
                                     <i class="fas fa-paper-plane me-2"></i> Request Consultation
                                 </a>
-                                <a href="tel:+917984666164" class="btn-secondary-custom">
+                                <a href="tel:+917984666164" class="btn-secondary-custom" aria-label="Direct Phone Line: +91 79846 66164">
                                     <i class="fas fa-phone-alt me-2 text-primary"></i> +91 79846 66164
                                 </a>
                             </div>
@@ -239,10 +234,10 @@
                                 <h2 class="h5 fw-bold mb-1">Mayur Oza</h2>
                                 <span class="mono-text text-muted small d-block mb-3">Technical Lead & Senior Full-Stack Developer</span>
                                 <div class="d-flex justify-content-center gap-2 mb-3">
-                                    <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom btn-sm-custom" aria-label="LinkedIn"><i class="fab fa-linkedin-in text-primary"></i></a>
-                                    <a href="https://github.com/mayuroza3" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom btn-sm-custom" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                                    <a href="https://wa.me/917984666164" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom btn-sm-custom text-success" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                                    <a href="mailto:mayuroza3@gmail.com" class="btn-secondary-custom btn-sm-custom" aria-label="Email"><i class="fas fa-envelope text-danger"></i></a>
+                                    <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="me noopener noreferrer" class="btn-secondary-custom btn-sm-custom" aria-label="LinkedIn"><i class="fab fa-linkedin-in text-primary"></i></a>
+                                    <a href="https://github.com/mayuroza3" target="_blank" rel="me noopener noreferrer" class="btn-secondary-custom btn-sm-custom" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                    <a href="https://wa.me/917984666164" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom btn-sm-custom text-success" aria-label="Send WhatsApp message to Mayur Oza"><i class="fab fa-whatsapp"></i></a>
+                                    <a href="mailto:mayuroza3@gmail.com" class="btn-secondary-custom btn-sm-custom" aria-label="Email Mayur Oza"><i class="fas fa-envelope text-danger"></i></a>
                                 </div>
                                 <div class="p-2 rounded bg-light border text-start small">
                                     <div class="d-flex justify-content-between mb-1">
@@ -478,16 +473,16 @@
                     <span class="section-header-eyebrow">INITIATE CONTACT</span>
                     <h2 class="h3 fw-bold mb-3">Ready to Discuss Your Next Technical Initiative?</h2>
                     <p class="text-muted mb-4">
-                        Whether you need a Senior Technical Lead to guide an engineering team or solutions architecture for an enterprise platform, I am available to connect.
+                        Whether you need a Senior Technical Lead to guide an engineering team or solutions architecture for an enterprise platform, explore my <a href="projects.html" class="text-primary fw-semibold text-decoration-underline">production case studies</a>, review my <a href="experience.html" class="text-primary fw-semibold text-decoration-underline">leadership timeline</a>, or connect directly.
                     </p>
                     <div class="hero-cta-group justify-content-center">
                         <a href="contact.html" class="btn-primary-custom">
                             <i class="fas fa-paper-plane me-2"></i> Request Consultation
                         </a>
-                        <a href="tel:+917984666164" class="btn-secondary-custom">
+                        <a href="tel:+917984666164" class="btn-secondary-custom" aria-label="Direct Phone Call: +91 79846 66164">
                             <i class="fas fa-phone-alt me-2 text-primary"></i> Call +91 79846 66164
                         </a>
-                        <a href="https://wa.me/917984666164" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom text-success">
+                        <a href="https://wa.me/917984666164" target="_blank" rel="noopener noreferrer" class="btn-secondary-custom text-success" aria-label="Start WhatsApp Chat with Mayur Oza">
                             <i class="fab fa-whatsapp me-2"></i> Chat on WhatsApp
                         </a>
                     </div>
@@ -510,17 +505,17 @@
                         <p class="text-muted small max-w-400 mb-3">
                             Senior engineering leader and full-stack solutions architect with 10+ years of enterprise delivery across Laravel, WordPress, Shopify, cloud infrastructure, and technical SEO.
                         </p>
-                        <div class="d-flex align-items-center gap-3">
-                            <a href="https://github.com/mayuroza3" target="_blank" rel="noopener noreferrer" class="text-muted" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
-                            <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="noopener noreferrer" class="text-muted" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
-                            <a href="https://x.com/mayuroza3" target="_blank" rel="noopener noreferrer" class="text-muted" aria-label="X (Twitter)"><i class="fab fa-twitter fa-lg"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <a href="https://github.com/mayuroza3" target="_blank" rel="me noopener noreferrer" class="footer-social-link" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
+                            <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="me noopener noreferrer" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
+                            <a href="https://x.com/mayuroza3" target="_blank" rel="me noopener noreferrer" class="footer-social-link" aria-label="X (Twitter)"><i class="fab fa-twitter fa-lg"></i></a>
                         </div>
                     </div>
 
                     <div>
                         <p class="footer-title">Site Directory</p>
                         <ul class="footer-nav-list">
-                            <li><a href="index.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Home</a></li>
+                            <li><a href="/" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Home</a></li>
                             <li><a href="projects.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Selected Work &amp; Case Studies</a></li>
                             <li><a href="experience.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Career Timeline &amp; Leadership</a></li>
                             <li><a href="about.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> About &amp; Engineering Philosophy</a></li>
@@ -568,7 +563,7 @@
         </a>
     </div>
 
-    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/script.js?v=20261213" defer></script>
 </body>
 
 </html>

@@ -8,6 +8,7 @@
     <meta name="description"
         content="Technical Lead &amp; Solutions Architect with 10+ years delivering scalable Laravel SaaS platforms, enterprise WordPress systems, REST APIs, and cloud DevOps.">
     <meta name="author" content="Mayur Oza">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://mayuroza.com/">
 
     <!-- Open Graph / Facebook -->
@@ -91,19 +92,10 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-        gtag('config', 'G-XNDBP6XQML');
+        gtag('config', 'G-XNDBP6XQML', {
+            send_page_view: true
+        });
     </script>
-
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
-    <!-- End Google Tag Manager -->
 
     <!-- Favicon & Device Icons -->
     <link rel="icon" href="favicon.ico" sizes="any">
@@ -113,13 +105,15 @@
     <!-- Critical Resource Preloads & Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="assets/css/design-system.css" as="style">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="preload" href="assets/css/design-system.css?v=20261213" as="style">
     <link rel="preload" href="assets/images/profile.webp" as="image" type="image/webp" fetchpriority="high">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <!-- Primary Design System (Preloaded & Instant Render) -->
-    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/design-system.css?v=20261213">
 
     <!-- Asynchronous Non-Blocking Web Fonts & Iconography -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" media="print" onload="this.media='all'">
@@ -131,17 +125,12 @@
 </head>
 
 <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TBNBDXC" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-
     <div class="site-wrapper">
         <!-- Site Header -->
         <header class="site-header" id="header">
             <div class="container-custom header-inner">
                 <!-- Brand Mark -->
-                <a href="index.html" class="brand-mark" aria-label="Mayur Oza — Technical Lead Home">
+                <a href="/" class="brand-mark" aria-label="Mayur Oza — Technical Lead Home">
                     <img src="assets/images/profile.webp" alt="Mayur Oza" width="42" height="42" class="brand-avatar" decoding="async">
                     <div class="brand-info">
                         <span class="brand-name">MAYUR OZA</span>
@@ -151,7 +140,7 @@
 
                 <!-- Desktop Navigation Links -->
                 <nav class="desktop-nav" aria-label="Main Navigation">
-                    <a href="index.html" class="nav-link-item active">Home</a>
+                    <a href="/" class="nav-link-item active" aria-current="page">Home</a>
                     <a href="projects.html" class="nav-link-item">Projects</a>
                     <a href="experience.html" class="nav-link-item">Experience</a>
                     <a href="about.html" class="nav-link-item">About</a>
@@ -188,7 +177,7 @@
                         <span class="pulse-indicator"></span> Available for Roles
                     </span>
                 </div>
-                <a href="index.html" class="nav-link-item active">
+                <a href="/" class="nav-link-item active" aria-current="page">
                     <span><i class="fas fa-home fa-fw me-2 text-muted"></i> Home</span>
                     <i class="fas fa-chevron-right text-subtle small"></i>
                 </a>
@@ -376,7 +365,7 @@
                                     <span class="badge-tag"><i class="fas fa-building me-1"></i>Vistaar Digital</span>
                                     <span class="badge-tag"><i class="fas fa-calendar me-1"></i>2022 - 2023</span>
                                 </div>
-                                <h3 class="case-study-title">EnablrSales — Pharmaceutical Detailing & Sales Enablement SaaS</h3>
+                                <h3 class="case-study-title"><a href="projects.html#enablrsales" class="text-decoration-none text-reset">EnablrSales — Pharmaceutical Detailing & Sales Enablement SaaS</a></h3>
                             </div>
                             <div class="d-flex flex-wrap gap-1">
                                 <span class="badge-tag">Laravel</span>
@@ -464,7 +453,7 @@
                                     <span class="badge-tag"><i class="fas fa-building me-1"></i>Vistaar Digital</span>
                                     <span class="badge-tag"><i class="fas fa-calendar me-1"></i>2023</span>
                                 </div>
-                                <h3 class="case-study-title">Kerala Climate Change Portal — Environmental Data Platform</h3>
+                                <h3 class="case-study-title"><a href="projects.html#kerala-climate" class="text-decoration-none text-reset">Kerala Climate Change Portal — Environmental Data Platform</a></h3>
                             </div>
                             <div class="d-flex flex-wrap gap-1">
                                 <span class="badge-tag">WordPress Core</span>
@@ -547,7 +536,7 @@
                                     <span class="badge-tag"><i class="fas fa-building me-1"></i>Vistaar Digital</span>
                                     <span class="badge-tag"><i class="fas fa-calendar me-1"></i>2022</span>
                                 </div>
-                                <h3 class="case-study-title">Winconn Catalog — Industrial Manufacturing CMS & Technical Catalog</h3>
+                                <h3 class="case-study-title"><a href="projects.html#winconn-catalog" class="text-decoration-none text-reset">Winconn Catalog — Industrial Manufacturing CMS & Technical Catalog</a></h3>
                             </div>
                             <div class="d-flex flex-wrap gap-1">
                                 <span class="badge-tag">WordPress</span>
@@ -1036,18 +1025,18 @@
                                         <div class="col-md-6 form-group-custom">
                                             <label for="contactName" class="form-label-custom">Your Name *</label>
                                             <input type="text" id="contactName" name="name" class="form-control-custom"
-                                                placeholder="e.g. John Doe" required>
+                                                autocomplete="name" placeholder="e.g. John Doe" required>
                                         </div>
                                         <div class="col-md-6 form-group-custom">
                                             <label for="contactEmail" class="form-label-custom">Work Email *</label>
                                             <input type="email" id="contactEmail" name="email"
-                                                class="form-control-custom" placeholder="e.g. john@company.com"
+                                                class="form-control-custom" autocomplete="email" placeholder="e.g. john@company.com"
                                                 required>
                                         </div>
                                         <div class="col-md-6 form-group-custom">
                                             <label for="contactPhone" class="form-label-custom">Phone / WhatsApp</label>
                                             <input type="tel" id="contactPhone" name="phone" class="form-control-custom"
-                                                placeholder="e.g. +1 555 0192">
+                                                autocomplete="tel" placeholder="e.g. +1 555 0192">
                                         </div>
                                         <div class="col-md-6 form-group-custom">
                                             <label for="contactPurpose" class="form-label-custom">Inquiry Scope
@@ -1102,20 +1091,20 @@
                             Senior engineering leader and full-stack solutions architect with 10+ years of enterprise
                             delivery across Laravel, WordPress, Shopify, cloud infrastructure, and technical SEO.
                         </p>
-                        <div class="d-flex align-items-center gap-3">
-                            <a href="https://github.com/mayuroza3" target="_blank" rel="noopener noreferrer"
-                                class="text-muted" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
-                            <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="noopener noreferrer"
-                                class="text-muted" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
-                            <a href="https://x.com/mayuroza3" target="_blank" rel="noopener noreferrer"
-                                class="text-muted" aria-label="X (Twitter)"><i class="fab fa-twitter fa-lg"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <a href="https://github.com/mayuroza3" target="_blank" rel="me noopener noreferrer"
+                                class="footer-social-link" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
+                            <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="me noopener noreferrer"
+                                class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
+                            <a href="https://x.com/mayuroza3" target="_blank" rel="me noopener noreferrer"
+                                class="footer-social-link" aria-label="X (Twitter)"><i class="fab fa-twitter fa-lg"></i></a>
                         </div>
                     </div>
 
                     <div>
                         <p class="footer-title">Site Directory</p>
                         <ul class="footer-nav-list">
-                            <li><a href="index.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Home</a></li>
+                            <li><a href="/" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Home</a></li>
                             <li><a href="projects.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Selected Work &amp; Case Studies</a></li>
                             <li><a href="experience.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Career Timeline &amp; Leadership</a></li>
                             <li><a href="about.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> About &amp; Engineering Philosophy</a></li>
@@ -1161,7 +1150,7 @@
                 class="fas fa-chevron-left"></i></button>
         <div class="lightbox-container">
             <div class="lightbox-image-wrapper">
-                <img id="lightboxImage" src="" alt="Screenshot Full View" width="1200" height="750">
+                <img id="lightboxImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Screenshot Full View" width="1200" height="750">
             </div>
             <div id="lightboxCaption" class="lightbox-caption-bar"></div>
         </div>
@@ -1181,7 +1170,7 @@
     </div>
 
     <!-- Scripts: Zero jQuery, Vanilla ES6+ -->
-    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/script.js?v=20261213" defer></script>
 </body>
 
 </html>

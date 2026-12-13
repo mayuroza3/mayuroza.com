@@ -8,6 +8,7 @@
     <meta name="description"
         content="Explore 22 production case studies by Mayur Oza: enterprise Laravel SaaS platforms, high-availability WordPress portals, REST APIs, and performance audits.">
     <meta name="author" content="Mayur Oza">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://mayuroza.com/projects.html">
 
     <!-- Open Graph -->
@@ -99,19 +100,10 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-        gtag('config', 'G-XNDBP6XQML');
+        gtag('config', 'G-XNDBP6XQML', {
+            send_page_view: true
+        });
     </script>
-
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-TBNBDXC');</script>
-    <!-- End Google Tag Manager -->
 
     <!-- Favicon & Device Icons -->
     <link rel="icon" href="favicon.ico" sizes="any">
@@ -121,12 +113,14 @@
     <!-- Critical Resource Preloads & Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="assets/css/design-system.css" as="style">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="preload" href="assets/css/design-system.css?v=20261213" as="style">
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <!-- Primary Design System (Preloaded & Instant Render) -->
-    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/design-system.css?v=20261213">
 
     <!-- Asynchronous Non-Blocking Web Fonts & Iconography -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" media="print" onload="this.media='all'">
@@ -138,15 +132,11 @@
 </head>
 
 <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TBNBDXC" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
-
     <div class="site-wrapper">
         <!-- Site Header -->
         <header class="site-header" id="header">
             <div class="container-custom header-inner">
-                <a href="index.html" class="brand-mark" aria-label="Mayur Oza Home">
+                <a href="/" class="brand-mark" aria-label="Mayur Oza Home">
                     <img src="assets/images/profile.webp" alt="Mayur Oza" width="42" height="42" class="brand-avatar" decoding="async">
                     <div class="brand-info">
                         <span class="brand-name">MAYUR OZA</span>
@@ -155,8 +145,8 @@
                 </a>
 
                 <nav class="desktop-nav" aria-label="Main Navigation">
-                    <a href="index.html" class="nav-link-item">Home</a>
-                    <a href="projects.html" class="nav-link-item active">Projects</a>
+                    <a href="/" class="nav-link-item">Home</a>
+                    <a href="projects.html" class="nav-link-item active" aria-current="page">Projects</a>
                     <a href="experience.html" class="nav-link-item">Experience</a>
                     <a href="about.html" class="nav-link-item">About</a>
                     <a href="contact.html" class="nav-link-item">Contact</a>
@@ -183,8 +173,8 @@
                     <span class="mono-text fw-bold text-muted small">NAVIGATION</span>
                     <span class="status-pill"><span class="pulse-indicator"></span> Available for Roles</span>
                 </div>
-                <a href="index.html" class="nav-link-item"><span><i class="fas fa-home fa-fw me-2 text-muted"></i> Home</span><i class="fas fa-chevron-right text-subtle small"></i></a>
-                <a href="projects.html" class="nav-link-item active"><span><i class="fas fa-code-branch fa-fw me-2 text-muted"></i> Selected Work & Case Studies</span><i class="fas fa-chevron-right text-subtle small"></i></a>
+                <a href="/" class="nav-link-item"><span><i class="fas fa-home fa-fw me-2 text-muted"></i> Home</span><i class="fas fa-chevron-right text-subtle small"></i></a>
+                <a href="projects.html" class="nav-link-item active" aria-current="page"><span><i class="fas fa-code-branch fa-fw me-2 text-muted"></i> Selected Work & Case Studies</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <a href="experience.html" class="nav-link-item"><span><i class="fas fa-briefcase fa-fw me-2 text-muted"></i> Career & Leadership</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <a href="about.html" class="nav-link-item"><span><i class="fas fa-user-tie fa-fw me-2 text-muted"></i> About & Architecture Mindset</span><i class="fas fa-chevron-right text-subtle small"></i></a>
                 <a href="contact.html" class="nav-link-item"><span><i class="fas fa-envelope fa-fw me-2 text-muted"></i> Consultation & Contact</span><i class="fas fa-chevron-right text-subtle small"></i></a>
@@ -255,7 +245,7 @@
                     </div>
 
                     <!-- 1. EnablrSales (Visually Dominant) -->
-                    <article class="featured-case-study reveal-on-scroll" data-category="saas ecommerce">
+                    <article id="enablrsales" class="featured-case-study reveal-on-scroll" data-category="saas ecommerce">
                         <span class="featured-badge-pill">FEATURED ARCHITECTURE CASE STUDY</span>
                         <div class="case-study-header">
                             <div>
@@ -332,7 +322,7 @@
                     </div>
 
                     <!-- 2. Kerala Climate Change Portal -->
-                    <article class="case-study-card reveal-on-scroll" data-category="govt wordpress">
+                    <article id="kerala-climate" class="case-study-card reveal-on-scroll" data-category="govt wordpress">
                         <div class="case-study-header">
                             <div>
                                 <div class="case-study-meta mb-2">
@@ -395,7 +385,7 @@
                     </article>
 
                     <!-- 3. Winconn Catalog -->
-                    <article class="case-study-card reveal-on-scroll" data-category="govt wordpress">
+                    <article id="winconn-catalog" class="case-study-card reveal-on-scroll" data-category="govt wordpress">
                         <div class="case-study-header">
                             <div>
                                 <div class="case-study-meta mb-2">
@@ -457,7 +447,7 @@
                     </article>
 
                     <!-- 4. Orchids Care (Phase 15: Credibility Audit) -->
-                    <article class="case-study-card reveal-on-scroll" data-category="ecommerce wordpress">
+                    <article id="orchids-care" class="case-study-card reveal-on-scroll" data-category="ecommerce wordpress">
                         <div class="case-study-header">
                             <div>
                                 <div class="case-study-meta mb-2">
@@ -519,7 +509,7 @@
                     </article>
 
                     <!-- 5. ElemntLife -->
-                    <article class="case-study-card reveal-on-scroll" data-category="ecommerce">
+                    <article id="elemntlife" class="case-study-card reveal-on-scroll" data-category="ecommerce">
                         <div class="case-study-header">
                             <div>
                                 <div class="case-study-meta mb-2">
@@ -599,10 +589,10 @@
                                 </div>
                                 <p class="delivery-desc">Engineered full-stack WooCommerce store solutions including database schema optimization, custom checkout gates, and inventory sync scripts.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions Screen 1"><img loading="lazy" src="assets/images/screenshots/applesolutions1.webp" decoding="async" alt="applesolutions.in Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions Screen 2"><img loading="lazy" src="assets/images/screenshots/applesolutions2.webp" decoding="async" alt="applesolutions.in Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions Screen 3"><img loading="lazy" src="assets/images/screenshots/applesolutions3.webp" decoding="async" alt="applesolutions.in Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions Screen 4"><img loading="lazy" src="assets/images/screenshots/applesolutions4.webp" decoding="async" alt="applesolutions.in Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions.in WooCommerce Storefront Homepage preview"><img loading="lazy" src="assets/images/screenshots/applesolutions1.webp" decoding="async" alt="applesolutions.in — WooCommerce Storefront Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions.in Product Catalog &amp; Filtering preview"><img loading="lazy" src="assets/images/screenshots/applesolutions2.webp" decoding="async" alt="applesolutions.in — Product Catalog &amp; Filtering" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions.in Custom Checkout Gate preview"><img loading="lazy" src="assets/images/screenshots/applesolutions3.webp" decoding="async" alt="applesolutions.in — Custom Checkout Gate" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open applesolutions.in Product Detail &amp; Inventory preview"><img loading="lazy" src="assets/images/screenshots/applesolutions4.webp" decoding="async" alt="applesolutions.in — Product Detail &amp; Inventory" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -617,10 +607,10 @@
                                 </div>
                                 <p class="delivery-desc">Executed comprehensive technical and content SEO strategies, improving keyword index visibility and organic search rankings by over 120%.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery Screen 1"><img loading="lazy" src="assets/images/screenshots/centurybattery1.webp" decoding="async" alt="centurybattery.com.my Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery Screen 2"><img loading="lazy" src="assets/images/screenshots/centurybattery2.webp" decoding="async" alt="centurybattery.com.my Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery Screen 3"><img loading="lazy" src="assets/images/screenshots/centurybattery3.webp" decoding="async" alt="centurybattery.com.my Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery Screen 4"><img loading="lazy" src="assets/images/screenshots/centurybattery4.webp" decoding="async" alt="centurybattery.com.my Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery.com.my SEO Landing Homepage preview"><img loading="lazy" src="assets/images/screenshots/centurybattery1.webp" decoding="async" alt="centurybattery.com.my — SEO Landing Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery.com.my Battery Finder Catalog preview"><img loading="lazy" src="assets/images/screenshots/centurybattery2.webp" decoding="async" alt="centurybattery.com.my — Battery Finder Catalog" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery.com.my Service Categories preview"><img loading="lazy" src="assets/images/screenshots/centurybattery3.webp" decoding="async" alt="centurybattery.com.my — Service Categories" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open centurybattery.com.my Product Specification preview"><img loading="lazy" src="assets/images/screenshots/centurybattery4.webp" decoding="async" alt="centurybattery.com.my — Product Specification" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -635,10 +625,10 @@
                                 </div>
                                 <p class="delivery-desc">Built a public informative directory portal with custom fields registration databases and verification workflows for banking correspondents.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra Screen 1"><img loading="lazy" src="assets/images/screenshots/cspbankmitra1.webp" decoding="async" alt="cspbankmitra.com Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra Screen 2"><img loading="lazy" src="assets/images/screenshots/cspbankmitra2.webp" decoding="async" alt="cspbankmitra.com Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra Screen 3"><img loading="lazy" src="assets/images/screenshots/cspbankmitra3.webp" decoding="async" alt="cspbankmitra.com Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra Screen 4"><img loading="lazy" src="assets/images/screenshots/cspbankmitra4.webp" decoding="async" alt="cspbankmitra.com Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra.com Public Directory Homepage preview"><img loading="lazy" src="assets/images/screenshots/cspbankmitra1.webp" decoding="async" alt="cspbankmitra.com — Public Directory Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra.com Registration Database preview"><img loading="lazy" src="assets/images/screenshots/cspbankmitra2.webp" decoding="async" alt="cspbankmitra.com — Registration Database" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra.com Verification Workflow preview"><img loading="lazy" src="assets/images/screenshots/cspbankmitra3.webp" decoding="async" alt="cspbankmitra.com — Verification Workflow" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open cspbankmitra.com Banking Service Portal preview"><img loading="lazy" src="assets/images/screenshots/cspbankmitra4.webp" decoding="async" alt="cspbankmitra.com — Banking Service Portal" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -653,10 +643,10 @@
                                 </div>
                                 <p class="delivery-desc">Programmed a personal brand layout for a medical consultant, integrating appointment managers and Core Web Vitals speed optimization.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi Screen 1"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi1.webp" decoding="async" alt="drpradeeptripathi.com Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi Screen 2"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi2.webp" decoding="async" alt="drpradeeptripathi.com Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi Screen 3"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi3.webp" decoding="async" alt="drpradeeptripathi.com Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi Screen 4"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi4.webp" decoding="async" alt="drpradeeptripathi.com Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi.com Consultant Homepage preview"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi1.webp" decoding="async" alt="drpradeeptripathi.com — Consultant Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi.com Medical Specialties preview"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi2.webp" decoding="async" alt="drpradeeptripathi.com — Medical Specialties" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi.com Appointment Booking preview"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi3.webp" decoding="async" alt="drpradeeptripathi.com — Appointment Booking" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open drpradeeptripathi.com Profile &amp; Contact preview"><img loading="lazy" src="assets/images/screenshots/drpradeeptripathi4.webp" decoding="async" alt="drpradeeptripathi.com — Profile &amp; Contact" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -671,10 +661,10 @@
                                 </div>
                                 <p class="delivery-desc">Structured a corporate identity portal showcasing manufacturing capabilities, industrial verticals, and global partner networks.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup Screen 1"><img loading="lazy" src="assets/images/screenshots/ecicogroup1.webp" decoding="async" alt="ecicogroup.com Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup Screen 2"><img loading="lazy" src="assets/images/screenshots/ecicogroup2.webp" decoding="async" alt="ecicogroup.com Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup Screen 3"><img loading="lazy" src="assets/images/screenshots/ecicogroup3.webp" decoding="async" alt="ecicogroup.com Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup Screen 4"><img loading="lazy" src="assets/images/screenshots/ecicogroup4.webp" decoding="async" alt="ecicogroup.com Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup.com Industrial Conglomerate Homepage preview"><img loading="lazy" src="assets/images/screenshots/ecicogroup1.webp" decoding="async" alt="ecicogroup.com — Industrial Conglomerate Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup.com Manufacturing Verticals preview"><img loading="lazy" src="assets/images/screenshots/ecicogroup2.webp" decoding="async" alt="ecicogroup.com — Manufacturing Verticals" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup.com Custom Query Modules preview"><img loading="lazy" src="assets/images/screenshots/ecicogroup3.webp" decoding="async" alt="ecicogroup.com — Custom Query Modules" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open ecicogroup.com Global Partner Network preview"><img loading="lazy" src="assets/images/screenshots/ecicogroup4.webp" decoding="async" alt="ecicogroup.com — Global Partner Network" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -689,10 +679,10 @@
                                 </div>
                                 <p class="delivery-desc">Engineered an investment advisory portal with compliance disclaimers, secure client inquiry pipelines, and financial calculators.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonly Screen 1"><img loading="lazy" src="assets/images/screenshots/feeonly1.webp" decoding="async" alt="feeonly Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonly Screen 2"><img loading="lazy" src="assets/images/screenshots/feeonly2.webp" decoding="async" alt="feeonly Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonly Screen 3"><img loading="lazy" src="assets/images/screenshots/feeonly3.webp" decoding="async" alt="feeonly Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonly Screen 4"><img loading="lazy" src="assets/images/screenshots/feeonly4.webp" decoding="async" alt="feeonly Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonlyinvestmentadvisers.com Advisory Homepage preview"><img loading="lazy" src="assets/images/screenshots/feeonly1.webp" decoding="async" alt="feeonlyinvestmentadvisers.com — Advisory Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonlyinvestmentadvisers.com Financial Calculators preview"><img loading="lazy" src="assets/images/screenshots/feeonly2.webp" decoding="async" alt="feeonlyinvestmentadvisers.com — Financial Calculators" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonlyinvestmentadvisers.com Adviser Directory preview"><img loading="lazy" src="assets/images/screenshots/feeonly3.webp" decoding="async" alt="feeonlyinvestmentadvisers.com — Adviser Directory" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open feeonlyinvestmentadvisers.com Client Inquiry Pipeline preview"><img loading="lazy" src="assets/images/screenshots/feeonly4.webp" decoding="async" alt="feeonlyinvestmentadvisers.com — Client Inquiry Pipeline" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -707,10 +697,10 @@
                                 </div>
                                 <p class="delivery-desc">Developed a high-resolution visual catalog showcasing luxury sanitaryware products with dynamic dimension filters and CAD blueprint downloads.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath Screen 1"><img loading="lazy" src="assets/images/screenshots/jaegerbath1.webp" decoding="async" alt="jaegerbath Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath Screen 2"><img loading="lazy" src="assets/images/screenshots/jaegerbath2.webp" decoding="async" alt="jaegerbath Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath Screen 3"><img loading="lazy" src="assets/images/screenshots/jaegerbath3.webp" decoding="async" alt="jaegerbath Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath Screen 4"><img loading="lazy" src="assets/images/screenshots/jaegerbath4.webp" decoding="async" alt="jaegerbath Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath.com Luxury Bathware Homepage preview"><img loading="lazy" src="assets/images/screenshots/jaegerbath1.webp" decoding="async" alt="jaegerbath.com — Luxury Bathware Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath.com Sanitaryware Grid preview"><img loading="lazy" src="assets/images/screenshots/jaegerbath2.webp" decoding="async" alt="jaegerbath.com — Sanitaryware Grid" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath.com Dimension Filters preview"><img loading="lazy" src="assets/images/screenshots/jaegerbath3.webp" decoding="async" alt="jaegerbath.com — Dimension Filters" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open jaegerbath.com CAD Spec Sheets preview"><img loading="lazy" src="assets/images/screenshots/jaegerbath4.webp" decoding="async" alt="jaegerbath.com — CAD Spec Sheets" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -725,10 +715,10 @@
                                 </div>
                                 <p class="delivery-desc">Designed an industrial corporate platform outlining environmental geotextile solutions, global quality certifications, and custom extrusion inquiries.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast Screen 1"><img loading="lazy" src="assets/images/screenshots/megaplast1.webp" decoding="async" alt="megaplast Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast Screen 2"><img loading="lazy" src="assets/images/screenshots/megaplast2.webp" decoding="async" alt="megaplast Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast Screen 3"><img loading="lazy" src="assets/images/screenshots/megaplast3.webp" decoding="async" alt="megaplast Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast Screen 4"><img loading="lazy" src="assets/images/screenshots/megaplast4.webp" decoding="async" alt="megaplast Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast.in Geomembrane Homepage preview"><img loading="lazy" src="assets/images/screenshots/megaplast1.webp" decoding="async" alt="megaplast.in — Geomembrane Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast.in Geotextile Solutions preview"><img loading="lazy" src="assets/images/screenshots/megaplast2.webp" decoding="async" alt="megaplast.in — Geotextile Solutions" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast.in Quality Certifications preview"><img loading="lazy" src="assets/images/screenshots/megaplast3.webp" decoding="async" alt="megaplast.in — Quality Certifications" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open megaplast.in Custom Extrusion Inquiry preview"><img loading="lazy" src="assets/images/screenshots/megaplast4.webp" decoding="async" alt="megaplast.in — Custom Extrusion Inquiry" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -743,10 +733,10 @@
                                 </div>
                                 <p class="delivery-desc">Engineered an herbal and organic wellness store with custom bundle configurations, real-time reviews integration, and optimized cart flows.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience Screen 1"><img loading="lazy" src="assets/images/screenshots/plantscience1.webp" decoding="async" alt="plantscience Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience Screen 2"><img loading="lazy" src="assets/images/screenshots/plantscience2.webp" decoding="async" alt="plantscience Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience Screen 3"><img loading="lazy" src="assets/images/screenshots/plantscience3.webp" decoding="async" alt="plantscience Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience Screen 4"><img loading="lazy" src="assets/images/screenshots/plantscience4.webp" decoding="async" alt="plantscience Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience.shop Organic Storefront Homepage preview"><img loading="lazy" src="assets/images/screenshots/plantscience1.webp" decoding="async" alt="plantscience.shop — Organic Storefront Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience.shop Bundle Configurations preview"><img loading="lazy" src="assets/images/screenshots/plantscience2.webp" decoding="async" alt="plantscience.shop — Bundle Configurations" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience.shop Customer Reviews preview"><img loading="lazy" src="assets/images/screenshots/plantscience3.webp" decoding="async" alt="plantscience.shop — Customer Reviews" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open plantscience.shop Optimized Cart Flow preview"><img loading="lazy" src="assets/images/screenshots/plantscience4.webp" decoding="async" alt="plantscience.shop — Optimized Cart Flow" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -761,10 +751,10 @@
                                 </div>
                                 <p class="delivery-desc">Developed an artisanal apparel storefront with size recommendation matrices, visual variant switchers, and payment gateway automation.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends Screen 1"><img loading="lazy" src="assets/images/screenshots/rusticblends1.webp" decoding="async" alt="rusticblends Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends Screen 2"><img loading="lazy" src="assets/images/screenshots/rusticblends2.webp" decoding="async" alt="rusticblends Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends Screen 3"><img loading="lazy" src="assets/images/screenshots/rusticblends3.webp" decoding="async" alt="rusticblends Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends Screen 4"><img loading="lazy" src="assets/images/screenshots/rusticblends4.webp" decoding="async" alt="rusticblends Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends.in Apparel Storefront Homepage preview"><img loading="lazy" src="assets/images/screenshots/rusticblends1.webp" decoding="async" alt="rusticblends.in — Apparel Storefront Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends.in Variant Switcher Catalog preview"><img loading="lazy" src="assets/images/screenshots/rusticblends2.webp" decoding="async" alt="rusticblends.in — Variant Switcher Catalog" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends.in Size Recommendation Matrix preview"><img loading="lazy" src="assets/images/screenshots/rusticblends3.webp" decoding="async" alt="rusticblends.in — Size Recommendation Matrix" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open rusticblends.in Automated Checkout preview"><img loading="lazy" src="assets/images/screenshots/rusticblends4.webp" decoding="async" alt="rusticblends.in — Automated Checkout" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -779,10 +769,10 @@
                                 </div>
                                 <p class="delivery-desc">Structured chemical formulation catalogs with safety data sheet (MSDS) downloads, industrial application matrices, and distributor lead forms.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol Screen 1"><img loading="lazy" src="assets/images/screenshots/kemphasol1.webp" decoding="async" alt="kemphasol Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol Screen 2"><img loading="lazy" src="assets/images/screenshots/kemphasol2.webp" decoding="async" alt="kemphasol Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol Screen 3"><img loading="lazy" src="assets/images/screenshots/kemphasol3.webp" decoding="async" alt="kemphasol Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol Screen 4"><img loading="lazy" src="assets/images/screenshots/kemphasol4.webp" decoding="async" alt="kemphasol Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol.in Chemical Solutions Homepage preview"><img loading="lazy" src="assets/images/screenshots/kemphasol1.webp" decoding="async" alt="kemphasol.in — Chemical Solutions Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol.in Formulation Catalog preview"><img loading="lazy" src="assets/images/screenshots/kemphasol2.webp" decoding="async" alt="kemphasol.in — Formulation Catalog" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol.in MSDS Spec Downloads preview"><img loading="lazy" src="assets/images/screenshots/kemphasol3.webp" decoding="async" alt="kemphasol.in — MSDS Spec Downloads" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open kemphasol.in Distributor Lead Form preview"><img loading="lazy" src="assets/images/screenshots/kemphasol4.webp" decoding="async" alt="kemphasol.in — Distributor Lead Form" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -797,10 +787,10 @@
                                 </div>
                                 <p class="delivery-desc">Engineered an interactive catering menu configurator and booking inquiry pipeline tailored for corporate events and luxury VIP banquets in Dubai.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio Screen 1"><img loading="lazy" src="assets/images/screenshots/tastestudio1.webp" decoding="async" alt="tastestudio Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio Screen 2"><img loading="lazy" src="assets/images/screenshots/tastestudio2.webp" decoding="async" alt="tastestudio Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio Screen 3"><img loading="lazy" src="assets/images/screenshots/tastestudio3.webp" decoding="async" alt="tastestudio Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio Screen 4"><img loading="lazy" src="assets/images/screenshots/tastestudio4.webp" decoding="async" alt="tastestudio Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio.ae Dubai Catering Homepage preview"><img loading="lazy" src="assets/images/screenshots/tastestudio1.webp" decoding="async" alt="tastestudio.ae — Dubai Catering Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio.ae Interactive Menu Configurator preview"><img loading="lazy" src="assets/images/screenshots/tastestudio2.webp" decoding="async" alt="tastestudio.ae — Interactive Menu Configurator" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio.ae Corporate Event Packages preview"><img loading="lazy" src="assets/images/screenshots/tastestudio3.webp" decoding="async" alt="tastestudio.ae — Corporate Event Packages" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open tastestudio.ae Booking Inquiry Pipeline preview"><img loading="lazy" src="assets/images/screenshots/tastestudio4.webp" decoding="async" alt="tastestudio.ae — Booking Inquiry Pipeline" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -815,10 +805,10 @@
                                 </div>
                                 <p class="delivery-desc">Built a luxury airport transfer and chauffeur booking portal for Sydney/Melbourne corporate travelers with quote estimators and vehicle fleet showcases.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo Screen 1"><img loading="lazy" src="assets/images/screenshots/penguinlimo1.webp" decoding="async" alt="penguinlimo Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo Screen 2"><img loading="lazy" src="assets/images/screenshots/penguinlimo2.webp" decoding="async" alt="penguinlimo Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo Screen 3"><img loading="lazy" src="assets/images/screenshots/penguinlimo3.webp" decoding="async" alt="penguinlimo Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo Screen 4"><img loading="lazy" src="assets/images/screenshots/penguinlimo4.webp" decoding="async" alt="penguinlimo Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo.com.au Chauffeur Booking Homepage preview"><img loading="lazy" src="assets/images/screenshots/penguinlimo1.webp" decoding="async" alt="penguinlimo.com.au — Chauffeur Booking Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo.com.au Vehicle Fleet Showcase preview"><img loading="lazy" src="assets/images/screenshots/penguinlimo2.webp" decoding="async" alt="penguinlimo.com.au — Vehicle Fleet Showcase" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo.com.au Quote Estimator Form preview"><img loading="lazy" src="assets/images/screenshots/penguinlimo3.webp" decoding="async" alt="penguinlimo.com.au — Quote Estimator Form" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open penguinlimo.com.au Corporate Transfer Portal preview"><img loading="lazy" src="assets/images/screenshots/penguinlimo4.webp" decoding="async" alt="penguinlimo.com.au — Corporate Transfer Portal" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -833,10 +823,10 @@
                                 </div>
                                 <p class="delivery-desc">Engineered an interactive window dimension calculator and quote generation funnel for plantation shutters and outdoor security blinds.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u Screen 1"><img loading="lazy" src="assets/images/screenshots/shutters4u1.webp" decoding="async" alt="shutters4u Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u Screen 2"><img loading="lazy" src="assets/images/screenshots/shutters4u2.webp" decoding="async" alt="shutters4u Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u Screen 3"><img loading="lazy" src="assets/images/screenshots/shutters4u3.webp" decoding="async" alt="shutters4u Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u Screen 4"><img loading="lazy" src="assets/images/screenshots/shutters4u4.webp" decoding="async" alt="shutters4u Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u.com.au Plantation Shutters Homepage preview"><img loading="lazy" src="assets/images/screenshots/shutters4u1.webp" decoding="async" alt="shutters4u.com.au — Plantation Shutters Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u.com.au Dimension Calculator preview"><img loading="lazy" src="assets/images/screenshots/shutters4u2.webp" decoding="async" alt="shutters4u.com.au — Dimension Calculator" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u.com.au Security Blinds Gallery preview"><img loading="lazy" src="assets/images/screenshots/shutters4u3.webp" decoding="async" alt="shutters4u.com.au — Security Blinds Gallery" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open shutters4u.com.au Quote Generation Funnel preview"><img loading="lazy" src="assets/images/screenshots/shutters4u4.webp" decoding="async" alt="shutters4u.com.au — Quote Generation Funnel" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -851,10 +841,10 @@
                                 </div>
                                 <p class="delivery-desc">Developed a B2B uniform and apparel ordering catalog with bulk quote forms, embroidery specification uploads, and client account portals.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate Screen 1"><img loading="lazy" src="assets/images/screenshots/crowncorporate1.webp" decoding="async" alt="crowncorporate Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate Screen 2"><img loading="lazy" src="assets/images/screenshots/crowncorporate2.webp" decoding="async" alt="crowncorporate Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate Screen 3"><img loading="lazy" src="assets/images/screenshots/crowncorporate3.webp" decoding="async" alt="crowncorporate Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate Screen 4"><img loading="lazy" src="assets/images/screenshots/crowncorporate4.webp" decoding="async" alt="crowncorporate Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate.com.au B2B Uniform Homepage preview"><img loading="lazy" src="assets/images/screenshots/crowncorporate1.webp" decoding="async" alt="crowncorporate.com.au — B2B Uniform Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate.com.au Apparel Catalog preview"><img loading="lazy" src="assets/images/screenshots/crowncorporate2.webp" decoding="async" alt="crowncorporate.com.au — Apparel Catalog" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate.com.au Bulk Quote &amp; Specs preview"><img loading="lazy" src="assets/images/screenshots/crowncorporate3.webp" decoding="async" alt="crowncorporate.com.au — Bulk Quote &amp; Specs" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open crowncorporate.com.au Client Account Portal preview"><img loading="lazy" src="assets/images/screenshots/crowncorporate4.webp" decoding="async" alt="crowncorporate.com.au — Client Account Portal" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -869,10 +859,10 @@
                                 </div>
                                 <p class="delivery-desc">Integrated training course reservation calendars, student deposit checkouts, and professional lash supply distribution via WooCommerce.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash Screen 1"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash1.webp" decoding="async" alt="iconicbrownlash Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash Screen 2"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash2.webp" decoding="async" alt="iconicbrownlash Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash Screen 3"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash3.webp" decoding="async" alt="iconicbrownlash Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash Screen 4"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash4.webp" decoding="async" alt="iconicbrownlash Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash.com.au Beauty Academy Homepage preview"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash1.webp" decoding="async" alt="iconicbrownlash.com.au — Beauty Academy Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash.com.au Course Booking Calendar preview"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash2.webp" decoding="async" alt="iconicbrownlash.com.au — Course Booking Calendar" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash.com.au Lash Supply Storefront preview"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash3.webp" decoding="async" alt="iconicbrownlash.com.au — Lash Supply Storefront" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open iconicbrownlash.com.au Deposit Checkout Flow preview"><img loading="lazy" src="assets/images/screenshots/iconicbrownlash4.webp" decoding="async" alt="iconicbrownlash.com.au — Deposit Checkout Flow" width="200" height="125"></button>
                                 </div>
                             </div>
 
@@ -887,10 +877,10 @@
                                 </div>
                                 <p class="delivery-desc">Implemented semantic metadata structures, localized Australian suburb targeting, and link index crawl fixes for structural steel fabrication.</p>
                                 <div class="screenshot-grid">
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel Screen 1"><img loading="lazy" src="assets/images/screenshots/spartansteel1.webp" decoding="async" alt="spartansteel Screen 1" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel Screen 2"><img loading="lazy" src="assets/images/screenshots/spartansteel2.webp" decoding="async" alt="spartansteel Screen 2" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel Screen 3"><img loading="lazy" src="assets/images/screenshots/spartansteel3.webp" decoding="async" alt="spartansteel Screen 3" width="200" height="125"></button>
-                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel Screen 4"><img loading="lazy" src="assets/images/screenshots/spartansteel4.webp" decoding="async" alt="spartansteel Screen 4" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel.com.au Steel Supply Homepage preview"><img loading="lazy" src="assets/images/screenshots/spartansteel1.webp" decoding="async" alt="spartansteel.com.au — Steel Supply Homepage" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel.com.au Structural Steel Catalog preview"><img loading="lazy" src="assets/images/screenshots/spartansteel2.webp" decoding="async" alt="spartansteel.com.au — Structural Steel Catalog" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel.com.au Localized Suburb Landing Page preview"><img loading="lazy" src="assets/images/screenshots/spartansteel3.webp" decoding="async" alt="spartansteel.com.au — Localized Suburb Landing Page" width="200" height="125"></button>
+                                    <button type="button" class="screenshot-thumb-btn" aria-haspopup="dialog" aria-label="Open spartansteel.com.au Semantic Metadata &amp; Fabrication Specs preview"><img loading="lazy" src="assets/images/screenshots/spartansteel4.webp" decoding="async" alt="spartansteel.com.au — Semantic Metadata &amp; Fabrication Specs" width="200" height="125"></button>
                                 </div>
                             </div>
                         </div>
@@ -914,17 +904,17 @@
                         <p class="text-muted small max-w-400 mb-3">
                             Senior engineering leader and full-stack solutions architect with 10+ years of enterprise delivery across Laravel, WordPress, Shopify, cloud infrastructure, and technical SEO.
                         </p>
-                        <div class="d-flex align-items-center gap-3">
-                            <a href="https://github.com/mayuroza3" target="_blank" rel="noopener noreferrer" class="text-muted" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
-                            <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="noopener noreferrer" class="text-muted" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
-                            <a href="https://x.com/mayuroza3" target="_blank" rel="noopener noreferrer" class="text-muted" aria-label="X (Twitter)"><i class="fab fa-twitter fa-lg"></i></a>
+                        <div class="d-flex align-items-center gap-2">
+                            <a href="https://github.com/mayuroza3" target="_blank" rel="me noopener noreferrer" class="footer-social-link" aria-label="GitHub"><i class="fab fa-github fa-lg"></i></a>
+                            <a href="https://linkedin.com/in/mayur-oza" target="_blank" rel="me noopener noreferrer" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
+                            <a href="https://x.com/mayuroza3" target="_blank" rel="me noopener noreferrer" class="footer-social-link" aria-label="X (Twitter)"><i class="fab fa-twitter fa-lg"></i></a>
                         </div>
                     </div>
 
                     <div>
                         <p class="footer-title">Site Directory</p>
                         <ul class="footer-nav-list">
-                            <li><a href="index.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Home</a></li>
+                            <li><a href="/" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Home</a></li>
                             <li><a href="projects.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Selected Work &amp; Case Studies</a></li>
                             <li><a href="experience.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> Career Timeline &amp; Leadership</a></li>
                             <li><a href="about.html" class="footer-nav-link"><i class="fas fa-chevron-right nav-arrow"></i> About &amp; Engineering Philosophy</a></li>
@@ -968,7 +958,7 @@
         <button type="button" class="lightbox-nav-btn lightbox-nav-prev" aria-label="Previous screenshot (Left Arrow)"><i class="fas fa-chevron-left"></i></button>
         <div class="lightbox-container">
             <div class="lightbox-image-wrapper">
-                <img id="lightboxImage" src="" alt="Screenshot Full View" width="1200" height="750">
+                <img id="lightboxImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Screenshot Full View" width="1200" height="750">
             </div>
             <div id="lightboxCaption" class="lightbox-caption-bar"></div>
         </div>
@@ -985,7 +975,7 @@
         </a>
     </div>
 
-    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/script.js?v=20261213" defer></script>
 </body>
 
 </html>

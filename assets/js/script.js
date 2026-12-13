@@ -3,6 +3,12 @@
  * Zero-dependency modern Vanilla ES6+ JavaScript
  */
 
+function trackEvent(eventName, params) {
+    if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, params || {});
+    }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     'use strict';
 
@@ -26,6 +32,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 7. Scroll Reveal Animation
     initScrollReveal();
+
+    // 8. Google Analytics 4 Event Telemetry (Clicks, Scroll, First Open, 404, Engagement)
+    initAnalyticsTelemetry();
 });
 
 /**
@@ -39,8 +48,9 @@ function initNavigationHighlight() {
 
     const navLinks = document.querySelectorAll('.nav-link-item');
     navLinks.forEach(link => {
-        const href = link.getAttribute('href');
-        if (href === currentPath || (currentPath === 'index.html' && (href === '/' || href === 'index.html'))) {
+        const href = link.getAttribute('href') || '';
+        const normalizedHref = (href === '/' || href === './' || href === '/index.html') ? 'index.html' : href.replace(/^\//, '');
+        if (normalizedHref === currentPath) {
             link.classList.add('active');
             link.setAttribute('aria-current', 'page');
         } else {
@@ -147,9 +157,15 @@ function initProjectFilter() {
         btn.addEventListener('click', () => {
             const selectedCategory = btn.getAttribute('data-filter');
 
-            // Update button active states
-            filterButtons.forEach(b => b.classList.remove('active'));
+            // Update button active states & ARIA tab state
+            filterButtons.forEach(b => {
+                b.classList.remove('active');
+                b.setAttribute('aria-selected', 'false');
+            });
             btn.classList.add('active');
+            btn.setAttribute('aria-selected', 'true');
+
+            let visibleCount = 0;
 
             // Filter items with subtle transition
             filterableItems.forEach(item => {
@@ -157,6 +173,7 @@ function initProjectFilter() {
                 const categories = itemCategory.split(' ');
 
                 if (selectedCategory === 'all' || categories.includes(selectedCategory)) {
+                    visibleCount++;
                     item.style.display = '';
                     item.style.opacity = '0';
                     item.style.transform = 'scale(0.98)';
@@ -168,6 +185,11 @@ function initProjectFilter() {
                 } else {
                     item.style.display = 'none';
                 }
+            });
+
+            trackEvent('filter_projects', {
+                filter_category: selectedCategory,
+                visible_count: visibleCount
             });
         });
     });
@@ -220,6 +242,12 @@ function initScreenshotLightbox() {
         lightbox.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
         if (closeBtn) closeBtn.focus();
+
+        const active = currentImages[currentIndex];
+        trackEvent('lightbox_open', {
+            image_title: active ? active.alt : 'Screenshot Preview',
+            total_images: currentImages.length
+        });
     }
 
     function closeLightbox() {
@@ -254,12 +282,20 @@ function initScreenshotLightbox() {
         if (currentImages.length <= 1) return;
         currentIndex = (currentIndex + 1) % currentImages.length;
         updateLightboxContent();
+        trackEvent('lightbox_navigate', {
+            direction: 'next',
+            image_title: currentImages[currentIndex] ? currentImages[currentIndex].alt : ''
+        });
     }
 
     function showPrev() {
         if (currentImages.length <= 1) return;
         currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
         updateLightboxContent();
+        trackEvent('lightbox_navigate', {
+            direction: 'prev',
+            image_title: currentImages[currentIndex] ? currentImages[currentIndex].alt : ''
+        });
     }
 
     if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
@@ -326,6 +362,17 @@ function initScreenshotLightbox() {
 function initContactForms() {
     const contactForms = document.querySelectorAll('.consultation-form');
     contactForms.forEach(form => {
+        let formStarted = false;
+        form.addEventListener('focusin', () => {
+            if (!formStarted) {
+                formStarted = true;
+                trackEvent('form_start', {
+                    form_id: form.id || 'consultation-form',
+                    page_path: window.location.pathname || '/'
+                });
+            }
+        });
+
         form.addEventListener('submit', (e) => {
             e.preventDefault();
 
@@ -345,6 +392,15 @@ function initContactForms() {
                 alert('Please complete all required fields (Name, Email, and Message).');
                 return;
             }
+
+            trackEvent('form_submit', {
+                form_id: form.id || 'consultation-form',
+                inquiry_purpose: purpose
+            });
+            trackEvent('generate_lead', {
+                lead_source: form.id || 'consultation_form',
+                inquiry_purpose: purpose
+            });
 
             const targetEmail = 'mayuroza3@gmail.com';
             const subject = encodeURIComponent(`[Consultation Request] ${purpose} - ${name}`);
@@ -379,15 +435,18 @@ function initContactForms() {
 }
 
 /**
- * Scroll reveal with IntersectionObserver
+ * Scroll reveal with IntersectionObserver (Never blocks initial FCP/LCP)
  */
 function initScrollReveal() {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.querySelectorAll('.reveal-on-scroll').forEach(el => {
-            el.classList.add('is-revealed');
-        });
+    const revealEls = document.querySelectorAll('.reveal-on-scroll');
+    if (!revealEls.length) return;
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || typeof IntersectionObserver === 'undefined') {
+        revealEls.forEach(el => el.classList.add('is-revealed'));
         return;
     }
+
+    document.documentElement.classList.add('js-reveal-ready');
 
     const observer = new IntersectionObserver((entries, obs) => {
         entries.forEach(entry => {
@@ -397,12 +456,174 @@ function initScrollReveal() {
             }
         });
     }, {
-        threshold: 0.1,
-        rootMargin: '0px 0px -40px 0px'
+        threshold: 0.01,
+        rootMargin: '0px 0px 60px 0px'
     });
 
-    document.querySelectorAll('.reveal-on-scroll').forEach(el => {
+    revealEls.forEach(el => {
         observer.observe(el);
+    });
+}
+
+/**
+ * Google Analytics 4 Event Telemetry across all pages
+ */
+function initAnalyticsTelemetry() {
+    const pagePath = window.location.pathname || '/';
+
+    // 1. First Open & Session Open Detection
+    try {
+        if (!window.localStorage.getItem('mo_first_open_tracked')) {
+            window.localStorage.setItem('mo_first_open_tracked', new Date().toISOString());
+            trackEvent('site_first_open', {
+                page_path: pagePath,
+                page_title: document.title,
+                referrer: document.referrer || '(direct)'
+            });
+        }
+        if (!window.sessionStorage.getItem('mo_session_open_tracked')) {
+            window.sessionStorage.setItem('mo_session_open_tracked', '1');
+            trackEvent('session_open', {
+                landing_page: pagePath,
+                viewport_width: window.innerWidth
+            });
+        }
+    } catch (err) {
+        // Storage unavailable in private contexts
+    }
+
+    // 2. 404 Page Error Tracking
+    const robotsMeta = document.querySelector('meta[name="robots"]');
+    if (robotsMeta && robotsMeta.getAttribute('content') && robotsMeta.getAttribute('content').indexOf('noindex') !== -1) {
+        trackEvent('page_not_found', {
+            broken_url: window.location.pathname + window.location.search,
+            referrer: document.referrer || '(direct)'
+        });
+    }
+
+    // 3. Scroll Depth Milestones (25%, 50%, 75%, 90%, 100%)
+    const thresholds = [25, 50, 75, 90, 100];
+    const fired = {};
+    let scrollTicking = false;
+
+    const measureScroll = () => {
+        scrollTicking = false;
+        const docHeight = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+        const maxScroll = docHeight - window.innerHeight;
+        if (maxScroll <= 0) {
+            if (!fired[100]) {
+                fired[100] = true;
+                trackEvent('scroll_depth', { percent_scrolled: 100, page_path: pagePath });
+            }
+            return;
+        }
+        const pct = Math.min(100, Math.round((window.scrollY / maxScroll) * 100));
+        thresholds.forEach(mark => {
+            if (pct >= mark && !fired[mark]) {
+                fired[mark] = true;
+                trackEvent('scroll_depth', { percent_scrolled: mark, page_path: pagePath });
+            }
+        });
+    };
+
+    window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+            scrollTicking = true;
+            window.requestAnimationFrame(measureScroll);
+        }
+    }, { passive: true });
+
+    // 4. Engaged Reading Time (>= 10s)
+    const startTime = Date.now();
+    let engagementSent = false;
+    const reportEngagement = () => {
+        if (engagementSent) return;
+        const seconds = Math.round((Date.now() - startTime) / 1000);
+        if (seconds >= 10) {
+            engagementSent = true;
+            trackEvent('engaged_read', { engagement_seconds: seconds, page_path: pagePath });
+        }
+    };
+    document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'hidden') reportEngagement();
+    });
+    window.addEventListener('pagehide', reportEngagement);
+
+    // 5. Delegated Click Tracking (Navigation, CTAs, Contact, Downloads, Social, Mobile Menu)
+    document.addEventListener('click', (e) => {
+        const toggleBtn = e.target.closest('.mobile-toggle-btn');
+        if (toggleBtn) {
+            trackEvent('mobile_menu_toggle', { page_path: pagePath });
+            return;
+        }
+
+        const anchor = e.target.closest('a');
+        if (!anchor) return;
+
+        const href = anchor.getAttribute('href') || '';
+        const text = (anchor.getAttribute('aria-label') || anchor.textContent || '').trim().replace(/\s+/g, ' ');
+
+        if (anchor.closest('.desktop-nav')) {
+            trackEvent('nav_click', { link_text: text, link_url: href, nav_location: 'desktop_header' });
+        } else if (anchor.closest('.mobile-drawer')) {
+            trackEvent('nav_click', { link_text: text, link_url: href, nav_location: 'mobile_drawer' });
+        } else if (anchor.closest('.footer-nav-list')) {
+            trackEvent('nav_click', { link_text: text, link_url: href, nav_location: 'footer_directory' });
+        }
+
+        if (/\.pdf(\?|$)/i.test(href) || anchor.hasAttribute('download')) {
+            trackEvent('file_download', {
+                file_name: href.split('/').pop(),
+                file_extension: 'pdf',
+                link_url: href,
+                page_path: pagePath
+            });
+            return;
+        }
+
+        if (href.indexOf('mailto:') === 0) {
+            trackEvent('contact_click', { method: 'email', location: pagePath });
+            trackEvent('generate_lead', { lead_source: 'email_link', page_path: pagePath });
+            return;
+        }
+
+        if (href.indexOf('tel:') === 0) {
+            trackEvent('contact_click', { method: 'phone', location: pagePath });
+            trackEvent('generate_lead', { lead_source: 'phone_link', page_path: pagePath });
+            return;
+        }
+
+        if (href.indexOf('wa.me') !== -1) {
+            const isMobileBar = anchor.classList.contains('mobile-contact-wa-btn');
+            trackEvent('contact_click', {
+                method: 'whatsapp',
+                location: isMobileBar ? 'mobile_bottom_bar' : pagePath
+            });
+            trackEvent('generate_lead', {
+                lead_source: isMobileBar ? 'whatsapp_mobile_bar' : 'whatsapp_link',
+                page_path: pagePath
+            });
+            return;
+        }
+
+        if (anchor.classList.contains('btn-primary-custom') || anchor.classList.contains('btn-secondary-custom') || anchor.classList.contains('contact-hub-card')) {
+            trackEvent('cta_click', { button_text: text, link_url: href, page_path: pagePath });
+        }
+
+        if (/^https?:\/\//i.test(href) && href.indexOf('mayuroza.com') === -1) {
+            let domain = '';
+            try {
+                domain = new URL(href).hostname;
+            } catch (err) {
+                domain = href;
+            }
+            trackEvent('outbound_click', {
+                link_domain: domain,
+                link_url: href,
+                link_text: text,
+                page_path: pagePath
+            });
+        }
     });
 }
 

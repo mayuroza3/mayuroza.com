@@ -1,32 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mayuroza.com/</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mayuroza.com/assets/images/profile.webp</image:loc>
+      <image:title>Mayur Oza — Technical Lead &amp; Full-Stack Architect</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://mayuroza.com/projects.html</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://mayuroza.com/assets/images/screenshots/enablr1.webp</image:loc>
+      <image:title>EnablrSales Pharmaceutical Detailing &amp; Sales Enablement SaaS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayuroza.com/assets/images/screenshots/climate1.webp</image:loc>
+      <image:title>Kerala Climate Change Government Data Portal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayuroza.com/assets/images/screenshots/winconn1.webp</image:loc>
+      <image:title>Winconn Industrial Manufacturing Technical Catalog</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayuroza.com/assets/images/screenshots/orchids1.webp</image:loc>
+      <image:title>Orchids Care Healthcare WooCommerce Pipeline</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mayuroza.com/assets/images/screenshots/elemnt1.webp</image:loc>
+      <image:title>ElemntLife D2C Wellness Shopify Storefront</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://mayuroza.com/experience.html</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mayuroza.com/about.html</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://mayuroza.com/assets/images/profile.webp</image:loc>
+      <image:title>About Mayur Oza — Technical Lead &amp; Full-Stack Architect</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://mayuroza.com/contact.html</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
